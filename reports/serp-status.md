@@ -1,88 +1,92 @@
-# SERP status — 2026-11-30
+# SERP status — 2026-12-01
 
-Engine: Bing (via ddgs, region in-en; DDG fallback) · queries: 103 · ok: 69 · skipped (budget): 0 · own-domain in top10: 14 · runtime 43 min
+Engine: Bing (via ddgs, region in-en; DDG fallback) · queries: 102 · ok: 64 · skipped (budget): 0 · own-domain in top10: 18 · runtime 47 min
 
 ## Where udyoggrowth.com appears (Bing top-10)
 | Query | Position |
 |---|---|
-| pollution NOC consultant Gurugram | 1 |
-| CMA Data & Bankable DPR Consultant | 1 |
-| pollution NOC consultant Patna | 1 |
-| PMFME Subsidy Consultant | 1 |
-| Shop Act EPF ESIC & Professional Tax | 1 |
-| Pollution NOC Gurugram & Faridabad | 1 |
+| PMFME Subsidy Consultant Bihar | 1 |
+| Advance Authorisation & EPCG Consultant | 1 |
+| pollution NOC consultant Ghaziabad | 1 |
+| GeM Suspended Bid Rejection & Dispute Help | 1 |
+| Land Conversion & CLU Consultant | 1 |
+| PMFME 2026 Update & PMFME 2 0 News | 1 |
+| GST Notice Received Your First 48 Hours | 1 |
+| PMFME subsidy consultant Patna | 2 |
 | Pollution NOC Consultant | 2 |
-| GST notice reply consultant Patna | 2 |
-| Pollution NOC Noida & Ghaziabad | 2 |
+| GST notice reply consultant Ghaziabad | 2 |
+| FSSAI licence consultant Gurugram | 3 |
 | land conversion CLU consultant Patna | 3 |
-| PMFME subsidy consultant Faridabad | 3 |
+| pollution NOC consultant Noida | 4 |
+| PMFME subsidy consultant Delhi | 4 |
+| GST notice reply consultant Noida | 4 |
+| land conversion CLU consultant Faridabad | 4 |
 | PMFME subsidy consultant Gurugram | 4 |
-| GST consultant Patna | 4 |
-| GST notice reply consultant Noida | 5 |
+| L-17 licence Delhi restaurant | 7 |
 
 ## Most frequent competing domains (top-5 slots)
 | Domain | Appearances |
 |---|---|
-| taxguru.in | 17 |
-| justdial.com | 10 |
+| justdial.com | 19 |
 | indiafilings.com | 9 |
+| taxguru.in | 8 |
 | kyragst.com | 7 |
-| psrcompliance.com | 5 |
-| taxclue.in | 5 |
-| incorpx.io | 5 |
-| grokipedia.com | 5 |
-| dir.indiamart.com | 5 |
-| sulekha.com | 4 |
-| agrawalkhandelwal.com | 4 |
-| gst.bihar.in | 3 |
-| ntaxsolution.com | 3 |
-| calcguru.in | 3 |
-| bihartaxconsultant.com | 3 |
-| e-startup.in | 3 |
-| pmfme.mofpi.gov.in | 3 |
-| patnaconsultant.com | 3 |
-| startupindia.gov.in | 3 |
-| raagconsultants.co.in | 3 |
+| dir.indiamart.com | 6 |
+| psrcompliance.com | 6 |
+| raagconsultants.co.in | 5 |
+| pmfme.mofpi.gov.in | 4 |
+| startupindia.gov.in | 4 |
+| incorpx.io | 4 |
+| ngoexperts.com | 3 |
+| sulekha.com | 3 |
+| taxclue.in | 3 |
+| indiamart.com | 3 |
+| en.wikipedia.org | 2 |
+| infigo.co.in | 2 |
+| taxbuddy.com | 2 |
+| irs.gov | 2 |
+| excise.delhi.gov.in | 2 |
+| calcguru.in | 2 |
 
 ## Changes vs previous run
 
-- `public-ltd__1`: +0 new / -7 dropped
-- `itr__6`: +0 new / -7 dropped
-- `annual-roc__3`: +7 new / -10 dropped
-- `page__pollution-noc-environmental-clearance`: +1 new / -1 dropped
-- `gst-returns__8`: +0 new / -7 dropped
-- `gst-notice__noida`: own 6 → 5
-- `gst-notice__noida`: +2 new / -2 dropped
-- `page__pvt-ltd-vs-llp-vs-opc`: +1 new / -1 dropped
-- `shop-act__noida`: +0 new / -7 dropped
-- `gst-returns__3`: +0 new / -7 dropped
-- `annual-roc__8`: +0 new / -7 dropped
-- `company-registration__noida`: +0 new / -7 dropped
-- `gst-notice__patna`: +1 new / -1 dropped
-- `gst-consultant__noida`: +0 new / -7 dropped
-- `patent-design__5`: +2 new / -2 dropped
-- `annual-roc__5`: +1 new / -1 dropped
-- `page__solar-subsidy-pm-surya-ghar`: +3 new / -3 dropped
-- `sole-prop__5`: +1 new / -1 dropped
+- `epf-esic__gurugram`: +0 new / -7 dropped
+- `gst-consultant__ghaziabad`: +0 new / -7 dropped
+- `pmfme__noida`: own 2 → None
+- `pmfme__noida`: +0 new / -7 dropped
+- `public-ltd__1`: +4 new / -4 dropped
+- `pollution-noc__patna`: own 1 → None
+- `pollution-noc__patna`: +0 new / -7 dropped
+- `pmfme__patna`: own 1 → 2
+- `pmfme__patna`: +1 new / -1 dropped
+- `page__industrial-approvals-single-window-consultant`: +3 new / -6 dropped
+- `page__income-tax-notice-reply`: +1 new / -1 dropped
+- `strike-off__4`: +0 new / -10 dropped
+- `page__labour-code-compliance-epf-esic`: +2 new / -2 dropped
+- `itr-tds__delhi`: +0 new / -7 dropped
+- `page__pollution-noc-patna-bihar`: own 2 → None
+- `page__pollution-noc-patna-bihar`: +0 new / -7 dropped
+- `l17`: own None → 7
+- `l17`: +1 new / -1 dropped
+- `trademark__patna`: +0 new / -7 dropped
 - `patent-design__4`: +2 new / -2 dropped
-- `pollution-noc__gurugram`: +1 new / -1 dropped
-- `trademark__delhi`: +0 new / -7 dropped
-- `dpdp__3`: +0 new / -7 dropped
-- `itr__3`: +6 new / -6 dropped
-- `clu__patna`: +1 new / -4 dropped
-- `fssai__delhi`: +0 new / -7 dropped
-- `annual-roc__4`: +1 new / -1 dropped
-- `gst-audit__3`: +1 new / -1 dropped
-- `gst-consultant__faridabad`: +2 new / -2 dropped
-- `page__company-registration-delhi`: +7 new / -10 dropped
-- `itr-tds__patna`: +0 new / -7 dropped
-- `strike-off__1`: +3 new / -3 dropped
-- `itr-tds__noida`: +3 new / -3 dropped
-- `page__gst-refund-lut-exporters`: +0 new / -7 dropped
-- `dir3kyc`: +1 new / -1 dropped
-- `pmfme__gurugram`: own 1 → 4
-- `pmfme__gurugram`: +2 new / -2 dropped
+- `gem__gurugram`: +0 new / -7 dropped
+- `ngo-12a-80g__delhi`: +1 new / -1 dropped
+- `gem__faridabad`: +1 new / -1 dropped
+- `itr-tds__ghaziabad`: +3 new / -3 dropped
+- `page__iso-certification-consultant`: +2 new / -2 dropped
+- `page__pmfme-subsidy-bihar`: +2 new / -2 dropped
+- `dpdp__4`: +1 new / -1 dropped
+- `sole-prop__2`: +0 new / -7 dropped
+- `pmfme__delhi`: own 3 → 4
+- `pmfme__delhi`: +1 new / -1 dropped
+- `itr-tds__patna`: +1 new / -1 dropped
 - `gst-returns__1`: +0 new / -7 dropped
-- `trademark__noida`: +0 new / -7 dropped
-- `gst-returns__7`: +4 new / -4 dropped
-- `gst-notice__ghaziabad`: own 3 → None
+- `page__advance-authorisation-epcg-consultant`: own 2 → 1
+- `page__advance-authorisation-epcg-consultant`: +1 new / -1 dropped
+- `shop-act__gurugram`: +0 new / -7 dropped
+- `udyam__delhi`: +0 new / -7 dropped
+- `agreements__3`: +1 new / -1 dropped
+- `udyam__gurugram`: +0 new / -7 dropped
+- `ngo-12a-80g__noida`: +0 new / -7 dropped
+- `page__ngo-trust-12a-80g-fcra-registration`: +2 new / -2 dropped
