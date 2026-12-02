@@ -1,92 +1,84 @@
-# SERP status — 2026-12-01
+# SERP status — 2026-12-02
 
-Engine: Bing (via ddgs, region in-en; DDG fallback) · queries: 102 · ok: 64 · skipped (budget): 0 · own-domain in top10: 18 · runtime 47 min
+Engine: Bing (via ddgs, region in-en; DDG fallback) · queries: 103 · ok: 55 · skipped (budget): 0 · own-domain in top10: 10 · runtime 54 min
 
 ## Where udyoggrowth.com appears (Bing top-10)
 | Query | Position |
 |---|---|
-| PMFME Subsidy Consultant Bihar | 1 |
-| Advance Authorisation & EPCG Consultant | 1 |
-| pollution NOC consultant Ghaziabad | 1 |
-| GeM Suspended Bid Rejection & Dispute Help | 1 |
-| Land Conversion & CLU Consultant | 1 |
-| PMFME 2026 Update & PMFME 2 0 News | 1 |
+| pollution NOC consultant Gurugram | 1 |
+| Liquor & Excise License Consultant Delhi | 1 |
+| GST DGGI notice consultant Patna | 1 |
 | GST Notice Received Your First 48 Hours | 1 |
+| pollution NOC consultant Ghaziabad | 1 |
+| Advance Authorisation & EPCG Consultant | 1 |
+| Pollution NOC Noida & Ghaziabad | 2 |
+| Pollution NOC Patna & Bihar | 2 |
 | PMFME subsidy consultant Patna | 2 |
-| Pollution NOC Consultant | 2 |
-| GST notice reply consultant Ghaziabad | 2 |
-| FSSAI licence consultant Gurugram | 3 |
-| land conversion CLU consultant Patna | 3 |
-| pollution NOC consultant Noida | 4 |
-| PMFME subsidy consultant Delhi | 4 |
-| GST notice reply consultant Noida | 4 |
-| land conversion CLU consultant Faridabad | 4 |
-| PMFME subsidy consultant Gurugram | 4 |
-| L-17 licence Delhi restaurant | 7 |
+| GeM Fees & Documents | 3 |
 
 ## Most frequent competing domains (top-5 slots)
 | Domain | Appearances |
 |---|---|
-| justdial.com | 19 |
-| indiafilings.com | 9 |
-| taxguru.in | 8 |
-| kyragst.com | 7 |
-| dir.indiamart.com | 6 |
-| psrcompliance.com | 6 |
-| raagconsultants.co.in | 5 |
-| pmfme.mofpi.gov.in | 4 |
-| startupindia.gov.in | 4 |
+| justdial.com | 12 |
+| taxguru.in | 11 |
+| indiafilings.com | 8 |
+| legalsuvidha.com | 5 |
+| dir.indiamart.com | 5 |
+| veefiling.com | 5 |
 | incorpx.io | 4 |
-| ngoexperts.com | 3 |
-| sulekha.com | 3 |
-| taxclue.in | 3 |
-| indiamart.com | 3 |
-| en.wikipedia.org | 2 |
-| infigo.co.in | 2 |
-| taxbuddy.com | 2 |
-| irs.gov | 2 |
+| indiamart.com | 4 |
+| psrcompliance.com | 3 |
+| kyragst.com | 3 |
+| gstnumber.com | 2 |
+| patronaccounting.com | 2 |
+| pmsolar.org.in | 2 |
+| legal24by7.com | 2 |
+| e-startup.in | 2 |
+| udyamconsultant.com | 2 |
 | excise.delhi.gov.in | 2 |
-| calcguru.in | 2 |
+| patnaconsultant.com | 2 |
+| grokipedia.com | 2 |
+| taxclue.in | 2 |
 
 ## Changes vs previous run
 
-- `epf-esic__gurugram`: +0 new / -7 dropped
-- `gst-consultant__ghaziabad`: +0 new / -7 dropped
-- `pmfme__noida`: own 2 → None
-- `pmfme__noida`: +0 new / -7 dropped
-- `public-ltd__1`: +4 new / -4 dropped
-- `pollution-noc__patna`: own 1 → None
-- `pollution-noc__patna`: +0 new / -7 dropped
-- `pmfme__patna`: own 1 → 2
-- `pmfme__patna`: +1 new / -1 dropped
-- `page__industrial-approvals-single-window-consultant`: +3 new / -6 dropped
-- `page__income-tax-notice-reply`: +1 new / -1 dropped
-- `strike-off__4`: +0 new / -10 dropped
-- `page__labour-code-compliance-epf-esic`: +2 new / -2 dropped
-- `itr-tds__delhi`: +0 new / -7 dropped
-- `page__pollution-noc-patna-bihar`: own 2 → None
-- `page__pollution-noc-patna-bihar`: +0 new / -7 dropped
-- `l17`: own None → 7
-- `l17`: +1 new / -1 dropped
-- `trademark__patna`: +0 new / -7 dropped
-- `patent-design__4`: +2 new / -2 dropped
-- `gem__gurugram`: +0 new / -7 dropped
-- `ngo-12a-80g__delhi`: +1 new / -1 dropped
-- `gem__faridabad`: +1 new / -1 dropped
-- `itr-tds__ghaziabad`: +3 new / -3 dropped
-- `page__iso-certification-consultant`: +2 new / -2 dropped
-- `page__pmfme-subsidy-bihar`: +2 new / -2 dropped
-- `dpdp__4`: +1 new / -1 dropped
-- `sole-prop__2`: +0 new / -7 dropped
-- `pmfme__delhi`: own 3 → 4
-- `pmfme__delhi`: +1 new / -1 dropped
-- `itr-tds__patna`: +1 new / -1 dropped
-- `gst-returns__1`: +0 new / -7 dropped
-- `page__advance-authorisation-epcg-consultant`: own 2 → 1
-- `page__advance-authorisation-epcg-consultant`: +1 new / -1 dropped
-- `shop-act__gurugram`: +0 new / -7 dropped
-- `udyam__delhi`: +0 new / -7 dropped
-- `agreements__3`: +1 new / -1 dropped
-- `udyam__gurugram`: +0 new / -7 dropped
-- `ngo-12a-80g__noida`: +0 new / -7 dropped
-- `page__ngo-trust-12a-80g-fcra-registration`: +2 new / -2 dropped
+- `shop-act__delhi`: +0 new / -7 dropped
+- `l17`: own 7 → None
+- `l17`: +0 new / -7 dropped
+- `page__asmt-10-reply`: +1 new / -1 dropped
+- `gst-consultant__ghaziabad`: +1 new / -1 dropped
+- `agreements__3`: +0 new / -7 dropped
+- `page__pollution-noc-gurugram-faridabad`: own 1 → None
+- `page__pollution-noc-gurugram-faridabad`: +0 new / -7 dropped
+- `iec__faridabad`: +0 new / -7 dropped
+- `gst-returns__8`: +1 new / -1 dropped
+- `epf-esic__gurugram`: +3 new / -3 dropped
+- `fssai__gurugram`: own 3 → None
+- `fssai__gurugram`: +0 new / -7 dropped
+- `page__solar-subsidy-pm-surya-ghar`: +3 new / -3 dropped
+- `gst-notice__gurugram`: +0 new / -10 dropped
+- `iec__patna`: +0 new / -7 dropped
+- `gst-consultant__delhi`: +3 new / -3 dropped
+- `trademark__gurugram`: +0 new / -7 dropped
+- `gst-notice__faridabad`: +2 new / -2 dropped
+- `pollution-noc__gurugram`: +1 new / -1 dropped
+- `public-ltd__1`: +0 new / -7 dropped
+- `clu__faridabad`: own 4 → None
+- `clu__faridabad`: +0 new / -7 dropped
+- `udyam__gurugram`: +2 new / -2 dropped
+- `page__liquor-excise-license-delhi`: own 2 → 1
+- `page__liquor-excise-license-delhi`: +2 new / -2 dropped
+- `page__pollution-noc-patna-bihar`: +2 new / -2 dropped
+- `page__iso-certification-consultant`: +0 new / -7 dropped
+- `clu__delhi`: own 1 → None
+- `clu__delhi`: +0 new / -7 dropped
+- `gst-audit__4`: +2 new / -2 dropped
+- `udyam__faridabad`: +0 new / -7 dropped
+- `itr__7`: +2 new / -5 dropped
+- `iec__gurugram`: +0 new / -10 dropped
+- `gst-returns__1`: +1 new / -1 dropped
+- `gst-notice__delhi`: +0 new / -7 dropped
+- `page__gst-refund-lut-exporters`: +0 new / -7 dropped
+- `epf-esic__patna`: +1 new / -1 dropped
+- `ngo-12a-80g__faridabad`: +0 new / -7 dropped
+- `udyam__noida`: +1 new / -1 dropped
