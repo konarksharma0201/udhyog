@@ -1,85 +1,91 @@
-# SERP status — 2026-12-04
+# SERP status — 2026-12-05
 
-Engine: Bing (via ddgs, region in-en; DDG fallback) · queries: 103 · ok: 59 · skipped (budget): 0 · own-domain in top10: 11 · runtime 50 min
+Engine: Bing (via ddgs, region in-en; DDG fallback) · queries: 102 · ok: 66 · skipped (budget): 0 · own-domain in top10: 17 · runtime 41 min
 
 ## Where udyoggrowth.com appears (Bing top-10)
 | Query | Position |
 |---|---|
-| pollution NOC consultant Patna | 1 |
-| land conversion CLU consultant Delhi | 1 |
+| Pollution NOC Gurugram & Faridabad | 1 |
+| GST Notice Received Your First 48 Hours | 1 |
+| Shop Act EPF ESIC & Professional Tax | 1 |
+| GeM Suspended Bid Rejection & Dispute Help | 1 |
 | pollution NOC consultant Ghaziabad | 1 |
-| Pollution NOC Noida & Ghaziabad | 2 |
-| GeM Fees & Documents | 3 |
-| PMFME subsidy consultant Patna | 3 |
-| PMFME subsidy consultant Noida | 3 |
-| PMFME subsidy consultant Delhi | 4 |
-| BIADA land allotment consultant | 4 |
-| PMFME subsidy consultant Ghaziabad | 5 |
-| FSSAI licence consultant Gurugram | 7 |
+| pollution NOC consultant Faridabad | 2 |
+| Pollution NOC Patna & Bihar | 2 |
+| Land Conversion & CLU Consultant | 3 |
+| BIADA land allotment consultant | 3 |
+| GST DGGI notice consultant Patna | 4 |
+| GST notice reply consultant Gurugram | 5 |
+| FSSAI License Consultant Delhi-NCR | 5 |
+| Bihar Government Tender Consultant | 5 |
+| land conversion CLU consultant Gurugram | 6 |
+| PMFME subsidy consultant Ghaziabad | 6 |
+| FSSAI licence consultant Faridabad | 6 |
+| FSSAI licence consultant Patna | 7 |
 
 ## Most frequent competing domains (top-5 slots)
 | Domain | Appearances |
 |---|---|
 | justdial.com | 16 |
-| taxguru.in | 6 |
-| indiafilings.com | 5 |
-| veefiling.com | 5 |
-| patnaconsultant.com | 4 |
-| pmfme.mofpi.gov.in | 4 |
-| dir.indiamart.com | 4 |
-| kyragst.com | 4 |
-| e-startup.in | 4 |
+| taxguru.in | 9 |
+| fssaiindia.in | 5 |
+| kyragst.com | 5 |
+| taxclue.in | 5 |
+| dir.indiamart.com | 5 |
+| indiafilings.com | 4 |
+| raagconsultants.co.in | 4 |
 | industax.com | 4 |
-| startupindia.gov.in | 3 |
-| taxclue.in | 3 |
-| udyamconsultant.com | 3 |
+| legaltax.in | 3 |
+| corplawupdates.in | 3 |
+| mrdxregulatory.com | 3 |
 | legalsuvidha.com | 3 |
-| registerkaro.in | 3 |
-| companyji.com | 3 |
-| ssfintax.com | 2 |
-| gkkediaandco.com | 2 |
-| caindelhi.in | 2 |
-| aglobalconsulting.com | 2 |
+| fssaisolution.in | 3 |
+| tendersontime.com | 3 |
+| gst.bihar.in | 3 |
+| blog.saginfotech.com | 2 |
+| caportal.saginfotech.com | 2 |
+| calcguru.in | 2 |
+| psrcompliance.com | 2 |
 
 ## Changes vs previous run
 
-- `agreements__3`: +1 new / -1 dropped
-- `itr__5`: +2 new / -2 dropped
-- `page__gst-notice-reply`: +0 new / -7 dropped
-- `gst-consultant__patna`: +0 new / -7 dropped
-- `trademark__patna`: +1 new / -1 dropped
-- `pollution-noc__gurugram`: own 1 → None
-- `pollution-noc__gurugram`: +0 new / -7 dropped
-- `pmfme__delhi`: +1 new / -1 dropped
-- `gst-notice__patna`: own 2 → None
-- `gst-notice__patna`: +0 new / -7 dropped
-- `epf-esic__ghaziabad`: +2 new / -2 dropped
-- `gst-returns__5`: +0 new / -7 dropped
-- `trademark__noida`: +0 new / -7 dropped
-- `annual-roc__7`: +0 new / -7 dropped
-- `epf-esic__noida`: +0 new / -7 dropped
-- `page__biada-land-allotment-bihar-industrial-policy`: own 1 → None
-- `page__biada-land-allotment-bihar-industrial-policy`: +0 new / -7 dropped
-- `trademark__delhi`: +2 new / -2 dropped
-- `strike-off__3`: +0 new / -7 dropped
-- `gst-notice__gurugram`: +0 new / -10 dropped
-- `itr__3`: +0 new / -7 dropped
-- `iec__gurugram`: +7 new / -10 dropped
-- `company-registration__ghaziabad`: +0 new / -7 dropped
-- `gst-audit__3`: +2 new / -2 dropped
-- `ngo-12a-80g__patna`: +1 new / -1 dropped
-- `gst-notice__noida`: own 4 → None
-- `gst-notice__noida`: +1 new / -1 dropped
-- `gst-audit__6`: own 1 → None
-- `gst-audit__6`: +0 new / -7 dropped
-- `gem__patna`: +2 new / -2 dropped
-- `udyam__ghaziabad`: +3 new / -3 dropped
-- `itr__6`: +0 new / -7 dropped
-- `patent-design__3`: +1 new / -1 dropped
-- `gst-audit__4`: +2 new / -2 dropped
-- `iec__delhi`: +0 new / -7 dropped
-- `loans__3`: +1 new / -1 dropped
-- `iec__noida`: +0 new / -7 dropped
-- `epf-esic__faridabad`: +1 new / -1 dropped
-- `udyam__faridabad`: +1 new / -1 dropped
-- `gst-returns__8`: +2 new / -2 dropped
+- `annual-roc__1`: +2 new / -2 dropped
+- `page__pollution-noc-gurugram-faridabad`: +1 new / -1 dropped
+- `page__land-conversion-clu-consultant`: own 1 → 3
+- `page__land-conversion-clu-consultant`: +2 new / -2 dropped
+- `shop-act__faridabad`: +3 new / -3 dropped
+- `loans__2`: +2 new / -2 dropped
+- `pmfme__noida`: own 3 → None
+- `pmfme__noida`: +0 new / -7 dropped
+- `fssai__patna`: own 5 → 7
+- `fssai__patna`: +2 new / -2 dropped
+- `agreements__1`: +0 new / -7 dropped
+- `gst-notice__gurugram`: own None → 5
+- `gst-notice__gurugram`: +7 new / -10 dropped
+- `shop-act__delhi`: +2 new / -2 dropped
+- `sole-prop__2`: +0 new / -7 dropped
+- `gst-returns__5`: +4 new / -4 dropped
+- `page__industrial-approvals-single-window-consultant`: +0 new / -7 dropped
+- `pollution-noc__faridabad`: own 1 → 2
+- `pollution-noc__faridabad`: +1 new / -1 dropped
+- `sole-prop__1`: +7 new / -0 dropped
+- `fssai__gurugram`: own 7 → None
+- `fssai__gurugram`: +2 new / -2 dropped
+- `page__advance-authorisation-epcg-consultant`: own 1 → None
+- `page__advance-authorisation-epcg-consultant`: +0 new / -7 dropped
+- `gem__patna`: +1 new / -1 dropped
+- `gst-audit__4`: +0 new / -7 dropped
+- `page__pollution-noc-noida-ghaziabad`: own 2 → None
+- `page__pollution-noc-noida-ghaziabad`: +0 new / -7 dropped
+- `epf-esic__faridabad`: +0 new / -7 dropped
+- `pmfme__delhi`: own 4 → None
+- `pmfme__delhi`: +0 new / -7 dropped
+- `itr-tds__patna`: +1 new / -1 dropped
+- `clu__ghaziabad`: own 2 → None
+- `clu__ghaziabad`: +0 new / -7 dropped
+- `itr-tds__delhi`: +0 new / -7 dropped
+- `gem__gurugram`: +0 new / -7 dropped
+- `gst-returns__1`: +3 new / -3 dropped
+- `page__school-affiliation-consultant`: +0 new / -7 dropped
+- `itr__5`: +0 new / -7 dropped
+- `company-registration__gurugram`: +3 new / -3 dropped
