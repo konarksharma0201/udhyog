@@ -1,0 +1,1945 @@
+{
+ "date": "2026-12-11",
+ "changes": [
+  {
+   "query_id": "pmfme__faridabad",
+   "query": "PMFME subsidy consultant Faridabad",
+   "from": 5,
+   "to": null
+  },
+  {
+   "query_id": "pmfme__faridabad",
+   "new_entrants": [
+    "cooking.nytimes.com/",
+    "help.nytimes.com/115002788207-Subscriptions",
+    "help.nytimes.com/115010905707-Log-in-to-Your-New-York-Times-Account",
+    "nytco.com/games",
+    "nytimes.com/",
+    "nytimes.com/account",
+    "nytimes.com/account/login",
+    "nytimes.com/crosswords",
+    "nytimes.com/international",
+    "nytimes.com/section/todayspaper"
+   ],
+   "dropouts": [
+    "aglobalconsulting.com/scheme-pmfme",
+    "finraja.com/pmfme-incubation-center-consultancy",
+    "infigo.co.in/faridabad/services/government-subsidies",
+    "pmfme.mofpi.gov.in/",
+    "pmfme.satyasupport.co.in/",
+    "udyoggrowth.com/pmfme-subsidy-consultant",
+    "varahii.com/pmegp-consultant-in-faridabad"
+   ]
+  },
+  {
+   "query_id": "itr-tds__ghaziabad",
+   "new_entrants": [
+    "/go/v1/AZT8vJjUK5qnaxwYnAGqm2CfNFhFMFNarFUhVBAkg-2_J8WCHJYelKszT8LcuEC-_H6nTym9kC58mH-NU6r2oGq7Tz3JYBUE5gpebcknQxpJtfzZlHXhcI3QdZLpNqVgmXeWxXjcG7fEsYE5a8aLgfp0e_oo8nBeOvTUQvETV0mxX8n40qRWjinV6cHW9d56CERzITqjVRvoV26P7G3hu9B3auKbt5SgPww",
+    "/go/v1/AZT8vJjUK5qnaxwYnAGqm2CfNFhFMFNarFUhVBAkgI02Pw380mnNDCwerTsP-hfbF-X9bNKjvDDKExFT_mhAhK9u6HRUyYTZVgO28gElhhmA0toek8-tB0v7mC4cxulOTvwfSCLAgG8lSM2vjtmeEqN6UOHFtBd5Y4sU3S1ZXY9RmHNFQ88FdjSM5guLYvWAXRFMkov8I4mU3It7jJ_2tdVQjScjpyQoYeA8HtdP1eFECJNHaQQP",
+    "/go/v1/AZT8vJjUK5qnaxwYnAGqm2CfNFhFMFNarFUhVBAkgTRWzDS-5_r7rZPDvSBgCWKmp8zrnZKiB88cfLQsqf6KNgZGlQP38KXUi0qtG9Ev4-3c-imZ8xPAWRUtyQP7_Td3SHbCbH5WEDLMw4WeKFi1rJANv3qR1zaQM2gYvKdkRc7ft5orOZvFswaDkO5p8bfyioaL4dkOwp84Xj7UQQRyXjlx4ANHa0ucrnVFVgP8Dg",
+    "/go/v1/AZT8vJjUK5qnaxwYnAGqm2CfNFhFMFNarFUhVBAkgg-oWj7T72ujeSuDdNo_3ewrqFjcgavi-APOMnDFH2zgQ5RSNNOTvPeFE14TJPLQ2MjYnDiRz0uSI5rKjKdbsp3ppC7zlbx7cnrChnJ7p9Rw-KXZryC4x_wH3gAUI2-bXUqp0cjCjj6yetVH3PDzL8aTm4eNa-0mRgDCPSBSNsWR3AGByYPpPAEP",
+    "/go/v1/AZT8vJjUK5qnaxwYnAGqm2CfNFhFMFNarFUhVBAkhO7EDrDBKRtLg6406U22CUhsFv7j18xcbpCtYWY2QxWBZ6aCm3DibwKqXqMXuH_oz0_53_5XwQUCbDR2UwHX2at982jCJ4XuRqORSaPGE5ajd-pCxAog6vJrDXV4GD8D-_DwOwGXwoRQ4EWuimX7Bw",
+    "/go/v1/AZT8vJjUK5qnaxwYnAGqm2CfNFhFMFNarFUhVBAkhbqIFx90Cq6pGEnWDWbFYGSBorkFDTNBZG7VYhRHYs__OkO-afPb_IDX3rUZdz7KR6XuMpcebf8vP_aGot-To8TWRWK8FidgcDSiMglEUJXek7nL1oAqs_2lhDNPp8WeFzzpt6tLcCa45NK67HgJ",
+    "/go/v1/AZT8vJjUK5qnaxwYnAGqm2CfNFhFMFNarFUhVBAkhudmXFAdjxFPGM4v00XAw50I6sRWphG6i0BfhnBP02veeUvxva4xV8Gjtpuy42E40svUkMI9bETD1xryAgbhnfvQJyXOnaVfpzuH3rrYZDDe5xx98OyCXkjHdafm3xdXzdSvx8T7avHdXSdPQwLUzNlaTE5xVPP_W6tmBiM9VgbzD1OJoezJE8chSbmcEhoKAYphAQ",
+    "/go/v1/AZT8vJjUK5qnaxwYnAGqm2CfNFhFMFNarFUhVBAkhzI3A-49KWQQ2_LR2pYF4oem_aXOLA7hrHXBMgPF5qY8J6lTMIMj0LakgfU4mel5SZUWf_vE8dxaHPMreSdWgvInNh-NuWT7L3S1AGMqOLV0Z2bgfq72xpS6-MSW_of5S84-6xwd_0JoHcpfVyAwhO3EUfsIbeMoDLC44u3GfcxTURdrJHWSsZTTOQ0",
+    "/go/v1/AZT8vJjUK5qnaxwYnAGqm2CfNFhFMFNarFUhVBAkiATKaIo4QFi4KZHKZAc29PUhiiNBZnbUoxy6yYAeaK7i0nfFcLS_7ZDGogR_RJsgrR8C7viW23rH0ZjmEF4BxrsZg-ousT7DBxuIUbkMj7hAmYkVJPzfKOHmWXcMTApzZIRAtcsq4leEuCRfOpz87Xaa7aOoaEVWvRybxOOHxH_LcyzrfuSD9tewuxC3WYLbF0Sei-vxIUcD",
+    "/go/v1/AZT8vJjUK5qnaxwYnAGqm2CfNFhFMFNarFUhVBAkiTMkyyd_hw43BKUVcZ535JLPVYCHK_x0KrJRFUDHGhOlUbn30nnUolLOnR76LBfI4q78lUEHECjL9zx9pUeB-Wev5weUjsp-9-fni8ItJ-qyB8RsFZXVBTu0lSTlrJW1Go5bvxaehJireiMYTcA-Q7yit5m0dvsF"
+   ],
+   "dropouts": [
+    "census.gov/library/publications/2026/demo/p60-289.html",
+    "census.gov/topics/income-poverty/income.html",
+    "dictionary.cambridge.org/dictionary/english/income",
+    "dictionary.cambridge.org/us/dictionary/english/income",
+    "en.wikipedia.org/wiki/Income",
+    "incometax.gov.in/iec/foportal",
+    "investopedia.com/terms/i/income.asp",
+    "irs.gov/filing/taxable-income",
+    "law.cornell.edu/wex/income",
+    "merriam-webster.com/dictionary/income"
+   ]
+  },
+  {
+   "query_id": "fssai__delhi",
+   "new_entrants": [
+    "epaas.fssai.gov.in/",
+    "fcstraining.fssai.gov.in/apply-for-lic-and-reg",
+    "fostac.fssai.gov.in/index"
+   ],
+   "dropouts": [
+    "eastregion.fssai.gov.in/",
+    "fssai.gov.in/business",
+    "fssai.gov.in/cms/food-safety-and-standards-regulations.php"
+   ]
+  },
+  {
+   "query_id": "pollution-noc__faridabad",
+   "query": "pollution NOC consultant Faridabad",
+   "from": 2,
+   "to": null
+  },
+  {
+   "query_id": "pollution-noc__faridabad",
+   "new_entrants": [],
+   "dropouts": [
+    "filinglab.com/faridabad/pollution-noc",
+    "indiamart.com/drishticonsultancy/pollution-noc-services.html",
+    "indiamart.com/proddetail/pollution-noc-services-2858179552455.html",
+    "justdial.com/Faridabad/CGWA-NOC-Consultants-in-Adarsh-Nagar-Ballabhgarh/nct-14442421",
+    "justdial.com/Faridabad/Pollution-Control-Consultants/nct-10380535",
+    "spectratestinglabs.com/noc-monitoring",
+    "udyoggrowth.com/pollution-noc-gurugram-faridabad"
+   ]
+  },
+  {
+   "query_id": "page__bihar-gst-consultant",
+   "new_entrants": [
+    "/go/v1/AX7YalbKrsxeaxwY2AFdgwgm2P7ubypdQbU8livJgB-0qAJ4rPXco90jiOzMuIM4dZJEn9XctV_D0_w0aL1RyC3pY6r_NhRInfX_aF3r37zmXR9_9AInmo88rxO3yD8HL6XXibrlgp4RgKhpN5QoCYtwqkwwTNcaotmAHIVypmLLMSCWHLPwBA",
+    "/go/v1/AX7YalbKrsxeaxwY2AFdgwgm2P7ubypdQbU8livJgZu_WMi1Lxkba2Vjgc8xf-DpBxTcELScp5Xh-0v8ze-GNGrcsEEK89Rt4DjfyLxRhaFO1VHe_kv2ttmIbL9dPCb_3q26jllQuXhoc71zlgTz9oPOW2ZBVNYLYmhk0bcpyCN1Ya4SOK1Dyp9N8BPWBnrgr8sfNFQfEoyAMzcD",
+    "/go/v1/AX7YalbKrsxeaxwY2AFdgwgm2P7ubypdQbU8livJggqAD-u7yMUhauSRXR9IJ7gjnb8NUiOPGw8m20Zy9Udh466J_gvAvNIK-zLKGFXXCOJiFzdtsgrFF-dHkOBBsJXtsP4HZ6PXaMXqtUaqMpma-Z5otd4Y6MhNnDOuLH-xc52KJ8Az5JUkpsiOGxHuCGjkMAY",
+    "/go/v1/AX7YalbKrsxeaxwY2AFdgwgm2P7ubypdQbU8livJgxPvp7OTbRfnaj-ApRpet6n-gwFFVNi848TYzyxoSse5rIbTCYUIhncDet6eAu4a7bKePkPxvOx2x1oM-WLvdhFw0y6gO_46ypl-t1oeDNQv69Ub5eg1X7-m5Q76RM9pIo0RcpubVNdNSrlBMkHZTTo_DzZxnQg",
+    "/go/v1/AX7YalbKrsxeaxwY2AFdgwgm2P7ubypdQbU8livJh-2n3T7mi_3ProGgq5mVWIts7PEeEhNibZLQefatLcFvqqs2Mn5La-W7VllDuF4WRiJUq_ogNAYGwv-bCezSLXPKCGUkQ0Pr4bGzEoGXe6b8soeMBGlpdQaKCGv4dAFuUrnnE_pXEBP8mnlgGHM9LsJn5W4jKNZbt3IYALQVDhtEikyijmvKvy-5Ptw4Cg",
+    "/go/v1/AX7YalbKrsxeaxwY2AFdgwgm2P7ubypdQbU8livJhHgVc6Y4dSHUg6Bwk6ecfrHdIsoTp8FfuMSfUpLBIhxs5SFgIHbCZvkupzeayhSND20bFiqv_Ac1sKv61fqVxGcUxi1aYo-9xHam1hQDExx9HMOHoP5Odrry50TOpBhNollG3gP-CDLPwfHOSdslXkrfbOSFfKelt-btonaoWsdADw",
+    "/go/v1/AX7YalbKrsxeaxwY2AFdgwgm2P7ubypdQbU8livJhcnA3lBEZQBBHWnFlQZLA7ZWMd-pFtc1uuPlqup4GtOhbxbN5lUVqo0k8cElKYctY2Uw7tDgznNvYaZeMttpn2IaNNBGzd-C9YeZEiZlEvi97KDaJ87VTZAd1EvP4ssQH2orVxPYFl6ze8pN6sWvtihQvENusVjmJKGYARgF",
+    "/go/v1/AX7YalbKrsxeaxwY2AFdgwgm2P7ubypdQbU8livJhhETdr4kjU23bruQBeAZr2SWZbwXXBzpK-2Dy9CABThkMacH9cm_PV1J8F0YHxA2nVMkSzeDtlfG3eWXye9u3hJl3g_gICanFniwzciERRfjhXV0lJsuTY64sE6soUXegAQroPyADD71cYnv1C0F6wzFU6EP",
+    "/go/v1/AX7YalbKrsxeaxwY2AFdgwgm2P7ubypdQbU8livJiMin9SWffB7bdBXWpFuW1TPiKQhROtS6uUzNbXAFNQJDbJaq_6qgTZXeVTp2yG4qM7cV3G42USBImjiOD64A95uxMHkT-dMJyxK02SIWW-b1fx3rqqOZUoO8acMdwQeibobw1oIwsfWrlcghA1AFOMNpDhg5qq5skI9JiG6SK_bmz7vHYEcH",
+    "/go/v1/AX7YalbKrsxeaxwY2AFdgwgm2P7ubypdQbU8livJieZqb8SmJPN-VGzcYs3P8GFkusSx6IYGCAqzShG65-urukupeqgaaFoIvpTvRO2ozi_sm5VUGg2htSZpYtIzjmNT5AO765p_CNhT9pdyzGYTAseI3U8AtjW1LScTNQ0l9HvaCNr4fZKFCOKt1RME8Ukw2PHURAUlaTrvdAg"
+   ],
+   "dropouts": [
+    "britannica.com/place/Bihar",
+    "en.m.wikipedia.org/wiki/Bihar",
+    "en.m.wikipedia.org/wiki/History_of_Bihar",
+    "facts.net/world/cities/40-facts-about-bihar",
+    "m.timesofindia.com/topic/bihar",
+    "simple.m.wikipedia.org/wiki/Bihar",
+    "state.bihar.gov.in/",
+    "tourism.bihar.gov.in/",
+    "tourism.bihar.gov.in/en/about/bihar",
+    "tripadvisor.com/Attractions-g297591-Activities-Bihar.html"
+   ]
+  },
+  {
+   "query_id": "pollution-noc__delhi",
+   "new_entrants": [],
+   "dropouts": [
+    "aravallienvirolab.com/",
+    "biz-maestro.com/pollution-noc",
+    "drishticonsultancy.com/pollution-noc",
+    "factorylicence.in/pollution-noc-in-delhi",
+    "lawgicalguru.in/pollution-noc-in-delhi",
+    "psrcompliance.com/blog/pollution-noc-in-delhi-ncr-cte-cto-process",
+    "sagarncompany.com/pollution-control-consultant-in-delhi-ncr"
+   ]
+  },
+  {
+   "query_id": "page__bis-certification-isi-crs",
+   "new_entrants": [
+    "bis.gov.in/?lang=en",
+    "bis.gov/",
+    "bis.gov/bis-seminar-schedule",
+    "bis.org/",
+    "data.bis.org/",
+    "en.wikipedia.org/wiki/Bureau_of_Industry_and_Security",
+    "media.bis.gov/about-bis",
+    "media.bis.gov/news-updates",
+    "nyc.gov/site/buildings/property-or-business-owner/bis.page"
+   ],
+   "dropouts": [
+    "bis-certifications.com/what-is-bis-certificate-indian-bis",
+    "bis.gov.in/product-certification/product-certification-overview?lang=en",
+    "bis.gov.in/product-certification/products-under-compulsory-certification?lang=en",
+    "indiafilings.com/bis-certification/how-to-get",
+    "indiafilings.com/learn/how-to-get-bis-certification-in-india",
+    "qbitsenergy.com/glossary/bis-certification",
+    "standards.bis.gov.in/website"
+   ]
+  },
+  {
+   "query_id": "pmfme__ghaziabad",
+   "new_entrants": [],
+   "dropouts": [
+    "facebook.com/",
+    "facebook.com/login.php",
+    "l.facebook.com/facebook",
+    "l.facebook.com/r.php?display=page",
+    "m.me/login",
+    "meta.com/en-gb/facebook-app",
+    "upload.facebook.com/login/identify"
+   ]
+  },
+  {
+   "query_id": "gst-consultant__delhi",
+   "new_entrants": [],
+   "dropouts": [
+    "apnagst.com/gst-registration-consultants-in-delhi",
+    "corpbiz.io/gst-consultant-delhi",
+    "gst-consultants.com/",
+    "justdial.com/Delhi/GST-Compliance-Consultants/nct-11615913",
+    "justdial.com/Delhi/GST-Registration-Consultants/nct-11378547",
+    "murlichandak.com/gst-consultant-in-delhi",
+    "taxgst.in/gst-consultant"
+   ]
+  },
+  {
+   "query_id": "page__school-affiliation-consultant",
+   "new_entrants": [
+    "app.schoology.com/login",
+    "cps-k12.org/",
+    "dictionary.cambridge.org/dictionary/english/school",
+    "eaton.k12.co.us/",
+    "eaton.k12.oh.us/",
+    "eaton.k12.oh.us/224462_2",
+    "ehs.eaton.k12.oh.us/",
+    "en.wikipedia.org/wiki/School",
+    "merriam-webster.com/dictionary/school",
+    "schooldistrictfinder.us/"
+   ],
+   "dropouts": [
+    "allianceedservices.org/",
+    "cois.org/for-consultants-and-supporting-organizations/affiliated-consultants",
+    "iecaonline.com/",
+    "jbconsultant.co.in/",
+    "nacacnet.org/independent-educational-consultants-directory",
+    "professionalschoolconsultancy.com/",
+    "schoolworks.org/"
+   ]
+  },
+  {
+   "query_id": "iec__gurugram",
+   "new_entrants": [
+    "dictionary.cambridge.org/dictionary/english/import",
+    "dictionary.cambridge.org/us/dictionary/english/import",
+    "dictionary.com/browse/import",
+    "docs.python.org/3/reference/import.html",
+    "en.wikipedia.org/wiki/Import",
+    "investopedia.com/terms/i/import.asp",
+    "merriam-webster.com/dictionary/import",
+    "support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
+    "support.microsoft.com/en-us/windows/apps/photos/import-photos-and-videos-from-phone-to-pc",
+    "wallstreetmojo.com/import"
+   ],
+   "dropouts": [
+    "/go/v1/AdAYU0MBm-2aaxq7oAF3ti_R2R12qJIpVrNDu47TBbbi7qLeqyk_x6kgzo4m08eYab66pdmFMEGiLTgmxDPnTVBvt2HYaRjifm37KwCA7IcLt5kZwTOSv7Y7lXmzQuCVgapzElR1YkzQ28oZPFZMsNPODRKh1TAvM6bYzUCIXGihNim1yqCmd-58z6F1OvN3VFo-wrDprsUZwqkea-Xl-ET7vxKS4M7LA6_lFeL-cuEiDicWAdWalFNlUjoLCgM",
+    "/go/v1/AdAYU0MBm-2aaxq7oAF3ti_R2R12qJIpVrNDu47TgEFqNhxtVpAEGsfK8_HtqNZwmb-mvgs0uUIv5XpV9KBv7FR02C9fpYaOo1YYOol8tyS-JXEUEam4KB1sdh6QLNkA3kboE9n26AOouxp-kJJpNDmiN-khd_uyt5JSvParrkxZqh0V1TggZnCEF1g8San5tE7ptSmMvo_GS6ojcyP8onP69a0O6iZ29G4bO0w1SQQ",
+    "/go/v1/AdAYU0MBm-2aaxq7oAF3ti_R2R12qJIpVrNDu47Tg_DXELBnnVoZL0tjs_KD_-WUl1gxBCzsSLgacGziayEO0VJm186IeKKQrkHovfKqHY_yGj9vCzsPVHMjeIJmTae9xfBR3xJiJu68Sd0TbNcp26e92sLji-cdUOGykcDvVxtAJDhWAm_8hY3fEHLnWuqGjlMw1k6u0M_W88LfkqpakcGKYOxU55Gl-jpaqWOZqI4CosxcBy7nhSGfszNlY7Uok9_mrE9zmx5zKkKLGZn6c1WFCIbF24OxDG3vBgU",
+    "/go/v1/AdAYU0MBm-2aaxq7oAF3ti_R2R12qJIpVrNDu47TgfyrRY1uLbQCyQP1ms1R5B0w2bj7ZcSOMsTffctlGtTOUbdBAc6MuKwWtqFfV81_TCDzfzWnnV_7Nw35TmUfw8dDqy16Ctye1LD2g2veB-TbfpWwwoNdKGwPpJydciTrNSVU5nnQDTzgIeH8D-u-xLhHkerEd5z1ZtoLIOTtjRqrJdRt6zOJ8coodvH4DuzdUCEJcx6zBQk7xu3Pagjea4ckshha3wwEgfrF8mCqzT-soFuAUoBeHA1agegvheaVhe-I-NNhKSKYdAQM6gMIaUiEYayVqu14vCJHOJH_ngg",
+    "/go/v1/AdAYU0MBm-2aaxq7oAF3ti_R2R12qJIpVrNDu47TgrMO7LwbWDzZuDMHb7B5yOTNuj0GdjoA5V4L4ifGqgvr7MxM6GBOfSminieEMccXKzsAnQ40hr_J5lkyCrLs70WGgU8Avm5fP5TzYbIK8sB0C1K_q3r5Xvk0AC6tTMkMSfBo2xR_I6Ky-Wewd2MFIhPP1cDfYa7e_CwoP7azubUHRq9ZWEXDj6rwkRT-RSDwnCnD97fLD_fdu4iikwndQQBST6NTLuthCXSpnlQQiaORK6VFGLoM",
+    "/go/v1/AdAYU0MBm-2aaxq7oAF3ti_R2R12qJIpVrNDu47Th4fUf_5hJnNjTz_3v87LxrFjgnSgySR6ozOdslkvN2dnMXfR6IQGJ2jlvnbusaaFPy0FG4ocPwzJqJHD8xjJ0wj6uBqKnyg1iLEC0Y0Mmy70-RVGAYRyIZEO1tTkFkEImIRrJj9A_0j3Xa8vVyibroc8u10CUVBENMjaXJV1hqej1J2-oZvgYfe2MgU",
+    "/go/v1/AdAYU0MBm-2aaxq7oAF3ti_R2R12qJIpVrNDu47ThrPbY-UttKlj3YqwJV23Qozgz-4nnRVirS-IOe7lPJzMHRi2Y1etyPD03nTziukuvByzJJM4nxtt0Ft3NqvD3tFNwGZJtfaiZfaUkfzu9o1Vo6q_d6IhvN_w1UVY9oY1wejq2o_O32PSIdVxj5Xyq-88KF3ySMx7nLZ8sVbdSFOPaoGhoX1NTFAKrhChDww",
+    "/go/v1/AdAYU0MBm-2aaxq7oAF3ti_R2R12qJIpVrNDu47TiPceLqc3q437J8WlKUZTklEkdPzJ6QEXCiXKN_rkverBT9EscN4iUOovKLA-V_KKSGiS78LATKF2OhyLW60j2CJy-BCVEeaO31Ak63D0waawVt7RO3QVOzLbmjusDecdu1DF4ouLtP7Qfl08OAMjGzKrY67hMGwnqSotevviaOSbqzVzyiWr0veENPOZIImnfBcUvq1PF-YZa0qniQFlRPK3ixQM",
+    "/go/v1/AdAYU0MBm-2aaxq7oAF3ti_R2R12qJIpVrNDu47TiVhObHfTPUe-BbNkaJD2sPISTURcl3YAGiwmnZleFfUEzS-cfKDOVSCBTpU_ccmd2ct2AQpE9r80mFu1FSfDf7LUDP8RDNOfh65Te3PistR-STr3qOOnUaWDpDc0kL1kuRuIIhFxE3TAn0UrybN97ARPccny-Sm40ywRCCULtzGsLH-v1Uz6PCOoLdSoBQ",
+    "/go/v1/AdAYU0MBm-2aaxq7oAF3ti_R2R12qJIpVrNDu47TijSZIYEWbf8OyXH56d0T2dfPMRKHqY16l30bMJbWRfq_uA0og0G3l6JozZBW8fnRgzbSOQzD5_LILVVlO4ZsUK0PKNWpVEAKpsVGOFTO4dgLZ1qatE5JAKmiqRQuhaHb44AwQ44KtE2-nuHnJfmC7BXICi7zOK8EMBCwX32A-qjfkT8YXQLNzFrprvUqJjS2Zeim1g0"
+   ]
+  },
+  {
+   "query_id": "shop-act__delhi",
+   "new_entrants": [],
+   "dropouts": [
+    "caindelhi.in/shop-establishment-registration",
+    "juststart.co.in/blog/delhi-shop-act-registration",
+    "labourcis.nic.in/",
+    "labourcis.nic.in/FSE01_Registration.asp",
+    "legalraasta.com/blog/shop-and-establishment-registration-in-delhi",
+    "legaltax.in/shops-and-establishment",
+    "mcdonline.nic.in/gtlmcd"
+   ]
+  },
+  {
+   "query_id": "ngo-12a-80g__ghaziabad",
+   "new_entrants": [
+    "bbc.co.uk/bitesize/articles/zsdv7v4",
+    "britannica.com/topic/nongovernmental-organization",
+    "candid.org/help/researching-verifying-nonprofits/ngo-definition-and-role",
+    "en.m.wikipedia.org/wiki/Non-governmental_organization",
+    "grantstation.com/gs-insights/nongovernmental-organizations-ngo-examples-purpose",
+    "humanrightscareers.com/issues/what-is-ngo",
+    "investopedia.com/ask/answers/13/what-is-non-government-organization.asp",
+    "onlinedegrees.sandiego.edu/ngo-vs-nonprofit",
+    "sciencedirect.com/topics/earth-and-planetary-sciences/non-governmental-organisation",
+    "state.gov/bureau-of-democracy-human-rights-and-labor/releases/2025/01/non-governmental-organizations-ngos-in-the-united-states"
+   ],
+   "dropouts": [
+    "/go/v1/AWrClIlA67m6axrCqAF0IansTRSn4x-yu-i85eJvg5YxOVQaVRxEnUpvokQuv4JrTUWwxUBidQNMSDBef-6vPc7SWzW6n9NpVbBIc3at0RaKonxZ2mNsMayOOS37MIA0-dVQibxgX0ZHCO__mxXVFOnAFptT8J-hPNhBS4pme-v2LjQfq-D3vKV7t53BLlY6WEa_pJN5eHPOb1Sq7nNyrtS4m1_86MfP9dTbEgoV0UL_mfE-TNFdk1T0GpUIJw4",
+    "/go/v1/AWrClIlA67m6axrCqAF0IansTRSn4x-yu-i85eJvgGFPCXenZ5duVTBzDS3Q1rOSUTfNi5T8geN_izQEk_R6lTrEcdTA55_dnZ_-ksXlR9LQdU2L90a5qKuISTuz9Q86vTB7IFWxpvPylytGjfiP8oNV_rj4WgjlCt_rDEJh-ukAslUwvPyoTyHis0Oztqx-oSRVIJs9INpU-MWXc72QktQ6FxjH0Bd0o-Ze1txiekvOdCB8WWTiM3TjalcpDQ",
+    "/go/v1/AWrClIlA67m6axrCqAF0IansTRSn4x-yu-i85eJvgXn6GK1bVfsCls7K6rEiFEtdXCSE_jyPXp_jwOQ7lYVyKyIdyQuvDEgIGTsly5vBBOG_Kt6zGRlBKHU7wEx8fsghIP5YzYiD-E_WQW55u4EZe72rbgPJ-gXULdJblyy4LfuCLz00BzUwK6S46Ilu9aKfEg71fSR0f0cR1lyz1Nsxi-1YF1Nl8kfmt_O0sG5N7IIO",
+    "/go/v1/AWrClIlA67m6axrCqAF0IansTRSn4x-yu-i85eJvgnsg2yKDqAvRRcn4rmDX2AYsCT1yoeAwV8vgJhh9dF14r0RcCrxFapMiFaMMiBi9ty-bvDGmIyDlngFLxOHCIOTLPGx8BUjLcYZ7nyp2CxkUlfY3TXHOz_Goqs0iGB1EwNsp5WZkDzjDSDlwwjHIq7qn75pF832PDyQheZ7mfZZhYeE_Go581bt0b9GMFq8dkHWp-FU1KMTOpFcPDnsM",
+    "/go/v1/AWrClIlA67m6axrCqAF0IansTRSn4x-yu-i85eJvhFmq33IeK4e0eHMQ6A3BcNgIFevZcriK1IVtiNVuzgYvFfimAZHCT_b0vS-0T1969MU2SPVb7pOiLNAFfEyJ4lSkru-2laWO0zYFozEmrk35afvC0P4ibZY9FYvzVcLf-BnZfgdNNOo1nnpV597cIWEcHp05TxRTPysVlqDVhslXoO-u7fstNrLZ1JFEi-9XCqgP-JHpBw",
+    "/go/v1/AWrClIlA67m6axrCqAF0IansTRSn4x-yu-i85eJvhVMrQ6Q7Y3baJlWhLKIhEYtMZSSGEKN15CKwxMfnYn9OAkgT7X5IeRoANnhVcYMbG6S1wMS3Q7ddXSlq6iF6m9SPoSf3dFOZK8W6gbHJGKfXx6PDtx4FoYIw0-Gk6utGU-I2uFuVJfnC2jbXSybvYZCW8LMS8kiT4ffraQ-5i3kgUERAYzn03DkoIbD0IDpoWsYP",
+    "/go/v1/AWrClIlA67m6axrCqAF0IansTRSn4x-yu-i85eJvhxu-8lCnzM-MV1bXUmTkHiF8As0nvegfGGIHM1eagTvkKC2A5rBgusS_rOxdrVH21cH66AtCj-CVr_1uGGI50QoGRQa9xsF31vXtQTFWq2ZbHAZ_ovO5bDH3fQCKIxRWrqGSrCJs1zA1HZxPgeMDMLPhYeby91J43AACdI_JS4z2E6j0oSRuxWez5AQ",
+    "/go/v1/AWrClIlA67m6axrCqAF0IansTRSn4x-yu-i85eJviGMwR3utlWsc9L1S1vwTcPOv4yov0HSUUtzaAyt6sAcR7Jryez8rkGEZS9RzbJq3Ph50fXVlaVeiyezWOfO8ZiwyK25ng8IPtXrk8w_4gMAYJifjeQa7lytp9rItPCKbvzVFcg9T9SKn3zVW3-icxtOVvIKJbA8Lcf_Mdyob3MASy4kXIfEXAbX1x_glXh7IZDMVzLZ1KVgCL96e4XncDQ",
+    "/go/v1/AWrClIlA67m6axrCqAF0IansTRSn4x-yu-i85eJviXePSQjBi3qy1clTKTRvR0lepHdxtqOj100362C7yFgPTt4dSuQBi6vxMG8-vhmtJ6ppMHi0lm3xojhoxk0ccEmmtCi0Z-wLQG7rfJ7rzgvKSlr_5F55QvWGsQin5dt11zBNnosg4K7RhBR2H-BieWDJK1DWtK5xJWpP6D9aiLCmIPmvElDEcqMgxPyMOjDvYDNoAA",
+    "/go/v1/AWrClIlA67m6axrCqAF0IansTRSn4x-yu-i85eJviw5DDZhIYMSiBqWC4zAiX9ZJS36sB_jE9WL47pYiINVOS6xo1tkhHuPJzejTmq4hUHu3EM0v_ummHOohxDtHj0ehNCTbZbzga1_R9QnkY4NgHhhbcvKjZ4eOi0_GLbN5Ld6VtP7RnbR-2RYHinU0qwooMSs8RwcrydPUM2c-jmcftMWTNIaenMH8pJdjUYomwDacs_PrVjI_JA0"
+   ]
+  },
+  {
+   "query_id": "shop-act__noida",
+   "new_entrants": [],
+   "dropouts": [
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEgPGk-uPNRHJzKUPsmxL6Brh5Mchc-X_eayBKSFK7JYX0lW5TUfKvNCEITxG1Cxk45f8ryBufqbZvVRo5lUB_u-HnwDzbG4MYMHJws4JI5Nwtf9GrmFP7EmAiWBIKmA8aLEPRyQvH0xGA0VeYvorZWy8os4f6wnTYx1DbygWP-cpoifHQP__RXTKyfqaB-TTrP9ED",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEgXDX0QFV6b5Qg4Fu7G8zqNA9u-g-Ynv3sqg_55xhFEM-TyZ442P33qvxcihbKHayUuwy7b4WIo5Mex8-vl5YqWRfSies7gTzAQ3kSEYx7gEBr-xT4hlGhuD164LaWRQYJvY7muwWFWDUpsU-vR_FjbYYJISbjx58Hxo1Z__AKllDjVJ2jti0AJijlkYTiPnTLHQO",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEgvUcsyJWglHkkg2FxQHEFKXPRV0gDjygvSObwOPxOGsMHpmP_Mny8dbagjjCw7ikX5v44j48_fZiY1Qd5d-m5dHprIEIkJ98OUfSlVba-S92Aqu2YRU19kCmEGohdNkAQo4mhXClI7xYd9kolblFSlkEzHwX9pYZC8UHk0WzgTO20DZ4cyEMC2ZBSatQ8f67CPEF4jHzAy6KXSwzG9qEn_3qL8s0RSv1jwkpNE67IS1BskBzwRLWiV1yWV_yok-0fMCElzi5Pwqsx5ENThT5liUpBEhDIOvkCA",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEgx_gZ4G3LqE3TmvzyhoPhIsJJeAfqMdC-Q_C-FRNn5r5szFnsA5htcrZ-dxKNXv1xsMxK_0UoSw05tL8tWfwV-UUADO_9jnoCeSltyC9WV0PSQuZzfL2K_YEgrLhn64ja5hJkCP5LyJhFIphlvxmM6pKnxH-yzmKjbK_RXKg0QbA_mGNFDT9q8mMEsm5V6wOOB0xMnuYXMnYCOUXUeMK",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEh3u8zzxoDiDWfKqoGuVD4817GrPSI4ffvmo35IMT-_wmClHIV_IL0rca6KRjAoWgFdLBwLp1zMugZ80rNnWbjfCiBpilH_57r8mdGsyp1BaaN-B0d3gI3r8SFR9MGFeFbHGOhkaPMcgUt8-msxB7miVXOn8KkorAJKBT193UaFVPXL-OawAXp0u6M6mDvqCHXI5rKmkEfT-u6lwA",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEhG7SZbocz3C4KSzdLvg9Ewg8aPGkpTcyi7n2hMkYr1ktfXsNtF_pasSXy1PPggxSC4yeJSUEX03DFXgw3tKNO1wxRRkWtRhLvTrTi4QXcYzX_iWDOWpcI32YJv6snhuyeL5rAnAkRpUT78bAk0sCnbpRQvAVjfX3ugmeq0VEAgbNEpfpWXO-pvNmEBCviWqkxEEukS0SQ6NtFWb2dlTb_9sgnBuHBQ",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEhT6sFpYO3SKXYdpfZF7JR5OKx9mrvmo4oP5HollfvFCPt_8NrJWHPEOJDtJ3d_-sbf2Af0dmi0TrXJBBotfpZILGyypcHmn2hnUqhm_FKXnmWWBtPwK3e3WLQuRu7bUElVZiSvuNssWFwUlVPMSJX6bXeWGZiFEj7IE9tJPrInrW4xVHUoiNh8F35HLaUvj3iAQ",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEhpLFIYDoc8T0iOgniCoA_264SwIe7eBW0x2JBvLJEiTfR1VRY5elC3X2_EZ6IIYXMpc-d7kHa28ZTqlVZs8t9Jn5xUy3Tt6_IJHO9bIyy49EnLxePJsb1p0ZnJhGrybc7VwuIDqY4210TswfqRsaD3WGgCBoBrfPjh3RihXtbI_rMlHznPYB",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEiOnx5PNx_x7oxiJZH1ckd1pZ5fv7XwXqOn0zgTnF4pEnlA196cUwuE_9JQWeYy9xfCnBD4tzYpEtjoJ0gngfiiizF9riM3XZxfbGfbzqnyHwp9FaqwwSkpgOl2Iiuotr-MamCua5yP8CcRzCNN-4lP5Sjjm1i0wjCDkUGUZw77e6ygdUVte_94F_G2SDEtRjLAvNDQ",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEiUSzm1FYoQ0NxKB8PUK4IO0PiioVdLb4f2JmnAe1evjxagQmSUl2EnGarTifCBc0A7d0w0zaPU_1VKZMSvMyC_7nfoBwG5QTL-S02jUSvY6qd-vmaPsf-n9XAqCuE99jcycHQTsdKQbQy8Ev5SVpUFu6w7fAYmTI1HmaQpzY3lHArkJkLY1uNL0sypnLdWGPpO297PCDvJm6PwW8v9GjSTuPJQA"
+   ]
+  },
+  {
+   "query_id": "itr__3",
+   "new_entrants": [
+    "dictionary.cambridge.org/dictionary/english/belated",
+    "dictionary.cambridge.org/us/dictionary/english/belated",
+    "dictionary.com/browse/belated",
+    "etymonline.com/word/belated",
+    "grammarist.com/usage/belated",
+    "merriam-webster.com/dictionary/belated",
+    "merriam-webster.com/simple/belated",
+    "thefreedictionary.com/belated",
+    "twominenglish.com/belated",
+    "vocabulary.com/dictionary/belated"
+   ],
+   "dropouts": [
+    "aaptaxlaw.com/Income-tax/last-date-for-late-fling-of-income-tax-return-up-to-what-date-belated-itr-can-be-filed-with-penalty.html",
+    "economictimes.indiatimes.com/wealth/tax/incometaxindia-july-31-2026-itr-filing-deadline-for-fy-25-26-what-happens-if-you-miss-this-due-date/articleshow/132379796.cms",
+    "incometax.tools/india/itr-due-dates",
+    "jiofinance.in/blog/itr-filing-deadlines-and-penalties",
+    "livemint.com/money/personal-finance/belated-income-tax-return-ay-2026-27-how-to-file-late-filing-charges-and-what-you-may-lose-11785906017056.html",
+    "taxguru.in/income-tax/itr-filing-due-dates-fy-2025-26-ay-2026-27.html",
+    "taxguru.in/income-tax/not-filed-your-it-return-by-4th-august-file-it-now.html"
+   ]
+  },
+  {
+   "query_id": "pmfme-2",
+   "new_entrants": [
+    "cybo.com/VI-biz/moes-fresh-market-redhook",
+    "facebook.com/moesfreshmarket/videos/welcome-to-moes-fresh-market-redhook/381816766330303",
+    "foursquare.com/v/moes-fresh-market-redhook/543725a0498ee8034f1d270a",
+    "mapquest.com/us/virgin-islands-us/moes-fresh-market-redhook-796641250",
+    "mindtrip.ai/attraction/red-hook-us-virgin-islands/moes-fresh-market-redhook/at-MI1ZkzEj",
+    "moesvi.com/",
+    "moesvi.com/moes-red-hook",
+    "visitusvi.com/listing/st-thomas/5443/moes-fresh-market-redhook",
+    "wanderlog.com/place/details/491502",
+    "yelp.com/biz/moes-fresh-market-redhook-saint-thomas-2"
+   ],
+   "dropouts": [
+    "labhgrow.in/bank-schemes/pmfme-bihar-loans-subsidy-extension-march-2027",
+    "muvsi.in/pmfme-scheme-guide",
+    "pmfme.mofpi.gov.in/",
+    "pmfme.mofpi.gov.in/mis",
+    "pmfme.org/",
+    "pmfmeap.org/basic-page/guidelines",
+    "pmfmeap.org/sites/default/files/2026-10/PMFME+Extension_upto+31st+March+2027_0.pdf"
+   ]
+  },
+  {
+   "query_id": "page__eway-bill-detention-section-129",
+   "new_entrants": [],
+   "dropouts": [
+    "desimachines.com/blog/e-way-bill-penalty",
+    "gstinapi.com/blog/e-way-bill-penalty-and-detention",
+    "gstreconciliation.in/articles/GST_EWay_Bill_Detention_Penalty_Section_129_Practical_Guide_2026.html",
+    "spandsclegalandtaxationservices.com/blog/gst-e-way-bill-penalty",
+    "subsidysetu.com/blog/e-way-bill-detention-section-129",
+    "taxguru.in/goods-and-service-tax/gst-bill-expiry-vehicle-breakdown-detention-confiscation-legal-position.html",
+    "taxguru.in/goods-and-service-tax/gst-goods-detention-section-129-bills-penalties-reforms.html"
+   ]
+  },
+  {
+   "query_id": "page__land-conversion-clu-consultant",
+   "new_entrants": [
+    "support.google.com/accounts/thread/100248927/why-can-i-see-someone-else\u2019s-passwords-in-password-manager?hl=en",
+    "support.google.com/accounts/thread/3815592/my-google-stored-passwords-have-disappeared-how-do-i-recover-them?hl=en",
+    "support.google.com/chrome/answer/13068232?hl=en-GB&co=GENIE.Platform=Desktop",
+    "support.google.com/chrome/thread/198958890/chrome-data-loss-and-retrieval-help?hl=en",
+    "support.google.com/chrome/thread/219994432/all-of-my-passwords-have-disappeared-from-settings-autofill-and-passwords-can-i-recover-them?hl=en",
+    "support.google.com/chrome/thread/228401481/google-chrome-is-trying-to-fill-your-password-how-to-stop-this?hl=en",
+    "support.google.com/chrome/thread/275087709/chrome-s-saved-passwords-password-manager-auto-fill-not-working?hl=en",
+    "support.google.com/chrome/thread/305150574/i-want-to-delete-my-passwords-or-stop-autofill-on-one-device?hl=en",
+    "support.google.com/chrome/thread/320359052/extract-chrome-bookmarks-after-computer-crash?hl=en",
+    "support.google.com/chrome/thread/331754532/lost-signed-in-google-chrome-profiles-and-their-saved-informations-passwords-bookmarks?hl=en"
+   ],
+   "dropouts": [
+    "en.m.wikipedia.org/wiki/Land",
+    "land.com/",
+    "land.com/Maryland/all-land",
+    "land.com/United-States/all-land/for-sale",
+    "landrec.msa.maryland.gov/",
+    "landsearch.com/",
+    "landwatch.com/",
+    "landwatch.com/south-carolina-land-for-sale",
+    "zillow.com/ga/land",
+    "zillow.com/us/land"
+   ]
+  },
+  {
+   "query_id": "public-ltd__2",
+   "new_entrants": [],
+   "dropouts": [
+    "carajput.com/learn/directors-in-a-public-limited-company-under-companies-act.html",
+    "companyji.com/learn/minimum-directors-in-public-limited-company",
+    "legalsuvidha.com/blog/minimum-directors-and-shareholders-by-company-type",
+    "mylegalbusiness.com/blog/minimum-members-directors-required-for-a-public-company",
+    "registerkaro.in/post/minimum-and-maximum-directors-in-public-company",
+    "slideshare.net/slideshow/qualifications-and-duties-of-the-directors-of-public-limited-companies/40319204",
+    "taxaj.com/learn/minimum-number-of-directors-and-shareholders-in-private-limited-company"
+   ]
+  },
+  {
+   "query_id": "iec__ghaziabad",
+   "new_entrants": [
+    "dictionary.cambridge.org/dictionary/english/import",
+    "dictionary.cambridge.org/us/dictionary/english/import",
+    "dictionary.com/browse/import",
+    "docs.python.org/3/reference/import.html",
+    "en.wikipedia.org/wiki/Import",
+    "investopedia.com/terms/i/import.asp",
+    "merriam-webster.com/dictionary/import",
+    "support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files",
+    "support.microsoft.com/en-us/windows/apps/photos/import-photos-and-videos-from-phone-to-pc",
+    "wallstreetmojo.com/import"
+   ],
+   "dropouts": [
+    "dir.indiamart.com/ghaziabad/export-import-code-number-services.html",
+    "ghaziabad.idbf.in/in/307786/Import-Export-Code-Consultants",
+    "justdial.com/Ghaziabad/Export-Code-Consultants/nct-11157025",
+    "justdial.com/Ghaziabad/Import-Export-Code-Number-Consultants/nct-12154746",
+    "lawssolute.com/services/ghaziabad/import-export-code",
+    "napmeridian.com/import-export-consultant/ghaziabad",
+    "registerease.in/services/import-export-code/ghaziabad"
+   ]
+  },
+  {
+   "query_id": "ngo-12a-80g__patna",
+   "new_entrants": [],
+   "dropouts": [
+    "indiafilings.com/12a-80g-registration/patna",
+    "legalfidelity.com/12a-80g-registration-online/patna",
+    "ngoaaptak.com/",
+    "ngoaaptak.com/12a-and-80g-registration-in-patna-bihar",
+    "saketco.in/ngo-registration-patna",
+    "startright4u.com/service/80g-and-12a-registration-in-patna",
+    "startupfino.com/services/12a-and-80g-registration-in-patna"
+   ]
+  },
+  {
+   "query_id": "agreements__5",
+   "new_entrants": [
+    "en.m.wikipedia.org/wiki/Lease",
+    "merriam-webster.com/dictionary/lease",
+    "propertyshark.com/cre/retail/us/la/metairie",
+    "realmo.com/commercial-real-estate/for-lease/la/metairie",
+    "realty.com/commercial/metairie-la",
+    "zillow.com/metairie-la/rent-houses",
+    "zillow.com/metairie-la/rentals"
+   ],
+   "dropouts": [
+    "carfax.com/deals/best-lease-deals-on-cars",
+    "dictionary.cambridge.org/dictionary/english/lease",
+    "en.wikipedia.org/wiki/Lease",
+    "investopedia.com/terms/l/lease.asp",
+    "legaltemplates.net/form/lease-agreement",
+    "propertyshark.com/cre/commercial-real-estate/us/wa/mountlake-terrace",
+    "zillow.com/mountlake-terrace-wa/rentals"
+   ]
+  },
+  {
+   "query_id": "sole-prop__2",
+   "new_entrants": [
+    "en.m.wikipedia.org/wiki/Sole",
+    "en.m.wikipedia.org/wiki/Sol\u00e9",
+    "sole.org/",
+    "zhospitalitygroup.com/sole/home"
+   ],
+   "dropouts": [
+    "dictionary.cambridge.org/dictionary/english/sole",
+    "en.wikipedia.org/wiki/Sole",
+    "en.wikipedia.org/wiki/Sol\u00e9",
+    "instagram.com/mrssole"
+   ]
+  },
+  {
+   "query_id": "pollution-noc__patna",
+   "query": "pollution NOC consultant Patna",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "pollution-noc__patna",
+   "new_entrants": [
+    "britannica.com/science/pollution-environment",
+    "education.nationalgeographic.org/resource/pollution",
+    "education.nationalgeographic.org/resource/water-pollution",
+    "en.wikipedia.org/wiki/Pollution",
+    "livescience.com/22728-pollution-facts.html",
+    "merriam-webster.com/dictionary/pollution",
+    "niehs.nih.gov/health/topics/agents/air-pollution",
+    "sciencefacts.net/types-of-pollution.html",
+    "who.int/health-topics/air-pollution",
+    "worldatlas.com/articles/what-is-pollution.html"
+   ],
+   "dropouts": [
+    "bspcb.bihar.gov.in/",
+    "clearlycomply.org/services/pollution-noc/pollution-noc-certificate/patna",
+    "filinglab.com/patna/pollution-noc",
+    "justdial.com/Patna/Noc-Consultants/nct-10338438",
+    "justdial.com/Patna/Pollution-Control-Consultants/nct-10380535",
+    "patnaconsultant.com/patna/bihar-state-pollution-license-consultant-patna-bihar",
+    "udyoggrowth.com/pollution-noc-patna-bihar"
+   ]
+  },
+  {
+   "query_id": "shop-act__faridabad",
+   "new_entrants": [
+    "amazon.com/",
+    "amazon.com/shopping/s?k=shopping",
+    "help.shop.app/en/shop/delivery-tracking/track-orders",
+    "shop.app/accounts/login",
+    "shop.com/categories",
+    "shop.com/saved",
+    "walmart.com/"
+   ],
+   "dropouts": [
+    "ca4filings.com/our-services/shop-and-establishment-license-registration-in-faridabad",
+    "incorpx.io/shop-and-establishment-act-registration-in-faridabad",
+    "indiafilings.com/shop-establishment-act-registration/faridabad",
+    "justdial.com/Faridabad/Shop-Registration-Services/nct-11156960",
+    "taxless.in/shop-and-establishments-registration-in-faridabad",
+    "yourlawplace.com/shops-and-establishment-license-faridabad.php",
+    "zerocorporates.com/shop-establishment-registration/faridabad"
+   ]
+  },
+  {
+   "query_id": "agreements__2",
+   "new_entrants": [],
+   "dropouts": [
+    "altacit.com/shareholders-agreement-in-india-complete-guide-for-founders-investors-2026",
+    "blog.lawmento.com/shareholders-agreement-format-india",
+    "civilaviation.gov.in/sites/default/files/2023-07/moca_000973.pdf",
+    "globallawexperts.com/shareholder-agreement-india",
+    "lawsikho.com/blog/shareholders-agreement-sha-clauses-guide-2026",
+    "regitom.com/shareholders-agreement-guide-india",
+    "startupindia.gov.in/content/dam/invest-india/Templates/public/Tools_templates/internal_templates/startup_founders_sha_sample.pdf"
+   ]
+  },
+  {
+   "query_id": "agreements__4",
+   "new_entrants": [],
+   "dropouts": [
+    "bajajfinserv.in/rent-agreement-charges",
+    "calcguru.in/rent-agreement-stamp-duty-calculator",
+    "housewise.in/blog/rent-agreement-cost-calculator",
+    "indiapost.org/rent-agreement",
+    "mypgmanager.com/blog/rent-agreement-stamp-duty-registration-india",
+    "taxaj.com/rent-agreement-stamp-duty-calculator",
+    "tools.realestate/s/india/general/rental-stamp-duty-calculator"
+   ]
+  },
+  {
+   "query_id": "dpdp__4",
+   "new_entrants": [],
+   "dropouts": [
+    "compliance.hjlabs.in/terms-and-conditions-generator",
+    "conciergepresswire.com/website-terms-and-conditions-india",
+    "incorpx.io/tools/terms-and-conditions-generator",
+    "indiafilings.com/learn/website-terms-conditions-template",
+    "kpregtech.com/blogs/terms-and-conditions-for-websites-in-india-why-they-matter-and-what-to-include-2026-guide-india",
+    "legaldev.in/website-terms-and-conditions",
+    "wizardlegal.com/documents/website-terms-and-conditions"
+   ]
+  },
+  {
+   "query_id": "pmfme__patna",
+   "query": "PMFME subsidy consultant Patna",
+   "from": 3,
+   "to": null
+  },
+  {
+   "query_id": "pmfme__patna",
+   "new_entrants": [
+    "account.microsoft.com/account",
+    "apps.microsoft.com/",
+    "m365.cloud.microsoft/",
+    "microsoft.com/",
+    "microsoft.com/en-us",
+    "myaccount.microsoft.com/",
+    "myaccount.microsoft.com/login",
+    "support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "support.microsoft.com/en-us/office/lifecycle/officeinstall/download-install-or-reinstall-microsoft-365-or-office-2024-on-a-pc-or-mac",
+    "teams.microsoft.com/v2/download"
+   ],
+   "dropouts": [
+    "infigo.co.in/patna/services/government-subsidies",
+    "justdial.com/Patna/MSME-Subsidy-Consultants/nct-16115919",
+    "justdial.com/Patna/PMFME-Consultants/nct-16284915",
+    "pmfme.mofpi.gov.in/",
+    "udyoggrowth.com/pmfme-subsidy-bihar",
+    "udyoggrowth.com/pmfme-subsidy-consultant",
+    "umsas.org.in/pmfme-recruitment"
+   ]
+  },
+  {
+   "query_id": "gst-returns__9",
+   "new_entrants": [],
+   "dropouts": [
+    "efilingbihar.com/gst-return",
+    "indiafilings.com/gst-return-filing/patna",
+    "industax.com/locations/bihar/patna/gst/gst-filing",
+    "ntaxsolution.com/locations/patna/gst-filing",
+    "taxclue.in/gst-return-filing-in-patna",
+    "taxvio.in/state/bihar/gst-services/patna",
+    "veefiling.com/gst-return-filing-regular/patna"
+   ]
+  },
+  {
+   "query_id": "page__company-registration-delhi",
+   "new_entrants": [
+    "companycam.com/",
+    "dictionary.cambridge.org/dictionary/english/company",
+    "en.wikipedia.org/wiki/Company",
+    "en.wikipedia.org/wiki/Company_(musical)",
+    "gov.uk/government/organisations/companies-house",
+    "investopedia.com/terms/c/company.asp",
+    "law.cornell.edu/wex/company",
+    "legal-dictionary.thefreedictionary.com/company",
+    "merriam-webster.com/dictionary/company",
+    "us500.com/fortune-500-companies"
+   ],
+   "dropouts": [
+    "bajajfinserv.in/company-registration-in-delhi",
+    "complylocal.com/blog/company-registration-in-delhi",
+    "des.delhi.gov.in/des/business-register",
+    "indiafilings.com/company-registration/company-registration-in-delhi",
+    "psrcompliance.com/blog/company-registration-in-delhi",
+    "registerkaro.in/private-limited-company-registration-in-delhi",
+    "stratrich.com/insights/company-registration-in-delhi"
+   ]
+  },
+  {
+   "query_id": "epf-esic__delhi",
+   "new_entrants": [
+    "epfo.app/",
+    "passbook.epfindia.gov.in/MemberPassBook/login",
+    "unifiedportal-emp.epfindia.gov.in/epfo",
+    "unifiedportal-epfo.epfindia.gov.in/",
+    "unifiedportal-mem.epfindia.gov.in/memberInterfacePohw/member",
+    "unifiedportal-mem.epfindia.gov.in/memberinterface",
+    "web.umang.gov.in/landing/department/epfo.html"
+   ],
+   "dropouts": [
+    "aayushmanassociates.com/",
+    "capricornlegal.in/services/esi-epf-consultancy-services",
+    "epfesiconsultant.in/",
+    "esipfconsultant.com/",
+    "payroll.fastlegal.in/services/pf-esic-consultant-in-delhi",
+    "swanassociates.in/",
+    "workforce.org.in/esic-epf-registration-pf-advisor-consultant-near-me-in-delhi-ncr.aspx"
+   ]
+  },
+  {
+   "query_id": "ngo-12a-80g__faridabad",
+   "new_entrants": [
+    "bbc.co.uk/bitesize/articles/zsdv7v4",
+    "candid.org/help/researching-verifying-nonprofits/ngo-definition-and-role",
+    "humanrightscareers.com/issues/what-is-ngo",
+    "sciencedirect.com/topics/earth-and-planetary-sciences/non-governmental-organisation"
+   ],
+   "dropouts": [
+    "humanrightscareers.com/issues/biggest-ngos-in-the-world",
+    "humanrightscareers.com/issues/ngos-usa",
+    "merriam-webster.com/dictionary/NGO",
+    "ngobase.org/c/US/united-states-ngos-charities"
+   ]
+  },
+  {
+   "query_id": "pollution-noc__noida",
+   "query": "pollution NOC consultant Noida",
+   "from": 4,
+   "to": null
+  },
+  {
+   "query_id": "pollution-noc__noida",
+   "new_entrants": [
+    "britannica.com/science/pollution-environment",
+    "education.nationalgeographic.org/resource/pollution",
+    "education.nationalgeographic.org/resource/water-pollution",
+    "en.wikipedia.org/wiki/Pollution",
+    "livescience.com/22728-pollution-facts.html",
+    "merriam-webster.com/dictionary/pollution",
+    "niehs.nih.gov/health/topics/agents/air-pollution",
+    "sciencefacts.net/types-of-pollution.html",
+    "who.int/health-topics/air-pollution",
+    "worldatlas.com/articles/what-is-pollution.html"
+   ],
+   "dropouts": [
+    "dir.indiamart.com/noida/pollution-control-consultancy.html",
+    "indiamart.com/proddetail/pollution-noc-service-2858745615548.html",
+    "indiamart.com/proddetail/pollution-noc-services-2853675822333.html",
+    "psrcompliance.com/blog/pollution-noc-consultant-noida",
+    "shubhienviroindia.com/",
+    "shubhienviroindia.com/pollution-noc",
+    "udyoggrowth.com/pollution-noc-noida-ghaziabad"
+   ]
+  },
+  {
+   "query_id": "annual-roc__5",
+   "new_entrants": [
+    "dashboard.msme.gov.in/",
+    "lean.msme.gov.in/Home/RegisteredMSME",
+    "msmeonline.tn.gov.in/",
+    "msmeregistration.gov.in/UdyamRegistration.aspx",
+    "msmeregistration.gov.in/UdyamRegistration_MinDep.aspx?type=1",
+    "my.msme.gov.in/mymsme/Reg/home.aspx/home.aspx"
+   ],
+   "dropouts": [
+    "economictimes.indiatimes.com/small-biz/msme",
+    "en.wikipedia.org/wiki/Ministry_of_Micro,_Small_and_Medium_Enterprises",
+    "ilo.org/topics-and-sectors/micro-small-and-medium-enterprises",
+    "msme.smsupermalls.com/",
+    "sdgs.un.org/topics/capacity-development/msmes",
+    "vajiramandravi.com/current-affairs/msme"
+   ]
+  },
+  {
+   "query_id": "gst-audit__2",
+   "new_entrants": [],
+   "dropouts": [
+    "charteredhelp.com/gst-notice-reply",
+    "filingsuvidha.com/blogs/news/gst-assessment-notice-response-guide",
+    "ltcglobaltax.com/how-to-reply-gst-notice.html",
+    "myhq.in/blog/virtual-office/gst-notice-reply-format",
+    "taxgarden.in/blog/gst-notice-reply-format",
+    "tutorial.gst.gov.in/userguide/assessment/Manual_scrutiny.htm",
+    "vakilkaro.com/blogs/complete-guide-to-replying-gst-scrutiny-notice"
+   ]
+  },
+  {
+   "query_id": "itr__2",
+   "new_entrants": [
+    "eportal.incometax.gov.in/",
+    "incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/view-itr-status",
+    "incometaxindia.gov.in/",
+    "incometaxindia.gov.in/tax-services/file-income-tax-return",
+    "itr.com/",
+    "itramerica.com/index.php",
+    "itramerica.com/shop",
+    "itreconomics.com/",
+    "itrworld.com/"
+   ],
+   "dropouts": [
+    "bajajfinserv.in/which-itr-to-file",
+    "bankbazaar.com/tax/which-itr-to-file.html",
+    "easyreturn.co.in/itr1-to-itr7",
+    "taxgarden.in/resources/itr-form-selection-guide-itr-1-2-3-4-ay-2026-27",
+    "taxguru.in/income-tax/itr-filing-ay-2026-27-guide-choosing-form.html",
+    "taxguru.in/income-tax/itr-forms-ay-2026-27-form-file-key-changes.html"
+   ]
+  },
+  {
+   "query_id": "company-registration__patna",
+   "new_entrants": [
+    "companycam.com/",
+    "dictionary.cambridge.org/dictionary/english/company",
+    "en.wikipedia.org/wiki/Company",
+    "en.wikipedia.org/wiki/Company_(musical)",
+    "gov.uk/government/organisations/companies-house",
+    "investopedia.com/terms/c/company.asp",
+    "law.cornell.edu/wex/company",
+    "legal-dictionary.thefreedictionary.com/company",
+    "merriam-webster.com/dictionary/company",
+    "us500.com/fortune-500-companies"
+   ],
+   "dropouts": [
+    "anishaassociates.com/services/company-registration",
+    "ascgroup.in/company-business-registration-services-consultants-patna-india",
+    "companyji.com/company-registration/patna",
+    "justdial.com/Patna/Registration-Consultants/nct-10572737",
+    "patnaconsultant.com/",
+    "registrationconsultant.org/",
+    "registrationexpert.in/"
+   ]
+  },
+  {
+   "query_id": "trademark__ghaziabad",
+   "new_entrants": [
+    "en.wikipedia.org/wiki/Trademark_symbol",
+    "sosnc.gov/divisions/trademarks",
+    "tmsearch.uspto.gov/",
+    "trademarkcenter.uspto.gov/",
+    "tsdr.uspto.gov/",
+    "uspto.gov/trademarks",
+    "uspto.gov/trademarks/search"
+   ],
+   "dropouts": [
+    "dir.indiamart.com/ghaziabad/trade-mark-consultant.html",
+    "justdial.com/Ghaziabad/Trademark-Registration-Consultants-in-Ghaziabad-Sector-22/nct-10491142",
+    "justdial.com/Ghaziabad/Trademark-Registration-Services-in-Ghaziabad/nct-10491142",
+    "legal24by7.com/trademark-registration/ghaziabad",
+    "nitimarklegalservices.com/",
+    "registerease.in/services/trademark-registration/ghaziabad",
+    "trademarkregistrationindia.com/ghaziabad.php"
+   ]
+  },
+  {
+   "query_id": "trademark__delhi",
+   "new_entrants": [],
+   "dropouts": [
+    "delhitrademark.com/",
+    "justdial.com/Delhi/Trademark-Registration-Consultants/nct-10491142",
+    "kwatralegal.com/",
+    "legismith.com/trademark-registration-consultant-in-delhi",
+    "marckenconsulting.com/trademark-consultant-delhi",
+    "registrationconsultant.com/pages/trademark-registration-consultants-delhi",
+    "trademarkdelhi.in/"
+   ]
+  },
+  {
+   "query_id": "itr__6",
+   "new_entrants": [
+    "eportal.incometax.gov.in/",
+    "incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/view-itr-status"
+   ],
+   "dropouts": [
+    "eportal.incometax.gov.in/`",
+    "incometax.gov.in/iec/foportal/newdownloads/itr"
+   ]
+  },
+  {
+   "query_id": "clu__faridabad",
+   "query": "land conversion CLU consultant Faridabad",
+   "from": 4,
+   "to": null
+  },
+  {
+   "query_id": "clu__faridabad",
+   "new_entrants": [
+    "en.m.wikipedia.org/wiki/Land",
+    "land.com/",
+    "land.com/Cook-County-IL/all-land",
+    "landguys.com/illinois-listings",
+    "landsearch.com/",
+    "landsearch.com/properties/blue-island-il",
+    "landwatch.com/",
+    "landwatch.com/illinois-land-for-sale",
+    "network.land.com/",
+    "zillow.com/us/land"
+   ],
+   "dropouts": [
+    "bhavyaassociates.com/change-of-land-use-clu",
+    "indiamart.com/proddetail/clu-liasoning-services-2857560919955.html",
+    "justdial.com/Faridabad/Change-Land-Use-Certification-Consultants-in-Indra-Prastha-Colony/nct-12161621",
+    "justdial.com/Faridabad/Change-Land-Use-Certification-Consultants/nct-12161621",
+    "restthecase.com/knowledge-bank/residential-to-commercial-conversion",
+    "skdconsultant.com/change-of-land-use-clu",
+    "udyoggrowth.com/land-conversion-clu-consultant"
+   ]
+  },
+  {
+   "query_id": "page__pmfme-2-0-update",
+   "query": "PMFME 2026 Update & PMFME 2 0 News",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "page__pmfme-2-0-update",
+   "new_entrants": [],
+   "dropouts": [
+    "krishicenter.com/2026/11/08/pmfme-micro-food-processing-subsidy-guide",
+    "naukri.baalbo.com/post/pmfme-scheme-2026-online-form-subsidy-loan-guidelines",
+    "onmanorama.com/upsc/current-affairs/2026/07/16/explained-pmfme-scheme.html",
+    "pmfme.mofpi.gov.in/",
+    "pmfme.org/news",
+    "pmfmeap.org/sites/default/files/2026-10/PMFME+Extension_upto+31st+March+2027_0.pdf",
+    "udyoggrowth.com/pmfme-2-0-update"
+   ]
+  },
+  {
+   "query_id": "gst-audit__4",
+   "new_entrants": [
+    "cbic-gst.gov.in/",
+    "en.wikipedia.org/wiki/GST",
+    "gst.gov.in/",
+    "gst.gov.in/help/returns",
+    "investopedia.com/terms/g/gst.asp",
+    "payment.gst.gov.in/payment",
+    "reg.gst.gov.in/registration",
+    "selfservice.gstsystem.in/",
+    "services.gst.gov.in/services/login",
+    "services.gst.gov.in/services/searchtp"
+   ],
+   "dropouts": [
+    "/go/v1/AUVmFpX8fuK4axq7oAHVHgfOko4TU1RBPARlZ2IgBbb9qUXCX5sSH_oJSYEksO6Jt1hXpSM8_MPWFYHyJ2eRnDquxfSnJhHOet4go93tdyMGip1pAF8krNjGUQLD8T1S8N0gw-CuH6subOiTQhtvtAmU20RaocMWW7TPZHBW23ml4MbZkXUrWHme9SdDYCJW0v9fi7VG7Ym5W0rZXbA4SMXKxZsXAg",
+    "/go/v1/AUVmFpX8fuK4axq7oAHVHgfOko4TU1RBPARlZ2Igg1XF1LDnNShec_ok0vESeJvGWtbvi2QUCOizlQJRFvaF0qhOGQX6ZnpfbfwoZs_QvEiuOPGFGMzFcz_WTzKArf--kN0R0oJELxHc9tNJFOeZSJ_7SVwgrvnIDbq-PWBCpHA0wUpuQQouR4p1O5IqNjibbRBArKVYf-jEf-AC",
+    "/go/v1/AUVmFpX8fuK4axq7oAHVHgfOko4TU1RBPARlZ2IggP-nftnGjLKfo3zPnpATzgqCWXXYSb-nLuCvbFcUUxQziwK-Ik-QYD3Yjh3Imvrv8s1kuJLYrU9HZKVKjuKYBiBWTyn6PA64QfZzEJ_sSNL2dEjbojmmTxJWJdrexWI9CWGxru9YeQe1TvdLrITdBJLDC7H_fg7gezaXNK8KC22uC597fnDTdg0",
+    "/go/v1/AUVmFpX8fuK4axq7oAHVHgfOko4TU1RBPARlZ2IggXJjggwv-XgLReUKc-ZPlsvmSyONegcofAuoUeyYS9PBOYTJYZJyn7OJswqSlDlBmXWzYXzypoD4yAszAEG5BrBiml2Ml3scGMlj8km0nBEYfyPYyz91s60xY98qsNGAZsvgdS74rNE4ehV22InJx5oFh-xTGov1YCJImwvLKAJBTFoLpHNWxObo-SknutDGaPkU_K8uuBr3XhQpGUYjD2_HqhJoFtNL6w827DmSzshZYQk",
+    "/go/v1/AUVmFpX8fuK4axq7oAHVHgfOko4TU1RBPARlZ2IgggaHleVz0QRxyNXfi7dOEI_u8h4Ay-EMML3ZsRiktmsaOSwu0PhyUrKp-CGaw-J_jLg78e04JjZ1hwaP5nNdtsl3KwDQ0GQnMT4J9pCFE6k1bJzHzD3m9FTgEOsrtVWChZuIDsrozw-_o50Mq76NZT-GMawdBJlFYVwN",
+    "/go/v1/AUVmFpX8fuK4axq7oAHVHgfOko4TU1RBPARlZ2Igh6vh8nmLTESxlJzeJsMqxtwHPKR1_LrFPF2CnMxQ3570j54h6IiNabd7_UhfzgbKyWOWUhGa4wdTlTpBv_GzqvOawvjkvCLeCNZ_tj4VIVctXHkHvHAh35EYfVSQgAKY31Sm3KP6dvB2t_nkM5QpyS149zuHY9of1gtFhf9Or1Hfsw3PIG9b8Q0",
+    "/go/v1/AUVmFpX8fuK4axq7oAHVHgfOko4TU1RBPARlZ2IghMO3yr_RWpa7yEaJS_yCIrGHZOR7lGMA52TYcTPqntikAWPaB4PpnuRW-QWya-X6-DpAk3kK0Oa9nMmY-sFhqfvYaBgL8O4HKtMcBCUK7UaX5leE_JEDeEHfbdU1-shMbiOZqOFDotlFWcqcFbVyz7KiO4lme_CPm1uNuGyT7z10JUlWreJDO_N3pbuHBTk8toq-0Vf_Cg",
+    "/go/v1/AUVmFpX8fuK4axq7oAHVHgfOko4TU1RBPARlZ2Ighmxtl4YxSGe5HshuEiZvYxn8izwXuXpq5LkQSDwQuoCQ6pE3QvErWMeWygt8Fu9xnpvisvxwNDyT8-Hi8LILD6gHJDorN4PxDpCUpI_jQY_TnZL_ArmJzkrNIOYtZ3OJlGusLNjh-Ua8K26UEO5n1NIuKjjPUr8M",
+    "/go/v1/AUVmFpX8fuK4axq7oAHVHgfOko4TU1RBPARlZ2IgiE_3WA7CalygkdYSBw5dj7tWavB6_CT9_LTr1PKJIottB8iW769FrjYrvyMmoe7x_Qi89WZbSzpnaVxkmNNTs7EuY7O2wu5utswz7GXIU264TV5iB-aCXjkyQZ8eXTsqEBQdrRdtWfHeEuAisqNZzrWgDqGikYBj9XBbSHFSsAc",
+    "/go/v1/AUVmFpX8fuK4axq7oAHVHgfOko4TU1RBPARlZ2IgiQrO3KopRaEt3lHvlB6hk-HWoURmnGAch44kS8PealmSNYhsToTQb5GxkBQ-PXPiecEoEchuNqZlkW2aPjy2jAlbkBsr_rNyp6TUu9Dm9KWpmXKEvM226JXI5Gpmk2ZojhX2VQ-Xt6IVWmWG1n7SfCfUaBQz3qZXJVfnE5EDe4VPunO8drTmDKbBumtRbQXZM8bnwgc09dvKQhTLCw"
+   ]
+  },
+  {
+   "query_id": "gst-audit__6",
+   "query": "GST DGGI notice consultant Patna",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "gst-audit__6",
+   "new_entrants": [],
+   "dropouts": [
+    "dggi.cbic.gov.in/dggi-ui",
+    "dggi.cbic.gov.in/dggi-ui/zonal-units",
+    "gst.bihar.in/",
+    "gst.bihar.in/gst-consultant-in-patna",
+    "newspothindi.in/story/dggi-patna-tobacco-gst-refund-investigation-88-crore-november-2026",
+    "taxguru.in/goods-and-service-tax/dggi-patna-detects-rs-88-crore-gst-refund-fraud-cigarette-supplies.html",
+    "udyoggrowth.com/gst-consultant-patna"
+   ]
+  },
+  {
+   "query_id": "epf-esic__noida",
+   "new_entrants": [
+    "epfo.app/",
+    "passbook.epfindia.gov.in/MemberPassBook/login",
+    "unifiedportal-emp.epfindia.gov.in/epfo",
+    "unifiedportal-epfo.epfindia.gov.in/",
+    "unifiedportal-mem.epfindia.gov.in/memberInterfacePohw/member",
+    "unifiedportal-mem.epfindia.gov.in/memberinterface",
+    "web.umang.gov.in/landing/department/epfo.html"
+   ],
+   "dropouts": [
+    "aayushmanassociates.com/esi-pf-consultant-noida.html",
+    "apexjudicialservices.com/service/pf-esic-consultant-in-noida",
+    "factorylicence.in/pf-esic-consultant-in-noida",
+    "justdial.com/Noida/EPF-Registration-Consultants/nct-10393272",
+    "labourlawadviser.com/",
+    "rapporthr.in/services/PF-ESI-Registration-Service",
+    "taxsupportindia.com/esic-pf-consultancy-services-in-noida"
+   ]
+  },
+  {
+   "query_id": "page__pvt-ltd-vs-llp-vs-opc",
+   "new_entrants": [
+    "accounts.creditkarma.com/Error_Credit_Karma.htm",
+    "creditkarma.com/careers",
+    "creditkarma.com/credit/i/how-to-check-business-credit-report-for-free",
+    "creditkarma.com/credit/i/is-credit-karma-a-scam",
+    "creditkarma.com/credit/i/is-credit-karma-accurate",
+    "creditkarma.com/credit/i/why-credit-scores-differ-between-credit-reporting-agencies",
+    "creditkarma.com/free-credit-report",
+    "creditkarma.com/free-credit-score",
+    "support.creditkarma.com/s/article/Is-Credit-Karma-really-free-US",
+    "support.creditkarma.com/s/article/Why-is-the-score-I-got-from-my-bank-different-from-the-scores-I-see-on-Credit-Karma-US"
+   ],
+   "dropouts": [
+    "accorppartners.com/blogs/india-incorporation/llp-vs-opc-vs-pvt-ltd-complete-comparison-guide-2026",
+    "applylegal.com/guides/pvt-ltd-vs-llp-vs-opc-vs-proprietorship",
+    "corporatelaws.in/2026/07/pvt-ltd-company-vs-llp-vs-opc.html",
+    "incorpx.io/blog/choose-business-structure-pvt-ltd-llp-opc-proprietorship",
+    "mylegalbusiness.com/blog/pvt-ltd-vs-llp-vs-opc-which-one-to-choose",
+    "psrcompliance.com/blog/private-limited-vs-llp-vs-opc-which-is-better-2026",
+    "treelife.in/compliance/private-limited-vs-llp-vs-opc"
+   ]
+  },
+  {
+   "query_id": "dpdp__1",
+   "new_entrants": [
+    "au.finance.yahoo.com/quote/NVDA",
+    "finance.yahoo.com/quote/NVDA/chart?fr=sycsrp_catchall",
+    "finance.yahoo.com/quote/NVDA/news?fr=sycsrp_catchall",
+    "fool.com/investing/2026/12/02/this-will-be-nvidias-stock-price-2030-wall-street",
+    "fool.com/investing/2026/12/09/heres-how-much-nvidia-stock-will-be-worth-by-the-end-of-2027-according-to-wall-street-analysts",
+    "investor.nvidia.com/stock-info/stock-quote-and-chart/default.aspx",
+    "marketwatch.com/investing/stock/nvda",
+    "stockanalysis.com/stocks/nvda",
+    "stockanalysis.com/stocks/nvda/forecast",
+    "tradingview.com/symbols/NASDAQ-NVDA"
+   ],
+   "dropouts": [
+    "/go/v1/AeJepVHmEurJaxq7KAFwR39XoxKHrXdZokO1xf-kg7bHAt_OIGfP_eqQdMBAmeSiVw-Eyz-x6OR1_lfCBh6PTxvUuai3wHxbPJ7ch6m07UFVfG_QIC8BaDMPEfUnSPuROXbXPgOmPP0JdOR93VJ9YhYpOIJ3AQNJjWmMzQ_QS6fuQMzHpTMkcDW2OIuBdEwkl_hvX0RFMQpeb5v6unIWp5Lk8IgCnJQtn1hCoAKIN_rSQq2fqGzSQHJOwmTIPF8q8wapzk2FC5_icrUxvPQouGVfyYHEz2VtCA",
+    "/go/v1/AeJepVHmEurJaxq7KAFwR39XoxKHrXdZokO1xf-kgJctcQtxsL28w5t5e_FzCQQbpsiL9_w0YdgzZd9KqN8y77xhu7jf8kVag6KmIlySeQauJR2ROREK8VOk7y2Lzpe4x1EyXEF4EE5Qx8dttF_H4XgYWOnEN16yMEBx8rxJgz1KFOBCYJDwpX-SqQQ_Zwa-vs7KvL6NHIs8wLJmWTE-HOMeQOFfkvLk2m5SQmRA3Hf-O2ig8WHiKwG3VRWVAl59od-Xro4e8N7R9SJ20aWFcpLVY-0dYU4JCdC4IJwoNTTHuZrrMX_K1qxJxrgC",
+    "/go/v1/AeJepVHmEurJaxq7KAFwR39XoxKHrXdZokO1xf-kgXEGzaWLyFXHbvH7Kpcb3Bc81duJB5jZpccIIBKoDHvkp1vnUB5Ol4WH1NfrHw14tg-hcjBf0yZIR5gVQ3Afuedi-knCoywMoK-N_eQQGMW1FZlLsf23uhIGAX6WXLy_skAIFpS6TsV1obAhDLOIwUiK6foYI5jHBw",
+    "dpdp-compliance.in/",
+    "dpdpcomply.com/blog/dpdp-act-compliance-checklist-2026",
+    "ey.com/en_in/insights/cybersecurity/decoding-the-digital-personal-data-protection-act-2023",
+    "linkedin.com/pulse/dpdp-act-compliance-checklist-2026-complete-guide-indian-wakhare-8hcjf",
+    "mitigata.com/blog/dpdp-act-compliance-checklist",
+    "softwaresuggest.com/blog/dpdp-act",
+    "taxguru.in/corporate-law/dpdp-act-2023-dpdp-rules-2025-practical-compliance-guide-businesses.html"
+   ]
+  },
+  {
+   "query_id": "gst-audit__5",
+   "new_entrants": [],
+   "dropouts": [
+    "gscca.co.in/",
+    "gstcomplianceexperts.in/gst-audit-services-delhi-india",
+    "guptataxconsultants.in/",
+    "justdial.com/Delhi/GST-Compliance-Consultants/nct-11615913",
+    "rvaca.in/",
+    "ssfintax.com/services/gst-audit-services-in-delhi",
+    "taxgst.in/gst-consultant"
+   ]
+  },
+  {
+   "query_id": "epf-esic__ghaziabad",
+   "new_entrants": [],
+   "dropouts": [
+    "girishchaudharyassociates.com/insights-media/pf-consultants-in-ghaziabad",
+    "indiafilings.com/esi-registration/ghaziabad",
+    "indiamart.com/proddetail/pf-and-esic-registration-service-2859382771697.html",
+    "justdial.com/Gaziabad/Epf-Registration-Consultants/nct-10393272",
+    "justdial.com/Ghaziabad/PF-Registration-Consultants/nct-12376203",
+    "legalhubindia.com/pf-esi-consultant-in-ghaziabad",
+    "sulekha.com/esi-pf-consultants/ghaziabad"
+   ]
+  },
+  {
+   "query_id": "clu__patna",
+   "new_entrants": [],
+   "dropouts": [
+    "en.m.wikipedia.org/wiki/Land",
+    "land.com/",
+    "land.com/Maryland/all-land",
+    "land.com/United-States/all-land/for-sale",
+    "landrec.msa.maryland.gov/",
+    "landsearch.com/",
+    "landwatch.com/",
+    "landwatch.com/south-carolina-land-for-sale",
+    "zillow.com/ga/land",
+    "zillow.com/us/land"
+   ]
+  },
+  {
+   "query_id": "itr-tds__delhi",
+   "new_entrants": [],
+   "dropouts": [
+    "arassociates.tax/income-tax-consultant-delhi.html",
+    "caindelhiindia.com/service/income-tax-return-filing",
+    "gkkediaandco.com/services/income-tax",
+    "justdial.com/Delhi/Income-Tax-Consultants/nct-10263305",
+    "justdial.com/Delhi/Tax-Return-Filing-Agents/nct-10977651",
+    "taxcaller.com/tax-consultant/delhi",
+    "taxclue.in/income-tax-return-filing-in-delhi"
+   ]
+  },
+  {
+   "query_id": "gst-notice__faridabad",
+   "new_entrants": [
+    "cbic-gst.gov.in/",
+    "en.wikipedia.org/wiki/GST",
+    "gst.gov.in/",
+    "gst.gov.in/help/returns",
+    "investopedia.com/terms/g/gst.asp",
+    "payment.gst.gov.in/payment",
+    "reg.gst.gov.in/registration",
+    "selfservice.gstsystem.in/",
+    "services.gst.gov.in/services/login",
+    "services.gst.gov.in/services/searchtp"
+   ],
+   "dropouts": [
+    "gstnumber.com/gst-notice-reply-in-faridabad-haryana",
+    "incorpx.io/gst-notice-reply-in-faridabad",
+    "kyragst.com/gst-department-notice-consultant-in-faridabad",
+    "kyragst.com/gst-notice-reply-consultant-in-faridabad",
+    "taxlexindia.com/location/gst-consultant-in-faridabad.html",
+    "taxlexindia.com/location/gst-consultant-sector-24-faridabad.html",
+    "veefiling.com/gst-notice-show-cause-reply/faridabad"
+   ]
+  },
+  {
+   "query_id": "annual-roc__2",
+   "new_entrants": [],
+   "dropouts": [
+    "blog.saginfotech.com/mgt-7-form",
+    "caportal.saginfotech.com/blog/mgt-7-form-due-dates",
+    "companyji.com/learn/mgt-7-due-date",
+    "corplawupdates.in/updates/form-mgt-7-mgt-7a-annual-return-guide-2026",
+    "taxaj.com/learn/aoc-4-mgt-7-due-date-fy-2025-26",
+    "taxguru.in/company-law/mca-extends-aoc-4-filing-31-december-2026-mgt-7-31-january-2027-without-additional-fees.html",
+    "taxguru.in/company-law/mca-extends-aoc-4-mgt-7-filing-deadlines-fy-2025-26.html"
+   ]
+  },
+  {
+   "query_id": "page__solar-subsidy-pm-surya-ghar",
+   "new_entrants": [
+    "rd.com/article/what-does-am-and-pm-stand-for"
+   ],
+   "dropouts": [
+    "sciencetimes.com/articles/62884/20261113/what-do-am-pm-actually-mean-latin-origins-behind-12-hour-clock.htm"
+   ]
+  },
+  {
+   "query_id": "gst-consultant__faridabad",
+   "new_entrants": [
+    "cbic-gst.gov.in/",
+    "en.wikipedia.org/wiki/GST",
+    "gst.gov.in/",
+    "gst.gov.in/help/returns",
+    "investopedia.com/terms/g/gst.asp",
+    "payment.gst.gov.in/payment",
+    "reg.gst.gov.in/registration",
+    "selfservice.gstsystem.in/",
+    "services.gst.gov.in/services/login",
+    "services.gst.gov.in/services/searchtp"
+   ],
+   "dropouts": [
+    "dir.indiamart.com/faridabad/gst-consultant.html",
+    "kyragst.com/gst-consultant-in-faridabad",
+    "kyragst.com/professional-gst-consultant-in-faridabad",
+    "taxlexindia.com/blog/gst-consultant-faridabad.html",
+    "taxlexindia.com/location/gst-consultant-in-faridabad.html",
+    "yellowpages.webindia123.com/d-py/Haryana/Faridabad/GST-Consultants-411/1",
+    "yellowpages.webindia123.com/d-py/Haryana/Faridabad/GST-Consultants-411/4"
+   ]
+  },
+  {
+   "query_id": "pollution-noc__ghaziabad",
+   "query": "pollution NOC consultant Ghaziabad",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "pollution-noc__ghaziabad",
+   "new_entrants": [],
+   "dropouts": [
+    "factorylicence.in/blogs/pollution-noc-ghaziabad-fees-documents-apply-online",
+    "fssaisolution.in/services/pollution-control-noc",
+    "indiamart.com/proddetail/fire-pollution-noc-service-8112544948.html",
+    "justdial.com/Ghaziabad/Noc-Consultants/nct-10338438",
+    "justdial.com/Ghaziabad/PWD-BR-Noc-Consultants/nct-16271574",
+    "themirch.com/listing/who-can-help-you-get-pollution-control-board-noc-in-ghaziabad",
+    "udyoggrowth.com/pollution-noc-noida-ghaziabad"
+   ]
+  },
+  {
+   "query_id": "company-registration__noida",
+   "new_entrants": [],
+   "dropouts": [
+    "ascgroup.in/company-business-registration-services-consultants-noida-india",
+    "caaq.in/comapny-registration-noida",
+    "dir.indiamart.com/noida/company-registration-consultant.html",
+    "industax.com/company-registration-consultant-in-noida",
+    "justdial.com/Noida/Company-Registration-Consultants/nct-10919031",
+    "psrcompliance.com/blog/company-registration-consultant-noida",
+    "registeryourstartup.com/pages/company-registration-noida"
+   ]
+  },
+  {
+   "query_id": "epf-esic__patna",
+   "new_entrants": [],
+   "dropouts": [
+    "indiafilings.com/esi-registration/patna",
+    "justdial.com/Patna/PF-Registration-Consultants/nct-12376203",
+    "legalhubindia.com/pf-esi-consultant-in-patna",
+    "patnaconsultant.com/patna/esic-registration-patna-bihar",
+    "pfesiconsultancy.com/pf-consultant-patna",
+    "yourlawplace.com/pf-and-esi-registration-patna.php",
+    "yourskart.in/EPF-ESIC-registration-patna"
+   ]
+  },
+  {
+   "query_id": "page__msme-schemes",
+   "new_entrants": [],
+   "dropouts": [
+    "dcmsme.gov.in/SAMACHAR/MSMESchemebooklet2025-26.pdf",
+    "dcmsme.gov.in/eBook_MSME_Schemes_English.pdf",
+    "msme-scheme.com/",
+    "msme.gov.in/",
+    "msme.gov.in/offerings",
+    "msmetools.com/in/schemes/msme-schemes-list",
+    "ubp.msme.gov.in/home"
+   ]
+  },
+  {
+   "query_id": "annual-roc__8",
+   "new_entrants": [],
+   "dropouts": [
+    "fyntrust.in/ca-services/noida/annual-roc-filing-company",
+    "incorpx.io/roc-annual-filing-in-noida",
+    "industax.com/roc-filing-consultant-in-noida",
+    "legalsuvidha.com/service/roc-annual-filing-in-noida",
+    "mystartupsolution.in/annual-roc-filing-services-in-noida",
+    "phmgindia.com/services/roc-compliance",
+    "vsbansalassociates.com/roc-filing-noida"
+   ]
+  },
+  {
+   "query_id": "clu__delhi",
+   "query": "land conversion CLU consultant Delhi",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "clu__delhi",
+   "new_entrants": [],
+   "dropouts": [
+    "justdial.com/Delhi/Change-Land-Use-Certification-Consultants-in-P--T-Colony-Civil-Lines/nct-12161621",
+    "justdial.com/New+Delhi/Change-Land-Use-Certification-Consultants/nct-12161621",
+    "legals365.com/legal-services/land-conversion",
+    "ncrfarms.in/clu-consultation",
+    "saledeed.com/services/change-of-land-use",
+    "skdconsultant.com/change-of-land-use-clu",
+    "udyoggrowth.com/land-conversion-clu-consultant"
+   ]
+  },
+  {
+   "query_id": "fssai__patna",
+   "new_entrants": [
+    "en.wikipedia.org/wiki/Food_Safety_and_Standards_Authority_of_India",
+    "epaas.fssai.gov.in/",
+    "fcstraining.fssai.gov.in/",
+    "fcstraining.fssai.gov.in/apply-for-lic-and-reg",
+    "foscos.fssai.gov.in/",
+    "fostac.fssai.gov.in/index",
+    "fssai.gov.in/",
+    "stg-old.fssai.gov.in/",
+    "stg-old.fssai.gov.in/cms/food-safety-and-standards-regulations.php",
+    "westregion.fssai.gov.in/"
+   ],
+   "dropouts": [
+    "fssaiindia.in/fssai-food-safety-license-registration-consultants-in/bihar/patna",
+    "fssaimitrapatna.co.in/",
+    "patnafssai.in/",
+    "pioneerfoods.in/locations/patna",
+    "raagconsultants.co.in/fssai-food-license-consultant-patna",
+    "sulekha.com/food-license-consultants/patna",
+    "velcolegalindia.com/location/patna"
+   ]
+  },
+  {
+   "query_id": "loans__7",
+   "new_entrants": [
+    "business.com/",
+    "businessinsider.com/",
+    "cnbc.com/business",
+    "cnn.com/business",
+    "economictimes.indiatimes.com/definition/business",
+    "en.wikipedia.org/wiki/Business",
+    "forbes.com/business",
+    "investopedia.com/terms/b/business.asp",
+    "ohio.gov/residents/resources/business-search",
+    "ohiosos.gov/business"
+   ],
+   "dropouts": [
+    "bfsfin.com/locations/patna/business-loan-in-patna",
+    "dir.indiamart.com/patna/business-loan.html",
+    "findoorwealth.com/patna/business-loan.html",
+    "findoorwealth.com/patna/loan-consultant.html",
+    "justdial.com/Patna/Business-Loan-Consultants/nct-11236425",
+    "justdial.com/Patna/Industrial-Loan-Consultants/nct-11291983",
+    "yamiadvisors.com/business-loan-patna.html"
+   ]
+  },
+  {
+   "query_id": "company-registration__delhi",
+   "new_entrants": [],
+   "dropouts": [
+    "certifiedcorporateaccountant.com/company-registration-consultant-in-delhi",
+    "indiafilings.com/company-registration/company-registration-in-delhi",
+    "indiafilings.com/company-registration/delhi",
+    "justdial.com/Delhi/Company-Registration-Consultants/nct-10919031",
+    "murlichandak.com/company-registration-consultant-in-delhi",
+    "registrationsindia.com/",
+    "vjmglobal.com/feeds/service/company-formation-agents-delhi-india"
+   ]
+  },
+  {
+   "query_id": "ngo-12a-80g__delhi",
+   "new_entrants": [],
+   "dropouts": [
+    "filinglab.com/delhi/12a-80g-registration",
+    "indiafilings.com/12a-80g-registration/delhi",
+    "justsetu.com/service/12a-80g-registration-ngo-delhi",
+    "ngoexperts.com/12a-and-80g-registration-in-delhi",
+    "registrationconsultant.com/pages/80g-12a-registration-consultants-in-delhi",
+    "startupclubindia.com/12a-80g-registration.html",
+    "vaidamconsultancy.in/12a-registration/delhi"
+   ]
+  },
+  {
+   "query_id": "udyam__patna",
+   "new_entrants": [
+    "india.com/sports/cricket/ind-vs-wi-2026-1st-odi-virat-kohli-ruturaj-gaikwad-share-special-moment-during-team-indias-training-session-8529995",
+    "india.com/sports/cricket/ind-vs-wi-2026-4th-t20-abhishek-sharma-breaks-suryakumar-yadav-world-record-becomes-batter-with-most-t20i-sixes-in-a-calendar-year-8536214",
+    "india.com/sports/cricket/ind-vs-wi-2026-live-streaming-info-2nd-t20i-match-at-jsca-international-stadium-complex-ranchi-9-oct-when-where-how-to-watch-india-vs-west-indies-live-score-tv-telecast-online-8534258",
+    "india.com/sports/cricket/ind-vs-wi-2026-t20-asian-games-gold-medallist-begin-five-match-series-in-lucknow-full-squads-schedule-tv-timings-live-streaming-details-8532887",
+    "india.com/sports/cricket/ind-vs-wi-2026-weather-updates-1st-t20i-match-6-oct-india-vs-west-indies-match-pitch-reports-ekana-stadium-lucknow-weather-forecast-8533271",
+    "india.com/sports/cricket/ind-vs-wi-live-streaming-details-when-and-where-to-watch-india-vs-west-indies-clash-8530494",
+    "india.com/sports/cricket/india-vs-west-indies-2026-live-score-1st-odi-match-27-sept-ind-vs-wi-squad-players-list-shubman-gill-shai-hope-rohit-sharma-virat-kohli-greenfields-international-stadium-thiruvananthapuram-8530506",
+    "india.com/sports/cricket/india-vs-west-indies-2026-live-score-1st-t20i-match-6-oct-ind-vs-wi-squad-players-list-shreyas-iyer-shai-hope-sanju-samson-ekana-stadium-lucknow-8533416",
+    "india.com/sports/cricket/india-vs-west-indies-2026-live-score-2nd-odi-match-30-sept-ind-vs-wi-squad-players-list-shubman-gill-shai-hope-rohit-sharma-virat-kohli-barsapara-cricket-stadium-guwahati-8531517",
+    "india.com/sports/cricket/india-vs-west-indies-2026-live-score-3rd-odi-match-3-oct-ind-vs-wi-squad-players-list-shubman-gill-shai-hope-rohit-sharma-virat-kohli-pca-international-stadium-new-chandigarh-8532377"
+   ],
+   "dropouts": [
+    "accountssolution.co.in/patna/msme-registration.html",
+    "anishaassociates.com/services/udyam-msme-registration",
+    "e-startup.in/udyam-registration/bihar/patna",
+    "registerease.in/services/msme-udyam-registration/patna",
+    "saketco.in/msme-registration-patna",
+    "udyamconsultant.com/",
+    "webonlineca.com/page/udyam-aadhaar-msme/bihar/patna"
+   ]
+  },
+  {
+   "query_id": "gem__patna",
+   "new_entrants": [
+    "askgem.com/",
+    "bidplus.gem.gov.in/all-bids",
+    "gem.app/",
+    "gem.com/login",
+    "gem.gov.in/",
+    "gem.org.uk/",
+    "gemini.google.com/",
+    "gemsociety.org/gemstone-encyclopedia",
+    "globalempowermentmission.org/",
+    "merriam-webster.com/dictionary/gem"
+   ],
+   "dropouts": [
+    "bidz365.com/gem-portal-consultant-service-provider-in-patna",
+    "certification4u.com/",
+    "gemtenderservice.com/gem-consultant-patna",
+    "globaldeshconnect.in/",
+    "justdial.com/Patna/Gem-Consultants/nct-12070033",
+    "legalpapersindia.com/patna/gem-registration",
+    "nivixindia.com/gem-registration-patna"
+   ]
+  },
+  {
+   "query_id": "page__bihar-startup-policy-seed-fund",
+   "new_entrants": [
+    "biharone.bihar.gov.in/",
+    "britannica.com/place/Bihar",
+    "en.wikipedia.org/wiki/Bihar",
+    "en.wikipedia.org/wiki/History_of_Bihar",
+    "hi.wikipedia.org/wiki/\u092c\u093f\u0939\u093e\u0930",
+    "serviceonline.bihar.gov.in/",
+    "serviceonline.bihar.gov.in/resources/homePage/10/loginEnglish.htm",
+    "state.bihar.gov.in/",
+    "tourism.bihar.gov.in/",
+    "tourism.bihar.gov.in/en/about/bihar"
+   ],
+   "dropouts": [
+    "myscheme.gov.in/schemes/bsp",
+    "sbte.bihar.gov.in/uploads/Start+Up+Policy+English+2022.pdf",
+    "skillupbihar.in/schemes/bihar-startup-policy",
+    "startup.bihar.gov.in/",
+    "startup.bihar.gov.in/about-us",
+    "startupindia.gov.in/content/sih/en/state-startup-policies/Bihar-state-policy.html",
+    "ytrishi.in/bihar-startup-policy"
+   ]
+  },
+  {
+   "query_id": "itr__4",
+   "new_entrants": [],
+   "dropouts": [
+    "irs.gov/faqs/irs-procedures/refund-inquiries/refund-inquiries-0",
+    "irs.gov/refunds",
+    "sa.www4.irs.gov/wmr",
+    "taxesforexpats.com/articles/tax-saving-strategies/tax-refund-delay.html",
+    "taxpayeradvocate.irs.gov/get-help/refunds/i-dont-have-my-refund",
+    "thecollegeinvestor.com/17495/common-irs-wheres-my-refund-questions-and-errors",
+    "usa.gov/unclaimed-tax-refunds"
+   ]
+  },
+  {
+   "query_id": "itr-tds__faridabad",
+   "new_entrants": [
+    "britannica.com/topic/income",
+    "irs.gov/payments/online-account-for-individuals"
+   ],
+   "dropouts": [
+    "irs.gov/filing/taxable-income",
+    "law.cornell.edu/wex/income"
+   ]
+  },
+  {
+   "query_id": "page__gst-notice-first-48-hours",
+   "query": "GST Notice Received Your First 48 Hours",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "page__gst-notice-first-48-hours",
+   "new_entrants": [],
+   "dropouts": [
+    "ca-asr.com/insights/gst-notice-48-hours",
+    "cmpatelandcompany.com/gst-notice-drc-01-first-48-hours",
+    "csrushil.com/blog/gst-show-cause-notice-first-48-hours",
+    "fundoraindia.info/blog/gst-notice-first-48-hours",
+    "mandplegal.in/insights/gst-notice-first-48-hours",
+    "ofsadvisory.com/blog/gst-notice-types-and-response",
+    "udyoggrowth.com/gst-notice-first-48-hours"
+   ]
+  },
+  {
+   "query_id": "trademark__noida",
+   "new_entrants": [
+    "en.wikipedia.org/wiki/Trademark_symbol",
+    "sosnc.gov/divisions/trademarks",
+    "tmsearch.uspto.gov/",
+    "trademarkcenter.uspto.gov/",
+    "tsdr.uspto.gov/",
+    "uspto.gov/trademarks",
+    "uspto.gov/trademarks/search"
+   ],
+   "dropouts": [
+    "dir.indiamart.com/noida/trade-mark-consultant.html",
+    "filetrademark.co.in/pages/cities/trademark-registration-noida",
+    "justdial.com/Noida/Trademark-Registration-Consultants/nct-10491142",
+    "legaltax.in/trademark-registration-in-noida",
+    "registerkaro.in/trademark-registration-in-noida",
+    "shresthlegal.in/trademarks/registration/noida",
+    "ssrana.in/ip-laws/trademarks-in-india/trademark-registration-in-noida"
+   ]
+  },
+  {
+   "query_id": "gem__faridabad",
+   "new_entrants": [
+    "askgem.com/",
+    "bidplus.gem.gov.in/all-bids",
+    "gem.app/",
+    "gem.com/login",
+    "gem.gov.in/",
+    "gem.org.uk/",
+    "gemini.google.com/",
+    "gemsociety.org/gemstone-encyclopedia",
+    "globalempowermentmission.org/",
+    "merriam-webster.com/dictionary/gem"
+   ],
+   "dropouts": [
+    "gemconsultant.org/",
+    "gemtenderservice.com/gem-consultant-faridabad",
+    "justdial.com/Faridabad/Gem-Registration-Consultants/nct-12070033",
+    "powerindiaservices.com/gem-registration",
+    "tender18.com/gem-consultant-registration-services/faridabad",
+    "tendersontime.com/faridabad-gem-services-registration-consultant",
+    "tendersupports.com/gem-vender-registration.html"
+   ]
+  },
+  {
+   "query_id": "gst-consultant__ghaziabad",
+   "new_entrants": [
+    "cbic-gst.gov.in/",
+    "en.wikipedia.org/wiki/GST",
+    "gst.gov.in/help/returns",
+    "payment.gst.gov.in/payment",
+    "selfservice.gstsystem.in/"
+   ],
+   "dropouts": [
+    "en.m.wikipedia.org/wiki/GST",
+    "fidelity.com/viewpoints/wealth-management/insights/generation-skipping-transfer-tax",
+    "gstinc.com/",
+    "investinganswers.com/dictionary/g/goods-and-services-tax-gst",
+    "tax.thomsonreuters.com/en/glossary/goods-and-services-tax"
+   ]
+  },
+  {
+   "query_id": "strike-off__1",
+   "new_entrants": [],
+   "dropouts": [
+    "filingbase.in/company-strike-off-process-timeline",
+    "incorpx.io/blog/stk-2-form-filing-mca-v3-portal-2026",
+    "legalsuvidha.com/blog/company-strike-off-stk-2",
+    "shunya.so/company-closure/documents-required-company-strike-off-india",
+    "taxaj.com/learn/strike-off-of-company-under-stk-2-when-how",
+    "taxguru.in/company-law/close-company-form-stk-2-key-steps-faqs.html",
+    "taxguru.in/company-law/company-strike-off-section-248-procedure-eligibility-stk-2.html"
+   ]
+  },
+  {
+   "query_id": "page__gst-refund-lut-exporters",
+   "new_entrants": [],
+   "dropouts": [
+    "apkireturn.com/gst-refund-on-exports-2026-igst-vs-lut-process",
+    "associatepiyush.co.in/resources/gst-refund-exporters-lut-igst",
+    "exportimporttools.com/blog-gst-refund-calculator",
+    "raspinternational.in/gst-compliance-exports",
+    "saarthiadvisory.com/gst-refund-exporters-lut-inverted-duty-guide",
+    "shipscout.ai/blog/gst-refund-for-exporters-complete-guide-2026",
+    "taxguru.in/goods-and-service-tax/gst-refund-process-export-lut-step-by-step-guide.html"
+   ]
+  },
+  {
+   "query_id": "gst-returns__4",
+   "new_entrants": [
+    "fieldsferrygolf.com/",
+    "fieldsferrygolf.com/297-2",
+    "fieldsferrygolf.com/calendar-events",
+    "fieldsferrygolf.com/calendar-events/list",
+    "fieldsferrygolf.com/contact-us",
+    "fieldsferrygolf.com/course-news",
+    "fieldsferrygolf.com/event/monthly-maintenance-day-course-closed-12",
+    "fieldsferrygolf.com/event/south-calhoun-baptist-church-building-fund-tournament",
+    "fieldsferrygolf.com/membership",
+    "fieldsferrygolf.com/rates"
+   ],
+   "dropouts": [
+    "accountune.com/qrmp-scheme-gst",
+    "blog.saginfotech.com/gst-due-dates-qrmp-non-qrmp-schemes",
+    "capeasy.in/compliance/qrmp-scheme",
+    "practiceflow.in/tools/gst-due-date-calculator/qrmp-due-dates",
+    "taxclear.in/gst-qrmp-scheme-fy-2026-27-eligibility-iff-pmt-06-due-dates",
+    "taxclue.in/guide/gst-qrmp-scheme",
+    "taxgst.in/qrmp-scheme-quarterly-return-guide"
+   ]
+  },
+  {
+   "query_id": "dir3kyc",
+   "new_entrants": [
+    "dir.bg/",
+    "dir.ca.gov/",
+    "dir.ca.gov/Public-Works/PublicWorks.html",
+    "dir.texas.gov/",
+    "en.wikipedia.org/wiki/Dir_(command)",
+    "geeksforgeeks.org/operating-systems/cmd-dir-command",
+    "howtogeek.com/363639/how-to-use-the-dir-command-in-windows",
+    "icdl.com/dir",
+    "learn.microsoft.com/en-us/windows-server/administration/windows-commands/dir",
+    "ss64.com/nt/dir.html"
+   ],
+   "dropouts": [
+    "calcguru.in/dir-3-kyc",
+    "corplawupdates.in/updates/dir-3-kyc-web-2026-complete-guide",
+    "indtaxes.in/articles/dir-3-kyc",
+    "svtandassociates.com/din-kyc-guide",
+    "taxguru.in/company-law/dir-3-kyc-amended-rules-fy-2026-27-era-director-compliance.html",
+    "taxguru.in/company-law/dir-3-kyc-changed-31-march-2026-files-trap-avoid.html",
+    "taxque.in/guide/dir-3-kyc-three-year-rule"
+   ]
+  },
+  {
+   "query_id": "gst-returns__8",
+   "new_entrants": [],
+   "dropouts": [
+    "filinglab.com/gurgaon/gst-return-filing",
+    "incorpx.io/gst-return-filing-in-gurugram",
+    "industax.com/locations/haryana/gurugram/gst/gst-filing",
+    "ntaxsolution.com/locations/gurugram/gst-filing",
+    "patronaccounting.com/gst-returns/gurugram",
+    "taxvio.in/state/haryana/gst-services/gurugram",
+    "veefiling.com/gst-return-filing-regular/gurugram"
+   ]
+  },
+  {
+   "query_id": "dpdp__2",
+   "new_entrants": [],
+   "dropouts": [
+    "/go/v1/Ac_eSyOZ5K3daxlBlAHJaXSPJcLGEMwt7RXqILxsgKONwRkpKnP9bMjpXK0eegQiv87oBPaNAcVX5ER2arBKxM1DO_za6mVhkmle83OxI8IQKb73kkSmLalVnFBfGmIWB7Nxgv6onpUuZh_FfovsROMKiYaLhtJ9wlypY7mFWorj__C-mypd6MSxn-wjk9uHOg0",
+    "/go/v1/Ac_eSyOZ5K3daxlBlAHJaXSPJcLGEMwt7RXqILxsgYPwyEgfd7Bptogj5EkO_WiKkaBomkNRhcxTJcknsU-rPt_SmuNcF9QoO424G9AfIVUCbWM2GbXHH3lfAqo9XlSgGoT8-r64Q3q5CH1cYu26Ixk-_ZwSJHq_naNqQTEMTXyDlRTbjbWcNUbTqyflzkfVnXSd6HPS40Cg5TZJqadXvCcCvJMNwBtSFLIJ",
+    "/go/v1/Ac_eSyOZ5K3daxlBlAHJaXSPJcLGEMwt7RXqILxsgoqnrlN0ZfqMz-BCGWCdmsyLM7UGwRcOF33AqLBmnvsiWdv8LhRyNP5FkmxswylOIujEenxoAPiDNcmlldXnqDGaKvh9IN8aE60m8VcQSRkcfYo1-fi0awkZAepA22uOWtE2rN1qDIZd4299g7apIOCw0McIX15wnEYEyaCRi0Wfi6uEPmJpypNBYOhgHNMVZtc9DQ",
+    "/go/v1/Ac_eSyOZ5K3daxlBlAHJaXSPJcLGEMwt7RXqILxsgzfSd6Kj7CRjHKVrpaB0cpWieQ63zdWLnXovC-H7Yt0CMS42gVvN660ZJvAqMya2KvKzd-Km3VvokqixILcByqjYwNOzR6aZj-k91XwQDRV5Uo6mwwBjhdAK43h-IzNfbw-JKDETqK54MxyMtcU_8Qlh0ovvWB9ay2BMX5nhDZrzYIs_-EHg8bUV8q8C",
+    "/go/v1/Ac_eSyOZ5K3daxlBlAHJaXSPJcLGEMwt7RXqILxsh6A7iPyWrZ_rKKX4IK82MZE-l29XoLOU6TEJ1xt4ebRoWmxBhfnUvLO_3IuYP_hJ451R5Dk0x6xYl9OAEd3-EFlpIdU_xAWSSReLbPtfPiHBPkvKbbGemAyac-Ny8-_pUg9S2rP9KdVEkUIT-v-sIdUoJ4JklJUuQEQaObW5_xN_RJc3qrNLBc8zXAbRExFY8KOuAyaX45pJ-LE7hMJgfm88pg8",
+    "/go/v1/Ac_eSyOZ5K3daxlBlAHJaXSPJcLGEMwt7RXqILxshOBKNtmKTqbhnOMr1unWXyVxnYnD2xM2NC6asjhCmRaP-OPpQiPdN5erhRkC2_RqKAW8GHHDcR62OKZ1p5zP6UpP8v5UBVVBOLsmdwsQAY4CnQhd50G-LEc6mRWsSiNpdvYJCRcZpqb1YtgOSQE",
+    "/go/v1/Ac_eSyOZ5K3daxlBlAHJaXSPJcLGEMwt7RXqILxshsOXv2yB1aaOrv4VEZKoElC6io_kIOfDxhecCY2L8fVdVm7JlO121spCMrvU3BBPOCDhPINFfL0tm6_rCEKBB577ia9sG40Bth3r1i8KmPX9Qj6fCeGl9tuU3E0BiEfm1m0bF4TRfouhTcirn0aKla-X0lAlZLqhvIeZnQM",
+    "/go/v1/Ac_eSyOZ5K3daxlBlAHJaXSPJcLGEMwt7RXqILxsiOJaI2DI2lpcfLZh7IdoPqA-9i3j0nWAvpiaoeV34bZDPClE-Y-JS1alZVVVURL5IlMCfBtWOJ2GIhY1FfhiF6A_lo1pUalzUoQOu0k5A4xLIZA2Mu9MA8xXa2oBwUFa7ZK8Gav_npx64szWvYOzfFe75WGmQIQ3cVyOg_-2m3SrUokN",
+    "/go/v1/Ac_eSyOZ5K3daxlBlAHJaXSPJcLGEMwt7RXqILxsiQU0wMtk-j3V_lwBTDLryi2zNJCknQZFpBYYyugjFEQFbjqyZ4nxSnbRhwaHZWomyohGZgWK0_i1D9IS_XmYdQFJ4suiXU9069tfPuVhgMt0sKKMYR2xD3LG5LQr4E7OSU46hORtb3ZlYG3UCVBcssggIdbLpZSdxh25Idskt_cveJwG",
+    "/go/v1/Ac_eSyOZ5K3daxlBlAHJaXSPJcLGEMwt7RXqILxsiowk-m45UARDCJDqRsYT7np7Feb0UTk-AGW7dBFG6NBOwOXyl0kMvvaKoAMOiadSWqMTltQKQrZrqpt8J50-rp9Ahv-PvNTguE-nWpRfDzTtftR_Or6SgRAI0gGxMQMLYDrx1DCP9RTOhh654OsNnRRY644stIRc0BXMuUSxogRwBojve66CjfJDUftKgWDhPARtMQnvGug6nSIwZJTxixlg7XGPituXF2tt64y0hjbSDoJnj77HTMCvy9WrhkdgZxF4lDF-rIQFlJ_bOAuP82RpCA"
+   ]
+  },
+  {
+   "query_id": "page__income-tax-notice-reply",
+   "new_entrants": [],
+   "dropouts": [
+    "census.gov/library/publications/2026/demo/p60-289.html",
+    "census.gov/topics/income-poverty/income.html",
+    "dictionary.cambridge.org/dictionary/english/income",
+    "dictionary.cambridge.org/us/dictionary/english/income",
+    "en.wikipedia.org/wiki/Income",
+    "incometax.gov.in/iec/foportal",
+    "investopedia.com/terms/i/income.asp",
+    "irs.gov/filing/taxable-income",
+    "law.cornell.edu/wex/income",
+    "merriam-webster.com/dictionary/income"
+   ]
+  },
+  {
+   "query_id": "pollution-noc__gurugram",
+   "query": "pollution NOC consultant Gurugram",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "pollution-noc__gurugram",
+   "new_entrants": [
+    "britannica.com/science/pollution-environment",
+    "education.nationalgeographic.org/resource/pollution",
+    "education.nationalgeographic.org/resource/water-pollution",
+    "en.wikipedia.org/wiki/Pollution",
+    "livescience.com/22728-pollution-facts.html",
+    "merriam-webster.com/dictionary/pollution",
+    "niehs.nih.gov/health/topics/agents/air-pollution",
+    "sciencefacts.net/types-of-pollution.html",
+    "who.int/health-topics/air-pollution",
+    "worldatlas.com/articles/what-is-pollution.html"
+   ],
+   "dropouts": [
+    "corpseed.com/service/haryana-state-pollution-control-board",
+    "fireconsultant.in/best-pollution-certificate-in-gurugram-haryana",
+    "indiamart.com/global-enviro-consulting/certification-services.html",
+    "indiamart.com/proddetail/industrial-pollution-noc-certificate-service-2850558060055.html",
+    "jsr-associate.com/noc-compliance.html",
+    "psrcompliance.com/blog/pollution-noc-in-gurugram-2026",
+    "udyoggrowth.com/pollution-noc-gurugram-faridabad"
+   ]
+  },
+  {
+   "query_id": "epf-esic__faridabad",
+   "new_entrants": [
+    "epfo.app/",
+    "passbook.epfindia.gov.in/MemberPassBook/login",
+    "unifiedportal-emp.epfindia.gov.in/epfo",
+    "unifiedportal-epfo.epfindia.gov.in/",
+    "unifiedportal-mem.epfindia.gov.in/memberInterfacePohw/member",
+    "unifiedportal-mem.epfindia.gov.in/memberinterface",
+    "web.umang.gov.in/landing/department/epfo.html"
+   ],
+   "dropouts": [
+    "/go/v1/AaRWy4hq5Izhaxq7ZAGaQYLi7Zf4JXOKstA8Ch4PgK_Mr6CHlLA4CMPy1BenLgDN9iQDvZ7zsgg9Dum3LsHTvMcKmvSW-bWSB_tbJFG4AA_dMpPlnFo4e11xcUFA3S7NU-w2jcGX9k5tOdQzCWYFb3G3PPIpaKtblXdwDubogF2PB_SmbQbfwaBqWo1AL_U-2iTdFthPjTEH",
+    "/go/v1/AaRWy4hq5Izhaxq7ZAGaQYLi7Zf4JXOKstA8Ch4PgcM2x4aMov6zNG-zZHrHV2_36gNtcmFf6cYYCu7qzvGiaIQAjeKvv1OKnPJNcOO5LCYjUrEOC39eGIrmkCiAwWaFH0LggLgS_xE6YZHbXzkMjhd2d4ohwx-E8x6eRHjhgsJPllcn17gWuma4VoIZUCPsrj2oW166PaJ8EHG_zrDIZACKc0pcFgbFj2ED",
+    "/go/v1/AaRWy4hq5Izhaxq7ZAGaQYLi7Zf4JXOKstA8Ch4PggDB2sOnS53RzgPAkzK9-SMvUGpIWPUlu1RMTsZej90awwNo8_sTYFQj_bQ6NVfGvuU3jLyx7MY2KHcM2uVANLT-USzDgrbh2fYXbx5jarbW42emdpIgQ650F6uBjDFB1eS5LzTkrpwGXiMPm7Mt5C8Hxx8_SBKIj_orOOoX8JQsB-E8EwQ4PhAPiQ0",
+    "aayushmanassociates.com/esi-pf-consultant-faridabad.html",
+    "jayaselection.com/esic-consultant.html",
+    "jayaselection.com/esic-epf.html",
+    "justdial.com/Faridabad/EPF-Registration-Consultants/nct-10393272",
+    "justdial.com/Faridabad/Online-ESIC-Registration-Agents/nct-11992325",
+    "ompfconsultant.com/",
+    "veefiling.com/pf-esi-registration/faridabad"
+   ]
+  },
+  {
+   "query_id": "loans__6",
+   "new_entrants": [],
+   "dropouts": [
+    "bajajfinserv.in/mudra-loan-in-delhi",
+    "indiamart.com/proddetail/canara-bank-mudra-loan-2854795315233.html",
+    "justdial.com/Delhi/Mudra-Loan-Consultants/nct-11381090",
+    "justdial.com/Delhi/Mudra-Loan-Report-Consultants-in-New-Delhi/nct-11381095",
+    "mudra360.com/",
+    "mudracredit.com/",
+    "varahii.com/pm-mudra-yojana-consultant-in-delhi"
+   ]
+  },
+  {
+   "query_id": "strike-off__4",
+   "new_entrants": [
+    "clsnetlink.com/",
+    "hrm.healthcare.inmar.com/",
+    "inmar.com/client-web-tools",
+    "inmar.com/contact/current-customer",
+    "medidentify.healthcare.inmar.com/",
+    "my.inmar.com/Login.aspx",
+    "pmn.healthcare.inmar.com/",
+    "sso.sc.inmar.com/",
+    "sso.sc.inmar.com/Account/SignIn",
+    "ut-sso.ft.inmar.com/account/login"
+   ],
+   "dropouts": [
+    "efiling.nclt.gov.in/casehistorybeforeloginmenutrue.drt",
+    "efiling.nclt.gov.in/nclt/public/case_status.php",
+    "en.wikipedia.org/wiki/National_Company_Law_Tribunal",
+    "nclt.ac.uk/",
+    "nclt.gov.in/",
+    "nclt.gov.in/?hl=en-IN",
+    "nclt.org/",
+    "nclt.us/",
+    "ncltbar.org/",
+    "robots.engin.umich.edu/nclt"
+   ]
+  },
+  {
+   "query_id": "loans__2",
+   "new_entrants": [
+    "en.m.wikipedia.org/wiki/Tarun",
+    "en.m.wikipedia.org/wiki/Tarun_(Telugu_actor)",
+    "facebook.com/thetarunkinra",
+    "instagram.com/actortarun",
+    "m.imdb.com/name/nm0850761",
+    "m.imdb.com/name/nm2972520",
+    "taruntahiliani.com/",
+    "thefamouspeople.com/profiles/tarun-kumar-48326.php",
+    "themoviedb.org/person/584669-tarun",
+    "youtube.com/@TharunSpeaks"
+   ],
+   "dropouts": [
+    "bajajfinserv.in/tarun-mudra-loan",
+    "indianbank.bank.in/en/pmmy-mudra-tarun-plus",
+    "indianbank.bank.in/en/tarun-plus-scheme",
+    "msmetools.com/in/schemes/mudra-loan",
+    "mudraready.in/blog/mudra-tarun-plus-loan",
+    "schemesinindia.in/central/pm-mudra-tarun-plus-20-lakh-loan",
+    "tatacapital.com/blog/loan-for-business/what-is-tarun-murdra-loan-scheme"
+   ]
+  },
+  {
+   "query_id": "loans__1",
+   "new_entrants": [
+    "anahana.com/en/yoga/what-is-a-mudra",
+    "gaia.com/article/complete-guide-to-mudras-and-their-meanings",
+    "lotusyogadallas.com/mudra-hand-signs-and-their-meanings-benefits"
+   ],
+   "dropouts": [
+    "nextlevelsoul.com/mudra-meanings",
+    "rishikulyogshalarishikesh.com/blog/yoga-mudras",
+    "uofyoga.com/yoga-mudras"
+   ]
+  },
+  {
+   "query_id": "gst-returns__6",
+   "new_entrants": [
+    "cbic-gst.gov.in/",
+    "en.wikipedia.org/wiki/GST",
+    "gst.gov.in/",
+    "gst.gov.in/help/returns",
+    "investopedia.com/terms/g/gst.asp",
+    "payment.gst.gov.in/payment",
+    "reg.gst.gov.in/registration",
+    "selfservice.gstsystem.in/",
+    "services.gst.gov.in/services/login",
+    "services.gst.gov.in/services/searchtp"
+   ],
+   "dropouts": [
+    "gscca.co.in/gst-return-filing-services-in-delhi",
+    "gstconsultants.net/gst-return-filing-consultants-in-delhi",
+    "guptataxconsultants.in/",
+    "justdial.com/Delhi/GST-Registration-Consultants/nct-11378547",
+    "justdial.com/Delhi/GST-Return-Filing-Services/nct-11617810",
+    "taxgst.in/gst-consultant",
+    "taxtip.in/gst-return-filing-services-delhi-guide"
+   ]
+  },
+  {
+   "query_id": "udyam__ghaziabad",
+   "new_entrants": [
+    "apps.apple.com/us/app/microsoft-teams/id1113153706",
+    "dod.teams.microsoft.us/convene",
+    "microsoft.com/en-us/microsoft-teams/group-chat-software",
+    "microsoft.com/en-us/microsoft-teams/join-a-meeting",
+    "microsoft.com/en-us/microsoft-teams/log-in",
+    "play.google.com/store/apps/details?id=com.microsoft.teams&hl=en_US",
+    "teams.cloud.microsoft/convene/worker",
+    "teams.live.com/free",
+    "teams.microsoft.com/",
+    "teams.microsoft.com/convene/meetings?embed=true&isanonymous=true"
+   ],
+   "dropouts": [
+    "e-startup.in/udyam-registration/uttar-pradesh/ghaziabad",
+    "easykagaz.com/services/udyam-/-msme/ghaziabad",
+    "raagconsultants.co.in/msme-registration-ghaziabad",
+    "registerease.in/services/msme-udyam-registration/ghaziabad",
+    "shugam.com/udyam-registration-ghaziabad",
+    "taxclue.in/msme-udyam-registration-in-ghaziabad",
+    "veefiling.com/udyam-msme-registration/ghaziabad"
+   ]
+  },
+  {
+   "query_id": "gem__ghaziabad",
+   "new_entrants": [],
+   "dropouts": [
+    "askgem.com/",
+    "bestprice.gem.gov.in/login",
+    "bidplus.gem.gov.in/all-bids",
+    "en.m.wikipedia.org/wiki/G.E.M.",
+    "en.m.wikipedia.org/wiki/Gemstone",
+    "gem.app/",
+    "gem.gov.in/",
+    "gemini.google.com/",
+    "merriam-webster.com/dictionary/gem",
+    "poki.com/en/g/gem-11"
+   ]
+  },
+  {
+   "query_id": "page__regulatory-affairs-departmental-representation",
+   "new_entrants": [
+    "britannica.com/dictionary/regulatory",
+    "definitions.net/definition/regulatory",
+    "en.wikipedia.org/wiki/Regulatory_affairs",
+    "en.wikipedia.org/wiki/Regulatory_agency",
+    "merriam-webster.com/legal/regulatory"
+   ],
+   "dropouts": [
+    "britannica.com/topic/regulatory-agency",
+    "dictionary.com/browse/regulatory",
+    "en.m.wikipedia.org/wiki/Regulatory_agency",
+    "en.m.wikipedia.org/wiki/Regulatory_law",
+    "thefreedictionary.com/regulatory"
+   ]
+  },
+  {
+   "query_id": "gst-consultant__patna",
+   "new_entrants": [],
+   "dropouts": [
+    "blinkdial.com/patna/gst-registration",
+    "gayatariconsultancy.com/",
+    "gayatariconsultancy.com/hi",
+    "genserve.in/",
+    "gst.bihar.in/",
+    "gst.bihar.in/gst-consultant-in-patna",
+    "taxkagaz.com/"
+   ]
+  },
+  {
+   "query_id": "pmfme__delhi",
+   "query": "PMFME subsidy consultant Delhi",
+   "from": 4,
+   "to": null
+  },
+  {
+   "query_id": "pmfme__delhi",
+   "new_entrants": [
+    "microsoft.com/en-us",
+    "support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-august-2026/4545172",
+    "techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "techcommunity.microsoft.com/category/microsoft365",
+    "techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "techcommunity.microsoft.com/event/techcommunitylive/microsoft-technical-takeoff-2026-windows--intune/4490614"
+   ],
+   "dropouts": [
+    "aglobalconsulting.com/scheme-pmfme",
+    "bharat-edge.com/services/pmfme-scheme",
+    "dsiidc.delhi.gov.in/pmfme",
+    "justdial.com/Delhi/PMFME-Consultants/nct-16284915",
+    "pmfme.mofpi.gov.in/",
+    "satvikam.in/update/pmfme-consultant-delhi-satvikam-advisors",
+    "udyoggrowth.com/pmfme-subsidy-consultant"
+   ]
+  },
+  {
+   "query_id": "page__gem-seller-suspension-dispute-resolution",
+   "query": "GeM Suspended Bid Rejection & Dispute Help",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "page__gem-seller-suspension-dispute-resolution",
+   "new_entrants": [
+    "bucyrustelegraphforum.com/story/news/2016/11/18/happened-crawford-county-scott-rike/94035984",
+    "bucyrustelegraphforum.com/story/news/2020/09/04/wynford-high-school-new-building-open-september-14/5714256002",
+    "bucyrustelegraphforum.com/story/news/2021/03/27/happened-crawford-county-john-schiefer/4802019001",
+    "bucyrustelegraphforum.com/story/news/crime/2024/09/30/bucyrus-ohio-woman-pleads-guilty-to-causing-babys-death-while-using-meth-takiyah-wright-crall-matt/75400108007",
+    "bucyrustelegraphforum.com/story/news/history/2016/03/04/michael-family-legacy-industry-race-horses-homes/81309702",
+    "bucyrustelegraphforum.com/story/news/history/crawford-county/2015/05/01/happened-crawford-county-jim-gillenwater/26728073",
+    "bucyrustelegraphforum.com/story/news/local/2018/05/12/happened-galions-worst-fire-1901/601459002",
+    "bucyrustelegraphforum.com/story/news/local/2025/02/28/history-of-liberty-holmes-leads-right-up-to-wynford-school-district-crawford-county-ohio-bucyrus/80280340007",
+    "bucyrustelegraphforum.com/story/news/politics/2025/01/25/how-did-mitch-mcconnell-vote-in-pete-hegseth-confirmation/77944694007",
+    "bucyrustelegraphforum.com/story/sports/high-school/2025/04/18/ohsaa-track-colonel-crawford-crestview-challenged-at-ontario-relays/83050334007"
+   ],
+   "dropouts": [
+    "bidz365.com/blog/gem-account-suspended-what-to-do",
+    "gem.gov.in/incidentmanagement/policy",
+    "gem.gov.in/incidentmanagement/sellers/Suspended",
+    "legaltax.in/blogs/dispute-resolution-on-gem",
+    "sterlingpartners.law/gem-suspension-temporary-moratorium-solution",
+    "tendersontime.com/blogdetails/how-reactivate-suspended-gem-account-a-practical-step-by-step-guide-30393",
+    "udyoggrowth.com/gem-seller-suspension-dispute-resolution"
+   ]
+  },
+  {
+   "query_id": "l17",
+   "query": "L-17 licence Delhi restaurant",
+   "from": 7,
+   "to": null
+  },
+  {
+   "query_id": "l17",
+   "new_entrants": [],
+   "dropouts": [
+    "calcguru.in/liquor-license-delhi",
+    "excise.delhi.gov.in/excise/grant-l-17-licence",
+    "excise.delhi.gov.in/excise/l17-l18-and-l19",
+    "grokipedia.com/page/L-17_and_L-18_licences",
+    "remindlegal.com/blog/l-17-licence-for-independent-restaurants-bars-in-delhi",
+    "sws.delhi.gov.in/swsdelhistoreapi/api/SiteDocuments/getanydocs/5076324469819023_5/5/2",
+    "udyoggrowth.com/liquor-excise-license-delhi"
+   ]
+  },
+  {
+   "query_id": "dpdp__5",
+   "new_entrants": [],
+   "dropouts": [
+    "anantaquantaconsulting.com/",
+    "dpdpconsultants.com/",
+    "dpdpconsulting.in/",
+    "linkedin.com/pulse/top-10-dpdp-consultants-india-compliance-2026-kamleshwar-pandey-zf6zc",
+    "qualysec.com/dpdp-consultants",
+    "tcsa.in/resources/top-dpdp-consultants-india",
+    "tcsa.in/services/consulting/dpdp-compliance-india"
+   ]
+  },
+  {
+   "query_id": "udyam__delhi",
+   "new_entrants": [],
+   "dropouts": [
+    "eudym.ltd/",
+    "msmeconsultant.com/",
+    "msmelawyers.com/lawyers-by-law-area/udyam-registration-consultant-delhi",
+    "nischaypartners.in/udyam-msme-registration-delhi",
+    "udyamconsultant.com/",
+    "varahii.com/udyam-msme-registration-consultant-in-new-delhi",
+    "webonlineca.com/page/udyam-aadhaar-msme/delhi/delhi"
+   ]
+  },
+  {
+   "query_id": "loans__5",
+   "new_entrants": [
+    "business.com/",
+    "businessinsider.com/",
+    "cnbc.com/business",
+    "cnn.com/business",
+    "economictimes.indiatimes.com/definition/business",
+    "en.wikipedia.org/wiki/Business",
+    "entrepreneur.com/starting-a-business/need-a-business-idea-here-are-55/201588",
+    "forbes.com/business",
+    "investopedia.com/terms/b/business.asp",
+    "merriam-webster.com/dictionary/business"
+   ],
+   "dropouts": [
+    "academybank.com/article/business-loan-denial-reasons-what-to-do-next",
+    "bajajfinserv.in/insights/8-reasons-your-business-loan-was-rejected",
+    "crestmontcapital.com/blog/business-loan-denial-reasons-data",
+    "crestmontcapital.com/blog/why-banks-deny-most-small-business-loan-applications-key-reasons-fixes",
+    "entrepreneur.com/starting-a-business/8-reasons-your-business-loan-was-rejected/284810",
+    "honorecredit.com/business-loan-rejection-why-business-loans-rejected-2026",
+    "upmetrics.co/blog/sba-loan-denied"
+   ]
+  },
+  {
+   "query_id": "page__gem-registration-tender-bidding",
+   "new_entrants": [],
+   "dropouts": [
+    "/go/v1/AQamMDIJB4bhaxq7KAFkDDZfTGnM8qtZdDrFd9zJg9kS8dsvqn52BlwyO39qcVZyioknph-uAHcvEjfL2ke5bUHoYj1WSwV8At5_8bEizEOjRc347niS7RhTgLIqRtMPRl0qyLO4UEEaDjcKpHkggXVZmYi2kAzR0OkjjE1X8H41I8Kf6ZvfIlVODpUc0VuhtzhcTYvtPQk",
+    "/go/v1/AQamMDIJB4bhaxq7KAFkDDZfTGnM8qtZdDrFd9zJgU5bjXAay3DT2EJ3w2gphivSpgDxpY_T478UVFRpiwA_8_qu7bkbes7-izWT9mydzz7FC5XAyncuyPg6O00KVgk-8rQkXN-lWBAiBiD23UZB0EpbYDUAuIMKbPzsUPbMNadazjcHJVCILiMdDg",
+    "/go/v1/AQamMDIJB4bhaxq7KAFkDDZfTGnM8qtZdDrFd9zJggEP6vX7QTjdjiLkWKasIdJ1SXHagzmg9nA1nZWznBrlh7NUYfuhWPRMCbivyilF5EHQc9CvC-WillcbdthLPVex8HFvF8LMttzbe3wk1ct83d2iwN5eW4YKA1qs_hiMBR4etMrByUihBpvWaXEY5ix54_T4zim4HPcoJ8YpzcwG",
+    "/go/v1/AQamMDIJB4bhaxq7KAFkDDZfTGnM8qtZdDrFd9zJh9YKy0cijlJJbGIwMgdsBCHieBNZVSxJy4Azgo7UzxGyPflLbMq5w5yw_PSKwN83Ra83BNmlaZ7Simg0bG27hRsVXDW8Ts2qrFBbnHaV7hfauoozWDXshb4cuxX5tuzntenejn_MYcCw5cp86tOE5JPXJT8_djU1t-BapA4WmkEBB6ezJE527PevFwulQGENoSO2dspeBA",
+    "/go/v1/AQamMDIJB4bhaxq7KAFkDDZfTGnM8qtZdDrFd9zJhKoQobcIhGIeOJGSA2BfRBYeRTNPN7p-ToiMQrXbUKrlWZjIIAvTt6znz099sV285j3ijRK6GqF9BW19qdH0_e93EF4zXZ0U-5uqJMNiE1-uvJ35SfbD87xTZ9h3BE733OaN-dwCTyK3A_UK",
+    "/go/v1/AQamMDIJB4bhaxq7KAFkDDZfTGnM8qtZdDrFd9zJhXXil9vMCrLvGFCtZkgvhFxknRIcvMyYOmvHEPaenAgcWv-HZenhErK4wF-0Gp9x9vf7rhJVnF-Q8XVK8VgjR6wanelZ2fN6kpLkMiwMIqTlcao8rLXs8XkdY7X_iBiHqSmwR8Lt8N8ymOwMBX-prSf414PBB5qCij3N29nX54RwNbvEHFzmY7OIxuIU8-sTOVKZfHspzN8q53SbxpI8R79b_WOL05juj8XVsbXTj5YnUJ3Hz9UC",
+    "/go/v1/AQamMDIJB4bhaxq7KAFkDDZfTGnM8qtZdDrFd9zJhhBV_VOxziz025pIrfM-WFesHnIflnrlgUyEqRlETarYr1kYe_-sMLbx75iuHL9U-fVfSdCmv9l73-ZXpQTcQUvkCpnZobj09xM18Cy6evbU_I_9-aGCuLhjkL95sGrlKOogjwMO5gk4CHU4ZYqQYQSKmXaKl3qlNleTZ8kG5zEGH_cB3z4zXY5ziYuYLu20yEwrspLReL3LY3c12_gs8tm4m_LwxXt2B_Jz5ZTE9jQcwDgMfI0E",
+    "/go/v1/AQamMDIJB4bhaxq7KAFkDDZfTGnM8qtZdDrFd9zJiH1DVTfy-J5Z0nRalTYv7VOdEOVY5baM-OCYx8S0HWugMo7mtiLOKgiy-UAAdMTWSA_-ME8V_HfDfXdUfDZevs1ayjbA4iSJO4dzQYt5RxMRFMWt-VlhlO448-hF-bQ7CYeDr1kQ2RHn5TMYYvYorpdUIvQpCNv-Owk",
+    "/go/v1/AQamMDIJB4bhaxq7KAFkDDZfTGnM8qtZdDrFd9zJiTg4D8xq2Co9DBfPy51VvJlps5FbJ5PfJMqjQ5WpB1SCCQZfaW8C7sEfY2axxMpvNIIQTyl-y-YKc8krfTTBwDb8NvkhD1gw7-CWQGGJi5bm-59yTtm1uPeB1-GKIhB37oOpFUpcpepshsAETY_VHQi_prnX9VThRH4YBw",
+    "/go/v1/AQamMDIJB4bhaxq7KAFkDDZfTGnM8qtZdDrFd9zJiqSAgTG4meW4Y0czJH6k43h3tOcbWu9h7TlbIL2Xg6fuvAu0nw4N7RLuDZzofE18JBUxv6OcMYe2c8J3b49K9gvdWxLcGSWV9QcqJSMX2zZAYWk6Veiex8QIl21Th7yzF0UF0j3KABZu3iWhxh_4INRsYEMZt3OSDA"
+   ]
+  },
+  {
+   "query_id": "gst-returns__5",
+   "new_entrants": [],
+   "dropouts": [
+    "ampuesto.in/blog/gstr-9-gstr-9c",
+    "calcguru.in/gstr-9-9c-fy-2025-26-due-date-thresholds",
+    "cleartax.com/in/gstr-9-annual-return",
+    "pardeepjha.com/blog/gstr-9-gstr-9c-annual-return-guide",
+    "taxclue.in/guide/gst-annual-return",
+    "taxguru.in/goods-and-service-tax/gstr-9-gstr-9c-fy-2025-26-table-wise-reporting-relaxations.html",
+    "taxmann.com/post/blog/gstr-9-due-date"
+   ]
+  }
+ ]
+}
