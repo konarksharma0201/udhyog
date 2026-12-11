@@ -12,7 +12,6 @@ GetCrawlStats: OK
 ## Rank & Traffic (recent days)
 | Date | Clicks | Impressions | Avg position |
 |---|---|---|---|
-| /Date(1795564800000)/ | 2 | 82 | - |
 | /Date(1795651200000)/ | 0 | 63 | - |
 | /Date(1795737600000)/ | 1 | 85 | - |
 | /Date(1795824000000)/ | 1 | 76 | - |
@@ -26,3 +25,4 @@ GetCrawlStats: OK
 | /Date(1796515200000)/ | 0 | 76 | - |
 | /Date(1796601600000)/ | 0 | 79 | - |
 | /Date(1796688000000)/ | 0 | 86 | - |
+| /Date(1796774400000)/ | 2 | 33 | - |
