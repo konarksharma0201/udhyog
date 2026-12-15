@@ -1,0 +1,1715 @@
+{
+ "date": "2026-12-15",
+ "changes": [
+  {
+   "query_id": "pmfme__faridabad",
+   "query": "PMFME subsidy consultant Faridabad",
+   "from": 4,
+   "to": null
+  },
+  {
+   "query_id": "pmfme__faridabad",
+   "new_entrants": [
+    "/go/v1/AU03xbydhcvPayGZNAHWtrw5akSyGFWy4GkDuUC5gzSiPp673XsUt2T2gk1xTQXxJaEmsfV-CCszfCcOvBhd5y3ZJkjhAMc62KM9xTJKD64WtmwxbeZKinbf85GNNamctTydigxURGn-sDDsBAU3KPGduXjYOxJzrdOp2E6ZxV_prLk4qxsNMhcBZKrC00fk2Z2IbpCR3os4zkmPhIGkBA",
+    "/go/v1/AU03xbydhcvPayGZNAHWtrw5akSyGFWy4GkDuUC5h5X-BUaZyDkZJVL0eKNLOex7xCiGzz1wp1iGJagEnyWHxZOYhi9lLRzGowmsa4eDXDRtyNRQUzKN5tIyfg_oetReMgZJReiM4-ovGRG23IvIjsuUvT7lpqP9ghquPnaRMZympmGOYSffmHSNnCcVNzcy7jHR2xYf2eeOlVLpgV_txMkfQ4Q3Q_60_3vFrYbDWjPF8XZ6G_CqfGlWYEiwoHnRgN55Ssfr54gRJ60I",
+    "/go/v1/AU03xbydhcvPayGZNAHWtrw5akSyGFWy4GkDuUC5hN7q0an_5QeUfZwo1z7JYTexsMg4Sj1NUdfK6tt5os1vDLIbsvkLzcM7zYFydBtcTXFWXeqAvKzrrCu4DoVIHJF7zYm-aarkSw3TQr7Eh3Jl0-eyGkKIiM73pf_kyVegAHxrW1eLG3aqK6n4SP2Od70A_77GeWys55omQDTolTOzdDa4ITW-Nb9-1wMD",
+    "/go/v1/AU03xbydhcvPayGZNAHWtrw5akSyGFWy4GkDuUC5i6QOksZTg2bkZLViC-Kiftkdnh3SHesv40sXy4pKXAQvrhlFvhniYIz0dgaPw3_xKQ3PqGgnFDv3mAT0sYsTgi5MyxH7QkZFvIp6QBpU91q3TKQnFrm3sESDYGPqoEOrPpaWnVAhyJsNCrZfW1eIflaci5mozOCQX4IVXO4K",
+    "/go/v1/AU03xbydhcvPayGZNAHWtrw5akSyGFWy4GkDuUC5iEgkKPiBgb6G8M1TFa0nXlXjZ_HQmBhnm8YCk130r-TnJBT68GfKcyzKC1lBenwCEfjtAWdtRgIcwSBmJ4VeDpoDLYd1cRedGOMwTIt-O9yXrEs3YGGzdJtShpr4iMEny0T8-C7uX1p8cz0-FB2iVLVBnKdNVDoDLmzh6OIG",
+    "/go/v1/AU03xbydhcvPayGZNAHWtrw5akSyGFWy4GkDuUC5iTpwCOS8-fPP3tPOcijpJ8Gke_55bGtyva3j3WkRc13nV6h8-vbAvTk9_lcfj4UpzWh_hrpazofj_yuJCGe7jrQQhx7VuVJ3XfonOdIHymA_UlKt75PQ75bJljrWpJTU54KyXGFL57wscNMTI3uiGTA0vvUK0d6qgNVanuV36g8",
+    "/go/v1/AU03xbydhcvPayGZNAHWtrw5akSyGFWy4GkDuUC5ilWUtn8VxX15qnEMWgvE2_G9Km0Pfwf9fT4ODjS97DaOVBL32eqPkP9sFOhBSec4T4wQ8TwJunMiVvRcD-G33DTHNG-aQE56kaiJeJRCCZJspvWEWpgxO9592DxlmQNASo0Xn9KElJWVuUUHlf0sfIfMkuSo1k4v2Qd7uUNKw_5Orz4DZQM",
+    "/go/v1/AU03xbydhcvPayGZNAHWtrw5akSyGFWy4GkDuUC5jOm4VFV94pZBQJYBLMwkESALLDjngKuDc0zn3eDifuDQpWEfIQ6IcYsmUR7FrQD843NIJBweQgWvaYHkQbHg0WPm2TbBMtmSUqIZ98wfhOuSX1wgMgVqeWdtxjxKQPkLc1pZM8Rh5StNhwPNIyyQwgo",
+    "/go/v1/AU03xbydhcvPayGZNAHWtrw5akSyGFWy4GkDuUC5jXbWA9ZclsGeQGa0BRFcGGqPGpML7v2osBjm0Yzl5qusfKBf8WmvH91ATujSu3coRs_laHQZTgKbWdvwmStH1yHup5oBvBhxH2DbU7ajD4O6z0SlmHbJly_XqUlQ6crDVg9IMpO-MdQ4_j_OFIIqYhQerm_56TFvFttZHu-91WWsUfBBNXT2Bw",
+    "/go/v1/AU03xbydhcvPayGZNAHWtrw5akSyGFWy4GkDuUC5jpkxqzzLe-5Om1YhmJNlUJ8bV-jUE6q5B__yq1b2ON-7TO9wHpS_Nj3w09_n_qDLrN5FUY3KGDa2TihTFRW-R4CP48AlyY9-0pyCB4QRqIPe0U8ua-xQD6wxa_Bl2D3SSIi6IF6q8A0sqUavgwzVNscGuhkqE1U5VPEC3WKsdRsL-bnjIUYU3ETIfZ0x6GB861vZAmF6SsMkn3bgQgY"
+   ],
+   "dropouts": [
+    "aglobalconsulting.com/scheme-pmfme",
+    "finraja.com/pmfme-incubation-center-consultancy",
+    "finraja.com/pmfme-subsidy-consultant",
+    "infigo.co.in/faridabad/services/government-subsidies",
+    "pmfme.mofpi.gov.in/",
+    "pmfme.satyasupport.co.in/",
+    "udyoggrowth.com/pmfme-subsidy-consultant"
+   ]
+  },
+  {
+   "query_id": "page__liquor-excise-license-delhi",
+   "query": "Liquor & Excise License Consultant Delhi",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "page__liquor-excise-license-delhi",
+   "new_entrants": [
+    "/go/v1/AfLjg0E46ggbayGZNAESKXRZQCa_Kf3BLJhaHV84g9Qb_2pmVaiynPbqniSeMuKi-JS3AQ4_tEyekE8StbSJD16o-VZJ1Qc6OCDPvAD8NHG_W9k7e2Ta5nPqfI7fl5xIrmhi2jg-gBscl_RYxjAHyAoBA9ptNmNPfkJbBjhg6TSODOxBu6hmQ8-Dw_cvKA8",
+    "/go/v1/AfLjg0E46ggbayGZNAESKXRZQCa_Kf3BLJhaHV84gFAqc2J2amYLSdbm_fMkge2Q2B-7a_E_IjVbDI1brC7Oo0DAiMkKTBK0tqIf1ZAnspg_R_oj4ZqMDzAN9dfdY1IdAAobXw29Dtkt_wZBENLKJ1QWKE1nAHF3RE1137lPRx2QsuLn-GUiicoHCftecZruPPdJD3KM-8QBuY1yMz5QcLClenTEWOHtW828C2vIMpPvc7cGiSJHbwU",
+    "/go/v1/AfLjg0E46ggbayGZNAESKXRZQCa_Kf3BLJhaHV84gStQ13uiAKiKaFKwbK87gFV9H6Ky6yIEQ8aKRCPas7SXQp-TtkHh1yy6mUZ5gdUYDYOl6rL1rGTZ2QZc3T9flFC4qbz8pOj7ZF5ijfUV-aQCyl1FSP-grk2i-clcuvzFWH4I1k_VW_DKDMP3IDZvNrg4mgXLOgr8TGccDYnoKzEH4Px1q3TeAw",
+    "/go/v1/AfLjg0E46ggbayGZNAESKXRZQCa_Kf3BLJhaHV84grhwmwM5gNTWFt34Ke40XeJojPIagzUHhOUkjpi51MMz1Cf7wDSxCXZS_x0kgcYuKBbKfFlhn50dhfi7EO2YBMnUypEKKJhYU_w4UW0TLQU764g5PDGA3K6uSyYlHtGpOiya8ylzMK3CAIi-_542xv6YFPIX-wHUdIu8gHolagE",
+    "/go/v1/AfLjg0E46ggbayGZNAESKXRZQCa_Kf3BLJhaHV84hJHCFKQCqxAlsWQ54NjtHB4HEJfa2mF4d2gqKDwb-QA6LYI8ew9dRhrRkxH1-TSyjWhJwJQQ-ZKSOxEvPiqVBO-3-Q29vNmEh4VAJr4Y4MORYyIZVMzwRWEs5uTupb5Ct2gNSaUtNZBpSV5w5e4zvtAO3Z4PMmGN9x5yjOIc4VFv1Vu93PKT0NKMtr3oeWWGE__plBCm28q7PvsutcJskTJxtYaPJy1KMdVYEFp6oq3bLEI8K6HBCQ",
+    "/go/v1/AfLjg0E46ggbayGZNAESKXRZQCa_Kf3BLJhaHV84hcEQT-IcxTL-0dwW_Nvt7ZBgq9fyx1fHENXM4xS5T7fSP5CKxJGRDj3LvkVcrYnbKkKgLrxiHwEug_5K2h_642vn-QwijgVkApy1izBqd6OofT76hIy7n-299OiEqak7T8lLE50ZoOaM3NSeaFxSnzPRmEMOnLxs5JMGbp3r7fOD_wg",
+    "/go/v1/AfLjg0E46ggbayGZNAESKXRZQCa_Kf3BLJhaHV84hu0JnmSLjXyJQczNO905JVy6d05QNykIxclfXCwH8RO57UVzFcoCcRIWskzrcUxC-MH7o55AJlG5KKdAdEBtGxSoqY45ZHBowyUqCNIlaBK96ElfOa0YbOBwlvwBWKMu3gN7UNnkRg0YGPv33-gEexYlnDJiL55PLf5gzZPeNWArb6-Dxx3jGw4",
+    "/go/v1/AfLjg0E46ggbayGZNAESKXRZQCa_Kf3BLJhaHV84hxLoCW_VT9fnOcxYOfCW7_cCB0mWzOREfCj46U74NXraG2Q8NF1E4PQVpXQq1GR5CJDcOgnnakss2zRX7KynEuU8ZaBFOMjBKPWjZhNv7lgBpbEqMxEdYhB034cw-CPS1D6CepblWFl0FTEBve4-XQZqKGsxvjjRw4_fxJX2i_xItGODqZoSA3M92p-5F8e3x6S8G-fVAekERwK-fFHF37JYcEXUcqIsAA",
+    "/go/v1/AfLjg0E46ggbayGZNAESKXRZQCa_Kf3BLJhaHV84iLwezil2PSfC_iwbRX3VTtt-Q2B_g8sNmuK24DLvHPaZaFm9nJYFa3qt3KWl0BYC9fuDMZ0HownJlWCiSeyKbjgPnhSoN69JWgQT9Dv_EaWng70GeWpDfkfOWYqkf5j0D-yTG_AbWclr8FpKE06Fy8Z8D6zR-3h_595GgVRiTigZTVSvDSgWvhIADlyPZ-QFUytuCJSgUElBffh8LCc1DZKkt_k_MJTYITIYdkLVWTNyLynO9s9eWdG4LuxqpyBV2i8MAQ",
+    "/go/v1/AfLjg0E46ggbayGZNAESKXRZQCa_Kf3BLJhaHV84iSq35AyEcwY_zTGW6XrXZ4LdFIkXks2UM8odV21Y5XvKvC67cqsd7xSAAxcyJLcL9-x_B4iyvH3ddRszFtldsTlXcXoMn1fduSFj50Xcny1AaRY2Vf9et2UQPjZQvfpn22JqqEv3E2TX5ahhoWMPqUG_6D22qt6eLUKgX7psgGHTCkEv4lfCXJjeJHLD35GQKWYE"
+   ],
+   "dropouts": [
+    "eabkari.delhi.gov.in/",
+    "eventlicense.in/liquor-license-in-delhi",
+    "excise.delhi.gov.in/excise/licences",
+    "excise.delhi.gov.in/excise/license-application",
+    "justdial.com/New+Delhi/Liquor-License-Consultants/nct-10969105",
+    "justdial.com/jdmart/Delhi/Liquor-License-Consultants/jdm-1758237-ent-14-10969105",
+    "udyoggrowth.com/liquor-excise-license-delhi"
+   ]
+  },
+  {
+   "query_id": "strike-off__3",
+   "new_entrants": [],
+   "dropouts": [
+    "/go/v1/AZcFJ3NhbA_8ax6hXAHMvZX8gIfLAKr9kFNX5KF1gKxTxelIcEz9eYrv0I3A9fY6xkVEGOSdAk2b0JjjzaK4UNA36RD2PKVef6COg-fE443t0qK4iekycrR7NcVRtqX-NI4_LJa5OySA9GPYGeYkBMaAd8UeyuWSWVSofe7hepdojMxiUP853Q20wZRpXOqvVP1TPcgbo9WLO_KX50z1IEy2R0dyIrOwKV6fl6lQoxcRLIRzDw",
+    "/go/v1/AZcFJ3NhbA_8ax6hXAHMvZX8gIfLAKr9kFNX5KF1gbd4VU0W-3PO4u26jjv6htQaYz2VGaGLeu2XkiFbFmyfwxrUMTsJdiQKPvbIQhXcMYMBdKIf42tB8gjbf0l1W4fvqsRShr2_pS5YsHUedmMS7LItmQeV9mzrNlByQtSDHKHggIZNzGZ0WROzV2IKwBoIPORGww0DgEh12YZpfhAm55JD74Tc61sA6vtg3jciTw9rTKoFPMBTPQw_5DkjB0Uzl-vI6uwptA8C1Zraz2FWtOTgAQ",
+    "/go/v1/AZcFJ3NhbA_8ax6hXAHMvZX8gIfLAKr9kFNX5KF1gvJu0ilhRKCUDbSLWUWLdFR5PmwiryqzcHCNsCHY9nkAqhnOdWc8mm7TSqs-zupfvKV81EYm6BQ9dayS_JzagJpxzXEN10VB58DNo-Xjo2gWSHDGq-f9EJ_2Rih-wA1J-yRvUitts_loSOjopV4YeIbxoED4QEb0l8hveu5V-KLZi7Sgw-mb3VTOpunbyGGwhTgBdTqSIUa9EuJPfGHkFOolVAlURm5tixyI9TJbzTLfxqOBb1ffzoJWbZNN7QIKByYQCA",
+    "/go/v1/AZcFJ3NhbA_8ax6hXAHMvZX8gIfLAKr9kFNX5KF1gwIFPi0LUdI66Hnhw9NIFf-zzzssZfAdH8CU__N_9bz2gWI-MqH9FJllEF9uSptuJAg1lH-Q7sYlPugV3AOBWzjRtz5FeesZuDWHEpNBSk5Ld9V3TRaClmLMdf-kubC-bUPpNw2JU28hujyVQIpqBuaLneZwfzvCrlG3XjutYKEWf01IG2W1iv9bAQ",
+    "/go/v1/AZcFJ3NhbA_8ax6hXAHMvZX8gIfLAKr9kFNX5KF1h50ovAyXZrs72baFB8-0qJbK93EdCtr53RFMwtheyM7qP96xWvI9SfPKTgJN8arOY5Q5mTCk8iBIpCCYBSjoUX6OPIJHholklWZRFdR83SG5pnBjzsYr8ekOkGzVlTcs1Vpv-98jx4plVkFj75sfPewUK54GZQOfKwG0gc5MN_d55leSNdx_eJK17DHAv7DoMQc",
+    "/go/v1/AZcFJ3NhbA_8ax6hXAHMvZX8gIfLAKr9kFNX5KF1hEc6dP1qGcdQwv25ckG_cAfcwCMto3H8OkyguizFZMW5tN5tiy4B8rYF1dzqnDvQdLWKiED0PdUkJDDIt88hJjf6QeyNQycKRugZ3lg4cFFYi0ynd033VbkuSY2DhANJMIUhKrAUyrBYiS9B3i9LzXpP-iVL-l9LMVFE5Q4",
+    "/go/v1/AZcFJ3NhbA_8ax6hXAHMvZX8gIfLAKr9kFNX5KF1heu2SEqGi8KYGkiIkodFhtY_ni8XRTVVbLAz4gMXjJnSPaSJmDJpjZgdbq7j-yqcAwTJsD12g5dfFoXcNlDzFzSI21u_QFp0XzwGNxDNT2JB6xmXMu1PtjwQ7uKcrKL5VcedJLHdg4m3l6tajr2JvJTjDHLsl_IEwZY3Ur2nkU4M1Oh4n7KTUolr6vV7GPtYLCb075-VIEB2qH-izce2pqqESYlrWKqizqIlGeRwoPZioMqxiyzqjAjb1hF74LX1Yj4P",
+    "/go/v1/AZcFJ3NhbA_8ax6hXAHMvZX8gIfLAKr9kFNX5KF1hjJoKtPZip2lhukpuQp2ooqlNOHh4VC_xinmCWcV_ETEJqVMCZtdt-4vikTbMXMj4OdFYF3iU2t2RfqAUhCV19b0eXP0q5Iuki1e0Dd_16aA4iBnksvssN-fB35tPGr1fS7w22h0Yr0gR2nmUt_d4KXQuM2kRQ8",
+    "/go/v1/AZcFJ3NhbA_8ax6hXAHMvZX8gIfLAKr9kFNX5KF1iL2x38KAQ-7llnTsB0eEWr8nEcJwIxPfLbD0e9KcRWH5s1jQ3PHjZi9xffZYCRISN_fVi2dkF63bNHKEtl8hGX_XyjAO7ed3eUNab2pQyqEhLECYxGvUL94GTKoz4959sz6aeK-ym1NY3PqPXzps4XeLkmLlUURgagA53UpGFMJvQTI5pjGyLsrlkXevGLusDIugZPwNjGQjxmmsTTtQcyAOdvBM5Asl3raeeF0wLPPn-P-a4ZggWWMUu0QAJB22w0ercrUz5MXeHz-WzD0L",
+    "/go/v1/AZcFJ3NhbA_8ax6hXAHMvZX8gIfLAKr9kFNX5KF1iTqQLBxfz77fP7zbXnuUJ2iXS7vdgZ2U8_AWYdSKHF4_iJ19NvXrJqMVBS0sjiPiCjSHB-7C774iHjXbUbBChuTjS5z23UCsp0YUMMuBr5IBueqaexkA7ftckvjXNCpcCHlwE6thofstzANhOw_-kH6fGopQQdIZDvpJiyu_lgTlqvX_3yvx4no7LOMhFdEpNHaaFAlBiyMSqR4pMBXJ6KAhqLq7g6bsFmkFc0yYuzRyzTabBQ"
+   ]
+  },
+  {
+   "query_id": "page__drc-01c-reply",
+   "new_entrants": [
+    "/go/v1/ATyh0zqQsYAfayGZNAEs3dii_cNIkF8ImhNe1VcKgDxRMDMKDES2McOkRMn5WkdHXJ6yPqZpf4H8vkU3hZn6SKdLNsxMoFs5gQU5XrbgES40yRmkTt-PblbVtFuL8gZ0yO1se95L08lvqWexI5r_N5iyFeSbDtT-3uBT-Nnbalidmy-7Y7UAQBbGxFD6KMAmFLqxlhnlNOWN_KwvyHv_h2BFWWMkDUAU_B7oVKDC7nYSBnstpDqItEbYAoEfTRyZsxB17XVhb-Pexz0aVCFFCT5NGOkGnEsdW_p6ZyVjCw",
+    "/go/v1/ATyh0zqQsYAfayGZNAEs3dii_cNIkF8ImhNe1VcKgi5vjalCadPEVS25ii1YqI3Xn-bLpCOyZNIwrdZE4Kjpypwop5nEIJLWZuvSNYmcULZrgSJz9wdmmS9crHeVm74flN9xoiXP5BT3D79AeMAssF3spvF1XXQLyVQwcFTDhTS6skkz19FIKOmKvRz-Cveu75KySsBI95JEkBEdlcVE_611ocrn3QuyATerhMfYk8d2d0zq5ienBQ",
+    "/go/v1/ATyh0zqQsYAfayGZNAEs3dii_cNIkF8ImhNe1VcKh8gk8MCh2rLtHPTAA7xnbOC4P7QbGr67ygvRgc8Mt_WAOgYC41TkgK0GZ9VZCfQ1lXo2vehr4sEh8IFX84xct9fn0o8wgbi3zBpXlv8WKL_-22qQSssXRROZcRfTfLD5Uc7yFBo8AfcRRYc6cb_2B3M2WSq2xa6ucTPXShAOuoAeb1f3JEK-OVX2jK2rgORvtbMG1XWWZUmc7f4yWsW1vjBLsmm4DQ",
+    "/go/v1/ATyh0zqQsYAfayGZNAEs3dii_cNIkF8ImhNe1VcKhPlhLIBNfQtQc8OQ_QkS1ui-448ONht5fD4KTGjXqwfqh3GMA2r1zDsPT6IOlJSmMV1XeaXyjwLhV1E4ZOSPmpywPsl5WuTW1iF_bTtFZogAEXEDHcap-KgT-DOGlJHt0TXzmejiJcquACsHSU3E1u8Ly_MPRJj_xXcDIiNZIH3uDCc54RHYqyXxYxDvLbUkGcfSeooDFHJC252kGN2fd9dDRPUx-PBXNwQ",
+    "/go/v1/ATyh0zqQsYAfayGZNAEs3dii_cNIkF8ImhNe1VcKhe_2hqLmSfcxg-yH2emorSWbwAfykPE_cD-4MMPYKLFE14SWAOfAcBigtQxH1UwLvPDX3ncJN4UJ1HcY_ZoFBpqy2583XdBSivKhkwWjUc_YKHlArLq-Yat76NEZzKWUbELf-xYuvqBnX20Yj79OJFpjfmIU2uWz9rbpAX6iQsawNzYULn3OF-wJbMPOkYGmeh9DeDQKg9FiJJ1xAQ",
+    "/go/v1/ATyh0zqQsYAfayGZNAEs3dii_cNIkF8ImhNe1VcKhgRayvJaFLyf6Q4CaHNpNN8p3qvVVVNFtyx_5X_GMOLLluRHjXQzq_4wJK470kYzrtOp8xol55__ss20TrmoHXqj-s-KY3YkLhMG5TcAoRikJ4Csgi2BVwEBN2n4ZVkcBAHpeWDi_I4TjSgGs77vY7UsSzF6Rp52ZBbqkeq7YNxUpvMxiiyBQwQ",
+    "/go/v1/ATyh0zqQsYAfayGZNAEs3dii_cNIkF8ImhNe1VcKi5qFD4W6S1HinNPG2SCgrxHbG6w062y-bNmDNE-MUMhWkU06fOe9SMreLYyecPvFPzI2SK_S-VhX5srtEt7t_-QiGRPLFI7snPwl1Di-lb_yc7iCp_nu6DkkF-8uZTBs8y6iczmv0rbt0uPCFz-AP0tXIHIucyIFihrduAE",
+    "/go/v1/ATyh0zqQsYAfayGZNAEs3dii_cNIkF8ImhNe1VcKiH--i42oGfxygzNCzhmVaE7Q1AwjZ1ch3Suk8RyCDEeqAl5Z22eWbFaLFbJZ6EVI2zsV-C-XwBFMnBsFXjjoR_8-xPCRUykXcKPTSkgVBrgEG8XIGlxJatIQqmNER59RrvjbU6kOpITWaZ3voYXjM5KuIiBuqRKJRBREp1bE0HMobeWB5zpnnfR9AA",
+    "/go/v1/ATyh0zqQsYAfayGZNAEs3dii_cNIkF8ImhNe1VcKibWEOq2zdxywVqKFb8LjI1P_7X-W2CwJLewoE_D0eB0zrA48x6rSpRS_xLb1yA_lSIgtRLSRMju_bzEhCt6ZURL-qmboDoKSumF1bJD444KYMFqaCXf3hna-I35TLs1FFZzZys6ETAHMGPHD60h_Mp-lNun8_jQTaV9idV7hXp9DjaLAd1kZDVNnfs7Hhgc",
+    "/go/v1/ATyh0zqQsYAfayGZNAEs3dii_cNIkF8ImhNe1VcKilotNUjZzPTcTzUiVDV2ZwqvTYM3x27hxC6kx2UCXZ4PFxSxsK59T0Bnz7gmZngQ-LmR6o7IA-EWfFbo4OMPQ0yobpnwMPcL-EoxeSdlDKAjdnOG-d2-ue8fzQ3cKt0vjbPZWgkDWpqi4KwYXKyzas4nDjtkyQzfLmIVXL7GotGMB4rlk9QC3d1dzRXPNKO9OyVFqtxzotd0zUdkJ8Otrk7MjBTCzILZUxl5ef1DZkl_4zG4XS7HDQ"
+   ],
+   "dropouts": [
+    "/go/v1/Adis2d1-F-FyayAGUAF-OkAMbIebWJ1DcmhT3Xn4g8ODy32Z3t8wlDiBpf-4yzQwZpQ1twKtQIN3cNIXI7KCklQiup1SBsHmzDk9EtCo_p3h6JjcHHTAYhWtqaOvBTW-6JjSvN6e6S5OoCqxMuvxdGPqOKF8FAwrKVCzJr_OaT8ktsSH1HYJBZTil2NZKtH6QxtJC8WKjBFVurstJXYyahgkFixc7RMMS1JuQRQT5oYJm9nyIb7Rwh_oIckuy1QQm8D1A-Z_mA8",
+    "/go/v1/Adis2d1-F-FyayAGUAF-OkAMbIebWJ1DcmhT3Xn4gNNMlXyJPyEDRuyT_t0SQZ5qum3A5Wt1eJGQqaQ2XXCmVFdDVucIPMAoWgMqQ8eShrKu0v7e96UtKkE5MQN3qYzLhFKLLx0TTQa9Q5Xrs6cYgQxmyWOp_6XEMZOq33f4MHfw525GniFrfoJS4zTKSSPLcNiv3SJVaNOy1un7v2Aeh0U8FzocO9AURXUPG-KMYlbB_xl57u8F7trAk_OOBOimUNOWri5BHbwmtdMO27BqSmtxp656NV6Bl8edcTicCw",
+    "/go/v1/Adis2d1-F-FyayAGUAF-OkAMbIebWJ1DcmhT3Xn4gvFZVg_dlRHwD-rxH7ArhT4QhtlUYqP1_TdaMblaSpqTBrwpjEWYNuoQzy4dviF3vJgf2Yij7pCnH9getQFZtfwwUoFkGh9wKg9TYj4axiedLGsatcvgu3vHRYIBRruWhXmNfrYKMgJaRAtknq0El0maI8OVA42SPekj2G72EBrXbLptlhUKvQjL4kP_DLSMMSLQe5ANvGpECg",
+    "blog.taxrobo.in/drc-01c-notice-reply-format",
+    "blog.taxrobo.in/drc-01c-notice-response-format",
+    "caclubindia.com/articles/addressing-itc-mismatch-comprehensive-guide-to-drc-01c-notice-response-51606.asp",
+    "complylocal.com/blog/drc-01c-itc-mismatch",
+    "taxguru.in/goods-and-service-tax/format-draft-reply-drc-01-gst.html",
+    "tutorial.gst.gov.in/downloads/news/return_compliance_itc_mismatch_intimation_in_form_gst_drc_01c.pdf",
+    "tutorial.gst.gov.in/userguide/returns/FAQs_Return_Compliance_ITC.htm"
+   ]
+  },
+  {
+   "query_id": "page__gst-refund-lut-exporters",
+   "new_entrants": [
+    "gst.getbusiness.co.in/gst-export-refund",
+    "taxgarden.in/blog/gst-on-export-of-goods-india-zero-rated-lut-refund-procedure-2026",
+    "taxgarden.in/blog/gst-refund-exporters-lut-bond-rfd-01-guide",
+    "taxguru.in/goods-and-service-tax/export-services-gst-conditions-lut-refunds.html"
+   ],
+   "dropouts": [
+    "associatepiyush.co.in/resources/gst-refund-exporters-lut-igst",
+    "tallysolutions.com/gst/gst-refund-for-exporters-application-process",
+    "taxguru.in/goods-and-service-tax/gst-refund-exports-india-updated-01-04-2026.html",
+    "weedoo.in/resources/guides/gst-lut-export-refund"
+   ]
+  },
+  {
+   "query_id": "clu__delhi",
+   "query": "land conversion CLU consultant Delhi",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "clu__delhi",
+   "new_entrants": [
+    "/go/v1/AT6pMOM8uJabayGZcAFWWECAnVQ_hC7xfYjRE2p3gERqDfF5nbde0_egclIshpp8ylb1zmQZ-a1JlhfCJOj4omAlzI4VRpxed3E7dXFLqFU4g6vVM1o5d-684cecED8lMBPH0YbO7_tT2_VEMgr6iz-bGjciarTolD7lFA4jvEdDXKuP1shh4TjIxJN5ptRs8Xqii_NBAFNxJizoF8gif8K2-TOR9czQan64dj7HNTBmLw-RnbfAAQ",
+    "/go/v1/AT6pMOM8uJabayGZcAFWWECAnVQ_hC7xfYjRE2p3gWHoRkrLCx5h2r-VTa4VpeZwmB0VFvLsscchv7E7vPO59mrc9CKUdN5otsx9BcMYvibbev7vpxfJiFiVlSBVuG_IV3Uz9Mn9TM-WJZZxEzTP5omTTSK-RmMWNlhLqOohiLNslic3_BPRrFPGaJcxQxgz9rA9_VwFtgA",
+    "/go/v1/AT6pMOM8uJabayGZcAFWWECAnVQ_hC7xfYjRE2p3gi84FZzQv5f1jusB_PtZ622EuFlCG3Twu3WbNaV33THDNu9W4amEc8KPrSm0qjmIApqPYTVGYb7HV54NPOOy23JQ9f7UH4EaEsJ5D7DQVSBMT-ID_aA1XPPwZXA6nIrdB_7K1dhFRPgM1AKVCJtVvp5sgje6AtuxcijmnfVuBQQ",
+    "/go/v1/AT6pMOM8uJabayGZcAFWWECAnVQ_hC7xfYjRE2p3hI5NdVbu3KNw3pTrQioVrezNPiAs6SvIbua6fVU8hiViEI1ua88Iov-ObTMN9zVmUpdvEqIM2hdsCcofs1tPWltQNoRjNeur0ZUerwl4q59X-3vrLUDO5gqidx8_CTMuyblLZ8pEfaMm6wRUz-hFZXSu-TywT70Qn5k0HiedGzuTT78M",
+    "/go/v1/AT6pMOM8uJabayGZcAFWWECAnVQ_hC7xfYjRE2p3hT6XPivtfkt9-LDoTqKAcOnif4UiF7EQgpg2IH0uB5F4Pvyas4G-A6QELIijsyzKtUOWWfpZhNSOkx0rhya_QHIMU7bsbncorlAOCYjznFb67PsoJmNfsD21TLkaE2JYC6F21Rfvzqml3a9XziQcfySuhZrDn7Vz3wZQPQ9FZGNg9_fJJEVNKtFDrzbZAg",
+    "/go/v1/AT6pMOM8uJabayGZcAFWWECAnVQ_hC7xfYjRE2p3hx9VwYXKhtkdWxH_RezUIvM68LtCNR5csqLp9fZUKla1vO1_itsNdR1cPlvI2SD1ELV49WKhUT4vtLrpwcsdcyXIUkuAvpBD5zWNDmmU0rTCPe7gQXL-D8eTibCc5Ter-0wdIr_jv_joR41FhMkrqDcjgrIoKbTKkBjQbks-9hsg_Q6-XwDiLX8QnBPjjt9GKrE850T_HowFzf-FOrUZqVEs5OcBVRWEP6ITEw0",
+    "/go/v1/AT6pMOM8uJabayGZcAFWWECAnVQ_hC7xfYjRE2p3i9z6I4D0GybFZVQ4eRWI7boLTBQogtjb3qR7dSmqEldGIRYJ2z-0TJOyLUdf29T-NoYGHNcYNgYt9jwaC9nTu2M_brN_xIPW2jdnqvbfSFAFH3azPsA33Co-3NEajml2V4-qp-Knv-6UWv5cpMlWcw1sBmrMcjKb2gnLWMloBRlKCz-VprnTTX5Y_MdjznTlbt3QH9DL_S-Q-Y8afCLQND3dBf_g3IeDBMgH",
+    "/go/v1/AT6pMOM8uJabayGZcAFWWECAnVQ_hC7xfYjRE2p3iMvSrDbuGmktYPf-HiFiFlUDFPUf5DOEgplyLz5HOuoZZWTN1dlNWNNm4ksmxqXR6TQ8syujbg3u7uwrJGersD4X37gZ4QkDyMbIR_iIWA4vt19Oe1-dYhu_IPg7dhrkF_q2HmhtKB9FRTMDUl7WckkQJCGRt4bMBz2Zlnr0_2ZS_uv8lGbarHgUigCFmS5R5VLCHbiKB1Z1FNS6d8GY7t3mdN3qVfIJ",
+    "/go/v1/AT6pMOM8uJabayGZcAFWWECAnVQ_hC7xfYjRE2p3ieVC5iuCrzshNiRvbonQ8p1XDNJgRyDogeaF9bm6jhxxK84ZmgoQVpuqYAjuCzvRa-XXlegQjOTkinrlum-erYqB4o0KkcpfGcE9-0-UfKUExdmtz1wyDNWbQUjQD59vq5d6nU11j74Ni0edRT2Zh7esqaxXcFDwZKJqmVGobsWWZI0g61QqT6l8aBmsFc1b0w7GQoKoDoWkpELv5gCVXHV5W0SWS6iobqFHRDN_AzsHYxFLAdEA",
+    "/go/v1/AT6pMOM8uJabayGZcAFWWECAnVQ_hC7xfYjRE2p3imBxEDbbTJ6GrjBd4LUdJEhQwQbPO8SyGbm8OHLNn_IUIW9TiIeCJDPSeMVaE00Xm-H8TNYCRZdpWB_XLk2_KiEqkJo1e_h0eAGzhQz_ZC8D9jRQSwVPvlL_79IYhtXiT24yD5WFGVEGiRyt_GbwaCZhhYmh7PatqrNLTpHWB8JkvHdvrDPmFssK"
+   ],
+   "dropouts": [
+    "justdial.com/Delhi/Change-Land-Use-Certification-Consultants-in-P--T-Colony-Civil-Lines/nct-12161621",
+    "justdial.com/New+Delhi/Change-Land-Use-Certification-Consultants/nct-12161621",
+    "legals365.com/legal-services/land-conversion",
+    "ncrfarms.in/clu-consultation",
+    "propertyadvocates.co.in/agricultural-land-conversion-in-delhi-ncr",
+    "saledeed.com/services/change-of-land-use",
+    "udyoggrowth.com/land-conversion-clu-consultant"
+   ]
+  },
+  {
+   "query_id": "patent-design__1",
+   "new_entrants": [
+    "ahlawatassociates.com/blog/how-to-file-a-patent-in-india-2026",
+    "clawlaw.in/blog/how-to-file-a-patent-application-in-india",
+    "ipindia.gov.in/filing-process",
+    "legismith.com/patent-filing-india-guide"
+   ],
+   "dropouts": [
+    "iphelm.com/patent-filing-in-india",
+    "ipindia.gov.in/pages/patents/learn/filing-process-step-by-step",
+    "ssrana.in/ip-laws/patents/patents-flowchart-in-india",
+    "thelaw.institute/patents/patent-filing-process-step-by-step-guide-india"
+   ]
+  },
+  {
+   "query_id": "pmfme__delhi",
+   "query": "PMFME subsidy consultant Delhi",
+   "from": null,
+   "to": 4
+  },
+  {
+   "query_id": "pmfme__delhi",
+   "new_entrants": [
+    "aglobalconsulting.com/scheme-pmfme",
+    "justdial.com/Delhi/PMFME-Consultants/nct-16284915",
+    "justdial.com/Delhi/Subsidy-Consultants-in-New-Delhi/nct-11228957",
+    "pmfme.mofpi.gov.in/",
+    "satvikam.in/update/pmfme-consultant-delhi-satvikam-advisors",
+    "triveniconsultancy.com/pmfme",
+    "udyoggrowth.com/pmfme-subsidy-consultant"
+   ],
+   "dropouts": [
+    "microsoft.com/en-us",
+    "support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+    "support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+    "support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+    "techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-august-2026/4545172",
+    "techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+    "techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "techcommunity.microsoft.com/category/microsoft365",
+    "techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "techcommunity.microsoft.com/event/techcommunitylive/microsoft-technical-takeoff-2026-windows--intune/4490614"
+   ]
+  },
+  {
+   "query_id": "gem__noida",
+   "new_entrants": [
+    "corporatewheel.com/services/gem-registration-services/noida",
+    "legalpapersindia.com/noida/gem-registration"
+   ],
+   "dropouts": [
+    "digimartinfotech.in/gem-registration-noida.php",
+    "tender18.com/gem-consultant-registration-services/noida"
+   ]
+  },
+  {
+   "query_id": "shop-act__ghaziabad",
+   "new_entrants": [
+    "/go/v1/AaJFSur5K0wyayGZcAGAFDKfWOErSZw343m2UC8ogIA5DRKEK_zeoGs6w5NG7o44S_H6sxXK8HXSFMTvVYdQBG5kkEP-diyIfAYDHdphkx3bqihv5SBI-eYIX1CiUDTh6iP4QKT9lzxA3oe8brf3NeSL_tSfAYR_acRQMi27lKcnSiIJOUMYyDLNdYric9fc3PNMTHZI4mEzt0M4c4l0-zF1BwVK-0bEMPeBvQoMNzsVTWwM",
+    "/go/v1/AaJFSur5K0wyayGZcAGAFDKfWOErSZw343m2UC8og_Ye9EPXqSSpI9mX5RmBulUq9_Hf5VrYAfZZ6MXOLIBRuctBLzb5G9vEBUVofuXjKVpmqwwB-lO-DArr4Nn32CKhLsr803hTfwzMDgOOmbFui-UAk-3ZyQTke1u9MJLvVinmGzbxUWGztV-mK9UYuDmKY4ch0hPd6xO1UyP7s5eoa9khTPj_vQHvjSOr4EASVyvF-fz4q7lvge_CVzETDwU",
+    "/go/v1/AaJFSur5K0wyayGZcAGAFDKfWOErSZw343m2UC8ogfuAu6l-OyrULpez0aHYcEPBt5mjLrtp8bma_I3ny20jnOmdgAohdbphY6aI56KV2e9UTMtEo7YkpQTdC7Ch57gkNmNkWYboukvGQDNgaJdalOk-dQZmLdSvGlcVC8wWNMlDiv023x1GroLo7jsv5KAWBMvFxh4BvILSlfH0_d6wsqawrmglTrzsDnji2Oqg92O3nBf80ECDh9pENugbCA",
+    "/go/v1/AaJFSur5K0wyayGZcAGAFDKfWOErSZw343m2UC8ogjHlIk10ofvRpreVRPgXEJXYy8WPrV3sPuUhi6E56RuQMDtdjXlSuCbAf8aKKSSjDxhQZCHB8CHyawqLhFyRJVNhiyPI2VlPMN5MGoPNOmxRRJLRHXNMev6CLsH2XWByFT1j9Mms8C_BgCbz-M9fWWpNZAfhYOlUhjAJ_paSUp7D4qihraJxspNEfko3m4Aq2iP9C5MPSQI",
+    "/go/v1/AaJFSur5K0wyayGZcAGAFDKfWOErSZw343m2UC8oh8D-OupxO25YKcWe4-g8HRsoK4C0M25vWVdTH8Ep9TujjRz6GN1YT3CPYe2N0qf65eCJvh5LLCOrnHJYbZLPWTiEHxUNrpJLtAWw7EuGvUARIdWW0zRHa2fcsMoyXAkf9SFKl6MOQekOH_iU8W28qa5Vq_LGosJHSlKG6aDLTwBTG17ijjBqSkfmJ-Oo2AsJaCDBYy5UW0qeqAZ-TK8_6WsICDprsMFEtkDyl_i6kG6tQwjgO1iJJkkFwZZjDg",
+    "/go/v1/AaJFSur5K0wyayGZcAGAFDKfWOErSZw343m2UC8ohH7qlJQiqCPgRsym41uOGkCfvkaqgrCdF2kRhLfqYuz-OIQyJk-R8gSWbiPQUEnE_i_vs4_gNVA6TGzMQR3HRkBY3akLVZPB6dvmArBpfgAE8v7kl682SX2MoFbyP1rGJtxG3ktwB0i-Hum3eAO58QF_L-G12W0BjSyvMnBAO-mXf7pwX1Un0ek8PtIay24BuQt3kIDDPfSuv61XjkYuJISlSoAaIxdI7qxR6IegfYLrwStKYRjYqoK9JFhczQRaqTYyWH0D41kjDB_lQYdL4TqqtQw",
+    "/go/v1/AaJFSur5K0wyayGZcAGAFDKfWOErSZw343m2UC8ohRPbYACktcbq3pavPebTWAHo1gJ5MFKSNXPs11Yq9_qodFa9oBAjYFlQcaUFI6aiv9TifU95lr6eu4XI2gx9jU0gPz912jnT35_tnF_gvBZ_N7N7Ic-wgo5Dz5MxiWD5HfMN-gzDU3aHSwJTyLXoqJW7Af5eRYKXtLhngFMOfcouAVVv1MaBsONr0ncmdcScQA5sHRDcu0mldwYTmF7B5FWgY_X0OQyt6VcbXY-lw_u2Ag",
+    "/go/v1/AaJFSur5K0wyayGZcAGAFDKfWOErSZw343m2UC8ohseilPonqIh-8juWyGSmV-1qwM2apxdKkbGTf_DLVbAMPmewAnseK3RHPG5IuSKuHSC5Q47A1eQlFjKbWHdwSn804oZ8zAWS2BWpjZQXj3jNtZDdLVZ1xmJM5cfNBGcZmW8KDHIUNXGZHHf9dhNGhymaojlNaJMj3uPmV-59BFRgvSzeLDADBWHLbfvNSreDvhUlaBafopXTwwhHkaZV0PIPHXMlOijXJQ0",
+    "/go/v1/AaJFSur5K0wyayGZcAGAFDKfWOErSZw343m2UC8oiEICRd7tISfIHbg44icx49qmLMOn68mdkv_ccwUqt0DdgNCM4EmQUBIOHOBzkAsFJ2cA3fqZlDA7Rlr6-yed6KcCXyS5NYBfxPWf4J6hZfcIhKL0jcpgGaiNtBiagXb_bILEiOTlzxU_M9Z9vNj3jZHLNC5bWrw45TpnxDWSFaS_70f1RsABbJnfFMT--O0zzpwBDA",
+    "/go/v1/AaJFSur5K0wyayGZcAGAFDKfWOErSZw343m2UC8oiT--PB78mAYZHTmFHQZn9lvSauj_KckAGEVDQ_QjEzfFmxXgD66Ufi7xmGUHV9jLcKfJPhdaR9FQQJAxwVnEcil9A8hbtWYxez2_K9pQTWMZxtPEfOGP-wmsrO0yj7BOvl9jjJ7wUe9UNE08hNee7VHUoLuCxJBH3VL8UhSv_PHG6LKS3Gcb6rARkR9RVnowl8TMU0RpcpcAyzzYvo0PVDKJ0NYK7AY"
+   ],
+   "dropouts": [
+    "ca4filings.com/our-services/shop-and-establishment-license-registration-in-ghaziabad",
+    "fastlegal.in/shops-establishment-registration/ghaziabad-town",
+    "filingbazaar.com/service/shop-establishment-ghaziabad",
+    "fssaiindia.in/blog/shop-registration/shops-and-establishments-labour-act-license-registration-consultants-in-ghaziabad",
+    "incorpx.io/shop-and-establishment-act-registration-in-ghaziabad",
+    "indiafilings.com/shop-establishment-act-registration/ghaziabad",
+    "raagconsultants.co.in/shop-and-establishment-license-registration-in-ghaziabad"
+   ]
+  },
+  {
+   "query_id": "epf-esic__faridabad",
+   "new_entrants": [
+    "/go/v1/AeJBeGFRUyP9ayGZcAGL33fRlmAdHnnACVSCAWaNg8jhL8jyACFxHVW2Ur16zwjdr9_4VTdchs7PMWEPOArUw23g1lF112pXbuXDBZfAE-gfSCYURDbPVyfm42yRjvd3MgrRDqHJrwGVzrMCYe7Du1zBG_O-YwnuKWSyb27dKXooLEb36JU6WhCgXFDWQh3aR7SdHta5H8EcKT_cOQSI9fxzqtFQwRAUC-G_Ah-ARetfxKHYmF_zczGlXKCznM7ZCw",
+    "/go/v1/AeJBeGFRUyP9ayGZcAGL33fRlmAdHnnACVSCAWaNgCzu0voblHVg_aMTtsfedSVaxrBRiLUVUS0cWDEVe1S1bq4-Riq0CvQPBr3kpE0hi6mnvOTm2_7ZDwheuja4OPsU03_QWfgUt8-pp8A7X3qyMQ3ON4sa4KlcCAy-F9o6Fnsd9WrrAdvmn0lFZ6G9m1AQulbd6GOweVpY-l9juxygaHb6BVpxTEBStgYH-AgA",
+    "/go/v1/AeJBeGFRUyP9ayGZcAGL33fRlmAdHnnACVSCAWaNgTIVwZuVZouJDOdxj7VtsUc0ax3WITHcrrccvvuYfu7_9qtUfi7qY7Hhaiws9InBU_n3htiod9FJBoh3DxqIO8XtBAEHHI9rtYsRvnAj4aA2WhqgpgfuFYsDZMtorpnbw4zcNKdzEQBL4Gsc1hMjZ4JIrb_MW8ZPlra8J3FLulpqaSpV2slMIdwgflgD",
+    "/go/v1/AeJBeGFRUyP9ayGZcAGL33fRlmAdHnnACVSCAWaNh6UKSGBFIIjuWqpgIZyys-NLtDOFQ9z-5s3ZmQuhhT2GrVZoneBLjz4LR6r38a5zpvBtpyMTMdTjgTmrYUvSa1sdmVxNyPr19DNt5CfGH3Vw9LQaxInyC1d-vukJfsH2njTuZyU75p86j0FswGVf0tTw8QsI8iqx6KrsBJZqPndJS9VFwZ8yginT2xAiPFFGMnY4AQ",
+    "/go/v1/AeJBeGFRUyP9ayGZcAGL33fRlmAdHnnACVSCAWaNi29axsHhIRUH8D3iAN2f2ftOUYcJh3BaqBXpD0TPHqA5t4rG38hN5AZu9of0op8yD01GPIogv4KIY0RPV2Si1Dv4Qi5wJjHto-ViOqaETbagWMnK3X3D7UghqDhYQQRPcCbtxut95Awpvk0ODqzmVQ8oOmoL",
+    "/go/v1/AeJBeGFRUyP9ayGZcAGL33fRlmAdHnnACVSCAWaNiDzIvChU6yIssrFGZVLDJyBTAIJY67pYbKvLiPkqnLBZRt39cYp8UjbR7Ufkkq6qCysL5HMaclxDkeW3hl5RxVnz9ZNDEtM3tQcbyKrY50ho1S6cDVrXahAt6W1zsFkUp85aUfQa-5BbWZvs_ROmQAbiwkgt9nZqv6xFGIFsyAYtPYqkOHJ-YhNMLAk",
+    "/go/v1/AeJBeGFRUyP9ayGZcAGL33fRlmAdHnnACVSCAWaNiXK13rE0Le2cIcEsQzy-blupVNLSmJnAJCfBpHUzMtpccaBvCyX7ZTr1galzHU4o1ex6VedT8YliUTpE-ZgKmKcRevK-4T-OaqKWxgRLKFgawxhPa_zV3PBXKzCls0a-ogQaP0fsGMDFo6YsKSjdSW3nRjko73E578Eiq3dxsEzGOYffzbHMVx_8nPUckTvZH3Q6gQg",
+    "/go/v1/AeJBeGFRUyP9ayGZcAGL33fRlmAdHnnACVSCAWaNiib7rwQIJbccw_HY0MzxmfsseBi4ZQ8goIs90WlGIgAbOvlT521w8S73GOHrwSkyTOiuFdoDBucXOky4dPvorvlHAhxgtcSc6kWkj-WyG-WAqksJvum2dXGu6_Q-hS0PoOiPwhVLcMNDU_1UbbIRnQwoVweWan8bIK5ia8wJFg0HEbxGHRDajpGiY6j7NAM",
+    "/go/v1/AeJBeGFRUyP9ayGZcAGL33fRlmAdHnnACVSCAWaNjPSdjqZ_4FOsdWPIFojpnNl10QafnLLLEVwu__f2BKjAkp_wb1Dqa7Vcrw4Z5Sd5QbOiZFwcS02VDLrBkytKh8F8vZfCi1RFkVSiyrHaX1uRU1C24dg4dFRrMVeam9iESkRldyh5TGTzczKATV-dCg",
+    "/go/v1/AeJBeGFRUyP9ayGZcAGL33fRlmAdHnnACVSCAWaNjaT6a-u5xOvEZN65eofPLtveoGpQPBYu3JXEgdbmHe9sxwRA_haiQr7by_njPCOlqfu8hGb4kWxaYVQg2z-n-CPeAglGPiEgskubaHPSm8F0kfA35G-_PbDIxWCJ1w1A4cYBE3fZZXuOfhUMgi2-RyAC"
+   ],
+   "dropouts": [
+    "aayushmanassociates.com/esi-pf-consultant-faridabad.html",
+    "esipfconsultancy.com/",
+    "jayaselection.com/esic-consultant.html",
+    "jayaselection.com/esic-epf.html",
+    "justdial.com/Faridabad/EPF-Registration-Consultants/nct-10393272",
+    "ompfconsultant.com/",
+    "veefiling.com/pf-esi-registration/faridabad"
+   ]
+  },
+  {
+   "query_id": "shop-act__delhi",
+   "new_entrants": [
+    "calcguru.in/delhi-shop-establishment-registration",
+    "instafiling.com/shop-and-establishment/shop-and-establishment-registration-delhi",
+    "labour.delhi.gov.in/labour/ease-doing-business"
+   ],
+   "dropouts": [
+    "juststart.co.in/blog/delhi-shop-act-registration",
+    "legalraasta.com/blog/shop-and-establishment-registration-in-delhi",
+    "mcdonline.nic.in/gtlmcd"
+   ]
+  },
+  {
+   "query_id": "ngo-12a-80g__gurugram",
+   "new_entrants": [
+    "enego.co.in/services/ngo-registration/gurugram"
+   ],
+   "dropouts": [
+    "ngoexperts.com/12a-and-80g-registration-in-gurgaon"
+   ]
+  },
+  {
+   "query_id": "page__pmfme-subsidy-consultant",
+   "query": "PMFME Subsidy Consultant",
+   "from": 3,
+   "to": null
+  },
+  {
+   "query_id": "page__pmfme-subsidy-consultant",
+   "new_entrants": [
+    "/go/v1/AaqMEBV7Dhz6ayGZrAEIFbOv4FV-t9erJdYUtveWg2wCwt18lk_EWaE-8SIDkknsuncbrjfW4E8bAOzT7yJRr-jF7PZxgRxAGc3ajpfJ8JqO6NYMBe_-xHmB2Qe0yirmn37rPWQPzpxQGNoC8Y_5YhUwLEHFR4xMfOr693x8vjMSjPCkjtuonP03H2S4ICc8OmFM8BmiSbdHemSSRl1SPTVBE1hADQ",
+    "/go/v1/AaqMEBV7Dhz6ayGZrAEIFbOv4FV-t9erJdYUtveWgU-0hlnzrSIUf18YwuzNsUdOc4iIkRD91Rk5JD3mGOnYXap7lp6eQy2aTmYvO3drE8iqkMdTzeB8TGQBxKkqmapg2PRVYclq74SzS2M_pNvVD2O_Esa1xQO5DyZHrcdBaOvyp1nMplKuTWSNDm3FCm0Os7EMDODT1NXRbnKiT6QxtIwRISxe2K8P_VsB",
+    "/go/v1/AaqMEBV7Dhz6ayGZrAEIFbOv4FV-t9erJdYUtveWgjcuI7qv0zqY8do6spvm9IoVlj7ySucgBghIv6r1MJwWrHxerAHSIXBESDAOX6IwjVLNs1bwipCOe6unkT3YrdB1b4Cg87sXUm1xSo53jyUuRx1jBbVVo0VWFj6hUu2yNFtZfG8J9V66hWc196zF4pfnm9YW8lbEopUC",
+    "/go/v1/AaqMEBV7Dhz6ayGZrAEIFbOv4FV-t9erJdYUtveWhF_TMHMFyEkUQtxrcsqRSXPFBGmqfGbinHqpzMPPLXaX6r4zSh3RvaMuLe1G3Ew6uPAwKZCIf1FJKJwxMlSaUzvmZ4ArvGa1jrwyud90Yk_W1aw3SNqARb1JvclrjFQV_eAi4Yj6k_H28VIUOKGRE6ZjtmlbUB-bqbF3nHwL",
+    "/go/v1/AaqMEBV7Dhz6ayGZrAEIFbOv4FV-t9erJdYUtveWh_CJQN0kII5xuJRzDWHpqeITd--5WkcgILzJezpq7rXwY_vjvAfAlo2LXEHgJO18EsRi7gHW9PyWyS85m93aAgMc_7fvXTBloTE3WIyc9fq6rGk7UJ8KE5X15T-9gXSkYoa8jJnX4JDUwdFjzMsGn4rj6qoLnjBnS6YMgE0-bDACg9KOaE92Dg",
+    "/go/v1/AaqMEBV7Dhz6ayGZrAEIFbOv4FV-t9erJdYUtveWhbgB3eYaTyKEAvMyZWHJ8B7TeAl14Mhvzr87Z75AcTk7NKFJb1H3J_APRcluQbC5GStmOploXXEmuO0ktUm6Zw0tOGoBttt3fQsu73PZqnmyTPpEmKgDv9BldYrCDwV8iSUBdkrHWPCgpZwEtb5S0xkK",
+    "/go/v1/AaqMEBV7Dhz6ayGZrAEIFbOv4FV-t9erJdYUtveWhoSPeBdjPBpDXGYb7SEe7_JqDj4Gz3kbNQd0sG7uVVHj8WPhRoWY2J9ZIAQ78vs2E3G3KLu2igB2GIjzGRSQrqZBsWErXkn3IEE2xM5YywIw2HTBApfa4Cza9JpfQx483eiKedmiMA09FdyP_PfV45WSfx9Do_KBQhWRUkjZkIx_oKo-CA",
+    "/go/v1/AaqMEBV7Dhz6ayGZrAEIFbOv4FV-t9erJdYUtveWi7VmzN5idXjJDa-K78kLIAOtO552LFEY2QZuD4YjNYTycenBXS3UcybGkcR2ZVRC93JDKzkfSaugLhd3ZNLIQH98sMtHNN4hCsV67eHpzIGZw9wqdTJ2WGL4NmLzCl0Gq_Z4bQtpM7HPrIS0NM1cHit9cOpAu-yjdr-8tdsE",
+    "/go/v1/AaqMEBV7Dhz6ayGZrAEIFbOv4FV-t9erJdYUtveWiMHF7d0U5LdEHXppDAn0RL72g67LCShedQB5GFLf9pqmCUZK1bAocs1S0e4UwbPbmVenlLxN1dtVO2if_CR6mhINAEXCmat26Y1NmXwzGm0pVkhW_Yl3d_xJUduWyESVR1PGbmqJy0QxF26e2E_90QE",
+    "/go/v1/AaqMEBV7Dhz6ayGZrAEIFbOv4FV-t9erJdYUtveWiZ9hQtsFgP8YtLWMkMGJforc5hqTDumOonvy5qNVlso4Sy_jUjMnvvFD9YADDWb-t1oN_xLIMYAF_EgeEQjsZszorvBCO34xWc2R32_gZIUDrP-ZU0ltD4rZTRJsxFixmVCaMRwh4zYAevIWX1rYKlKHUvsJiDc6HkPvQwOdTC0udBAUQAA"
+   ],
+   "dropouts": [
+    "businesssubsidy.com/schemes/pmfme",
+    "finraja.com/pmfme-incubation-center-consultancy",
+    "finraja.com/pmfme-subsidy-consultant",
+    "pmfme.mofpi.gov.in/",
+    "pmfme.org/",
+    "schemo.in/guides/pmfme-food-processing-subsidy",
+    "udyoggrowth.com/pmfme-subsidy-consultant"
+   ]
+  },
+  {
+   "query_id": "sole-prop__4",
+   "new_entrants": [
+    "setindiabiz.com/proprietorship-registration",
+    "taxguru.in/goods-and-service-tax/sole-proprietorship-registration-india-complete-guide-gst-udyam-documents-costs.html"
+   ],
+   "dropouts": [
+    "shugam.com/sole-proprietorship-registration-delhi",
+    "vakilsearch.com/sole-proprietorship-registration-in-delhi"
+   ]
+  },
+  {
+   "query_id": "trademark__noida",
+   "new_entrants": [
+    "incorpx.io/trademark-registration-in-noida",
+    "indiamart.com/proddetail/trademarks-registration-consultant-2851607223355.html",
+    "justdial.com/Greater-Noida/Trademark-Registration-Consultants-in-Greater-Noida/nct-10491142"
+   ],
+   "dropouts": [
+    "corporatesanchar.com/trademark-consultant-services-in-noida",
+    "delhitrademark.com/trademark-registration-in-noida",
+    "dir.indiamart.com/noida/trade-mark-consultant.html"
+   ]
+  },
+  {
+   "query_id": "page__bihar-startup-policy-seed-fund",
+   "new_entrants": [
+    "sarkariyojana.com/scheme/bihar-startup-policy",
+    "startup.bihar.gov.in/about-us"
+   ],
+   "dropouts": [
+    "startup.bihar.gov.in/docs/BiharStartUpPolicy2022_Eng.pdf",
+    "startupindia.gov.in/maithali/content/sih/en/state-startup-policies/Bihar-state-policy.html"
+   ]
+  },
+  {
+   "query_id": "page__import-export-iec-dgft-consultant",
+   "query": "IEC & DGFT Consultant",
+   "from": 2,
+   "to": 1
+  },
+  {
+   "query_id": "page__import-export-iec-dgft-consultant",
+   "new_entrants": [
+    "diligencecertification.com/iec-code-consultant",
+    "iecservices.in/about",
+    "islf.in/dgft"
+   ],
+   "dropouts": [
+    "dgftexim.com/",
+    "dgftguru.com/",
+    "exportconsultant.in/iec-registration"
+   ]
+  },
+  {
+   "query_id": "company-registration__faridabad",
+   "new_entrants": [],
+   "dropouts": [
+    "dir.indiamart.com/faridabad/company-registration-consultant.html",
+    "indiamart.com/proddetail/company-registration-consultant-2858976618062.html",
+    "jayaselection.com/company-registration-consultant.html",
+    "justdial.com/Faridabad/Company-Incorporation-Consultants/nct-10891268",
+    "raagconsultants.co.in/company-registration-in-faridabad",
+    "startupadvisory.in/company-registration-faridabad.htm",
+    "yellowpages.webindia123.com/d-py/Haryana/Faridabad/Company-Registration-Firms-1528/1"
+   ]
+  },
+  {
+   "query_id": "gst-returns__2",
+   "new_entrants": [
+    "angelone.in/knowledge-center/income-tax/gstr-1",
+    "caclubindia.com/articles/gstr1-filing-process-format-due-dates-eligibility-for-small-businesses-53966.asp",
+    "indiafilings.com/learn/gstr-1-filing",
+    "softwaresuggest.com/blog/gst-filing-due-dates"
+   ],
+   "dropouts": [
+    "caportal.saginfotech.com/blog/gstr-1-due-dates",
+    "mygstcalc.in/tools/due-date-calendar",
+    "taxclue.in/guide/gst-gstr-1",
+    "tutorial.gst.gov.in/userguide/returns/GSTR_1.htm"
+   ]
+  },
+  {
+   "query_id": "page__income-tax-notice-reply",
+   "new_entrants": [],
+   "dropouts": [
+    "census.gov/library/publications/2026/demo/p60-289.html",
+    "census.gov/topics/income-poverty/income.html",
+    "dictionary.cambridge.org/dictionary/english/income",
+    "dictionary.cambridge.org/us/dictionary/english/income",
+    "en.wikipedia.org/wiki/Income",
+    "incometax.gov.in/iec/foportal",
+    "investopedia.com/terms/i/income.asp",
+    "irs.gov/filing/taxable-income",
+    "law.cornell.edu/wex/income",
+    "merriam-webster.com/dictionary/income"
+   ]
+  },
+  {
+   "query_id": "gst-notice__faridabad",
+   "new_entrants": [],
+   "dropouts": [
+    "/go/v1/AUDARctQ3f8Jax6o3AGE0EkkKCO1NKdnv_m7BDayg3ke7yFTT7d4knmrinw2B2ppeO0aTZAKVjITUyDjYPxd_qRatAbiqkxIyUMayR2NDL8QW5wu4X-xSlB991Kp6kdHxb_Xas3JXis8r9UOfCmvzKzsGuYw3fQe12bRpipCI3kFydh0nIb7XT6I-FhwHz2y0BsrebVIMiyfEUkEiU5sDg",
+    "/go/v1/AUDARctQ3f8Jax6o3AGE0EkkKCO1NKdnv_m7BDaygNiTM5gTeZ3sffSa07KyAx5b-LrfTyRAH6DqPmbCJd9aXTasJdK9NLqAGthmqZsRvq5WGPQKCXzsCsCYzU8d7L8nQPM1z7oO41jQr-MycPMIa10J9SQLgpABVWLyDs7oVLiNDAQgTT1u8ogKuA_UYXHDHr4w6vvv0j_LscM3SICprDiBcLxV9-TWgBDyP3m6BRiPRikuHwQ",
+    "/go/v1/AUDARctQ3f8Jax6o3AGE0EkkKCO1NKdnv_m7BDaygdXpDVprPzThSN1jrZRlMixHeBsRNvwKMbDqeKlfYRVjpoeVwDSnbScAq-Vvb5w1qVbXtjh3lYzcnBJdpzIZGvPF-NZVcpl4uSKsio9XooxOhPRs3RkMMv_8pFQIXdyRu5zgtbWkJ7oapGzGWtJOFHOdbJOnHgWlig2HgHexEppRmVO-hjLZw-8A",
+    "/go/v1/AUDARctQ3f8Jax6o3AGE0EkkKCO1NKdnv_m7BDaygpbNHwhvJlgfpNquq8vPCyQtg3kmGcDsm9L3ArtKr_snBHezkGin7Rd-u5Ljla8PlzC-0M8V08PJEex9EHqM2-kE6PssKFu1lxXer1iiqH7-QGKhilcFt7mpvEEPQiU6ANS76pQOGqnv0IQZd_2QTfdIycziJHUbNn_2zo57fk-UXofJYbBsnXgWSIoF5GKseyVxeO3taSCeVXEpAozMZJzqMJkgaPnwX8PX4TO6y0baPh14bhJPAA",
+    "/go/v1/AUDARctQ3f8Jax6o3AGE0EkkKCO1NKdnv_m7BDayhOwqVxbdKiTHL34Wrhs_XwA_sCID130Pfl9NfThKKmsoPhtU6_YfnrCEE7S5CX24NCksFmxD2BKF5ZXwgTVfeBk232G8NYDFlovl2KMtl-MTtn8sUOCRMXvqSH2kbvC15aYi-t9mZMzRbgq2Ze0_o3UWAKtff_VqqmgJ",
+    "/go/v1/AUDARctQ3f8Jax6o3AGE0EkkKCO1NKdnv_m7BDayhY86rujMl2eCExh3adhwd-KOuPO-75HRzJvBo2LOsWis1ManhDPc3eIZ776dh0QjONtrkKd8FXv6LvPYe5AVABJp5NN-sJfZ5g5K2eChxkgHauZxIFiYdiGT7FKJds2MtCuK7rzCIsyqDDv-LACRyeGuXfEUS9_pVSIJm8Qr_BOpSQjYGDnHKq9swgKXp8OaHH4G",
+    "/go/v1/AUDARctQ3f8Jax6o3AGE0EkkKCO1NKdnv_m7BDayhiu5OrT8nVmeYV48-9hsNdiVQKZct_0XKucRz7J_wLzM-xi3kB7C_tvBJmD8haGdsesVrwCTrMEJhBRZm4qbqxO0JF3e0Xull1yXUn3sYScf465k_7uclM1BLMmb9HJFEkOh0mrAcXG-RCSqkbNi9AncWStdtrdWynuC6yEV32qDclDNi12dCUzaUWMwYbH2gwU",
+    "/go/v1/AUDARctQ3f8Jax6o3AGE0EkkKCO1NKdnv_m7BDayhwiyN0elwJuFxAf52VMIhXt2DjZbT0utf3fguzesd694zglySbm3TbNOPadyTmld-zbGWF07UfHvMpeiObTLcvHeORNOn00zqaNxJLrmUs2qrVv8AnsfnAx3hUIJRK0Gj36M0kOa3rntbaL2sV9u_GXuG59thZLoKAec6aqVbgFP1CzToWIVk_CL8WrJtPqDNmUN",
+    "/go/v1/AUDARctQ3f8Jax6o3AGE0EkkKCO1NKdnv_m7BDayiLhO-0tYFqlcOmh5lOj7kMOWvmm3yfA6TD2W99uDXFDyZF_vy1xDaq6zlq8XhY49zfqB0yUm1DrglSWu8AZBO1CpxAq8bcGDeh2BQOqZl2gWUH9izEWrsycGGsZ2JSYDLT-YuLfzUziq39yonhwbHZh4ertE9iMAPQ_HtbKFDmiXJ6up68q533zhgA0",
+    "/go/v1/AUDARctQ3f8Jax6o3AGE0EkkKCO1NKdnv_m7BDayia09FZmJw62ChyccXsrl9ZLZB8C_6UkWi3kiUHc6tnbv94vEj2zbWeV_hWmw2VG9V19v3JFT0u_3kew7LV9VPnab0HK4jKP8b4N1KSB9VZkfUPbl-ezLaHUgc2V86oiI7g8OEPyFskY74d2Qq1Oc1b3J6qVSC2lr712HonJGZJo-cZMnIRzCPgWlSiFqZfrmQAg"
+   ]
+  },
+  {
+   "query_id": "shop-act__noida",
+   "new_entrants": [],
+   "dropouts": [
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEgPGk-uPNRHJzKUPsmxL6Brh5Mchc-X_eayBKSFK7JYX0lW5TUfKvNCEITxG1Cxk45f8ryBufqbZvVRo5lUB_u-HnwDzbG4MYMHJws4JI5Nwtf9GrmFP7EmAiWBIKmA8aLEPRyQvH0xGA0VeYvorZWy8os4f6wnTYx1DbygWP-cpoifHQP__RXTKyfqaB-TTrP9ED",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEgXDX0QFV6b5Qg4Fu7G8zqNA9u-g-Ynv3sqg_55xhFEM-TyZ442P33qvxcihbKHayUuwy7b4WIo5Mex8-vl5YqWRfSies7gTzAQ3kSEYx7gEBr-xT4hlGhuD164LaWRQYJvY7muwWFWDUpsU-vR_FjbYYJISbjx58Hxo1Z__AKllDjVJ2jti0AJijlkYTiPnTLHQO",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEgvUcsyJWglHkkg2FxQHEFKXPRV0gDjygvSObwOPxOGsMHpmP_Mny8dbagjjCw7ikX5v44j48_fZiY1Qd5d-m5dHprIEIkJ98OUfSlVba-S92Aqu2YRU19kCmEGohdNkAQo4mhXClI7xYd9kolblFSlkEzHwX9pYZC8UHk0WzgTO20DZ4cyEMC2ZBSatQ8f67CPEF4jHzAy6KXSwzG9qEn_3qL8s0RSv1jwkpNE67IS1BskBzwRLWiV1yWV_yok-0fMCElzi5Pwqsx5ENThT5liUpBEhDIOvkCA",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEgx_gZ4G3LqE3TmvzyhoPhIsJJeAfqMdC-Q_C-FRNn5r5szFnsA5htcrZ-dxKNXv1xsMxK_0UoSw05tL8tWfwV-UUADO_9jnoCeSltyC9WV0PSQuZzfL2K_YEgrLhn64ja5hJkCP5LyJhFIphlvxmM6pKnxH-yzmKjbK_RXKg0QbA_mGNFDT9q8mMEsm5V6wOOB0xMnuYXMnYCOUXUeMK",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEh3u8zzxoDiDWfKqoGuVD4817GrPSI4ffvmo35IMT-_wmClHIV_IL0rca6KRjAoWgFdLBwLp1zMugZ80rNnWbjfCiBpilH_57r8mdGsyp1BaaN-B0d3gI3r8SFR9MGFeFbHGOhkaPMcgUt8-msxB7miVXOn8KkorAJKBT193UaFVPXL-OawAXp0u6M6mDvqCHXI5rKmkEfT-u6lwA",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEhG7SZbocz3C4KSzdLvg9Ewg8aPGkpTcyi7n2hMkYr1ktfXsNtF_pasSXy1PPggxSC4yeJSUEX03DFXgw3tKNO1wxRRkWtRhLvTrTi4QXcYzX_iWDOWpcI32YJv6snhuyeL5rAnAkRpUT78bAk0sCnbpRQvAVjfX3ugmeq0VEAgbNEpfpWXO-pvNmEBCviWqkxEEukS0SQ6NtFWb2dlTb_9sgnBuHBQ",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEhT6sFpYO3SKXYdpfZF7JR5OKx9mrvmo4oP5HollfvFCPt_8NrJWHPEOJDtJ3d_-sbf2Af0dmi0TrXJBBotfpZILGyypcHmn2hnUqhm_FKXnmWWBtPwK3e3WLQuRu7bUElVZiSvuNssWFwUlVPMSJX6bXeWGZiFEj7IE9tJPrInrW4xVHUoiNh8F35HLaUvj3iAQ",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEhpLFIYDoc8T0iOgniCoA_264SwIe7eBW0x2JBvLJEiTfR1VRY5elC3X2_EZ6IIYXMpc-d7kHa28ZTqlVZs8t9Jn5xUy3Tt6_IJHO9bIyy49EnLxePJsb1p0ZnJhGrybc7VwuIDqY4210TswfqRsaD3WGgCBoBrfPjh3RihXtbI_rMlHznPYB",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEiOnx5PNx_x7oxiJZH1ckd1pZ5fv7XwXqOn0zgTnF4pEnlA196cUwuE_9JQWeYy9xfCnBD4tzYpEtjoJ0gngfiiizF9riM3XZxfbGfbzqnyHwp9FaqwwSkpgOl2Iiuotr-MamCua5yP8CcRzCNN-4lP5Sjjm1i0wjCDkUGUZw77e6ygdUVte_94F_G2SDEtRjLAvNDQ",
+    "/go/v1/ARbvnUtFC72waxq7ZAEFVqitibaVs9DYARksl5SEiUSzm1FYoQ0NxKB8PUK4IO0PiioVdLb4f2JmnAe1evjxagQmSUl2EnGarTifCBc0A7d0w0zaPU_1VKZMSvMyC_7nfoBwG5QTL-S02jUSvY6qd-vmaPsf-n9XAqCuE99jcycHQTsdKQbQy8Ev5SVpUFu6w7fAYmTI1HmaQpzY3lHArkJkLY1uNL0sypnLdWGPpO297PCDvJm6PwW8v9GjSTuPJQA"
+   ]
+  },
+  {
+   "query_id": "page__pmfme-2-0-update",
+   "query": "PMFME 2026 Update & PMFME 2 0 News",
+   "from": 1,
+   "to": null
+  },
+  {
+   "query_id": "page__pmfme-2-0-update",
+   "new_entrants": [],
+   "dropouts": [
+    "krishicenter.com/2026/11/08/pmfme-micro-food-processing-subsidy-guide",
+    "naukri.baalbo.com/post/pmfme-scheme-2026-online-form-subsidy-loan-guidelines",
+    "onmanorama.com/upsc/current-affairs/2026/07/16/explained-pmfme-scheme.html",
+    "pmfme.mofpi.gov.in/",
+    "pmfme.org/news",
+    "pmfmeap.org/sites/default/files/2026-10/PMFME+Extension_upto+31st+March+2027_0.pdf",
+    "udyoggrowth.com/pmfme-2-0-update"
+   ]
+  },
+  {
+   "query_id": "page__msme-schemes",
+   "new_entrants": [
+    "msme.gov.in/all-schemes-msme",
+    "my.msme.gov.in/MyMsmeMob/MsmeScheme/MSME_Scheme.htm",
+    "ubp.msme.gov.in/explore-scheme"
+   ],
+   "dropouts": [
+    "msme-scheme.com/",
+    "msme.gov.in/",
+    "ubp.msme.gov.in/home"
+   ]
+  },
+  {
+   "query_id": "page__pvt-ltd-vs-llp-vs-opc",
+   "new_entrants": [],
+   "dropouts": [
+    "/go/v1/AYoNrTLM8-WyayABKAGfia3GeykKzeuEuDgDuxOtg7TIFfcTCHLn6Rqi3S2Nv95oq1djMwulfqoRqEZbouXdr_8UaZxApfDQOkaytWPOdJTXsFx-bSGwWS4JWXl0eWx7kBjL45UGgIhOIEp3z8oTi03OQAkpPrzgBzvwSo_nRQV1qrlUxI4GiuwVWLtsjnUMzpZtdRnPwP6IIgiJRaIwHrpOUMZVtUn6hct7Ag",
+    "/go/v1/AYoNrTLM8-WyayABKAGfia3GeykKzeuEuDgDuxOtgJE5PEs_Y5rcF_-utn4-f7XMNY4WbtD6m7FYe1u9yw5CiD_l7QnNktaic8wy66HKkqvFaTCcgn8fetUjasUcFOC1YzZsByJqfNTSjatzW0mjPQji041RIuZkYzfO8XL1CsXdq5CazCjQ7ph74nI-TBrsLK-JarLBW-idSysOvT6e7BlgX36SB7bUE-vEtVvx7Qg",
+    "/go/v1/AYoNrTLM8-WyayABKAGfia3GeykKzeuEuDgDuxOtgq8bFnnYxi0pDBOnZVaj45uAF2lezFCbjTT26J8XVtg5Y20HsWIBlyAlLGcIGAZL5RtetSrmgQvXU1mpAfQbIFRtsCe28yxQ3x98XLiXicYS4GDuChObJhvHzmRxTdD1yflkUfIXPOc5jhk8l9UaSGRqn0pU6thQu31VuAMo23OT-vaz-SywpeREu1bVfqwH",
+    "/go/v1/AYoNrTLM8-WyayABKAGfia3GeykKzeuEuDgDuxOth7n-E2yKDI8vPnSVLmllY9CIVcR3VX8dW3YbxJg1Af94LhacPRPx2wIhw0wRvgfoxW1fqU0sV8RgzeccU_jrvvAv-8EyIrV59leXg6wDzMnbcMmp8uByS4zJnSRzi2ZRPdVK33Pkxcv7ExEi9v9vDNsiY4EfGGpGmaulFM3FiLG2ohbe_Bky9-qhGVDjGTV5FP8Ezn5W01Tmx6BZe-OSXEoQmbkB",
+    "/go/v1/AYoNrTLM8-WyayABKAGfia3GeykKzeuEuDgDuxOthOuU1eFAW6RJ5dgbrJGnLKQucvoLM1SZMrKV4d23xxwLyjbZJ9s8rba9HaqmoMFfKl8e6qxTNq-aFJ6Gok_9XD99ahsLjLshHnhMqa9OB5V9XuZzXHY9hSaPOotYPqQLRevkZSpWeAiAgQ--93CDBGGuhAWgFlKB1bIYKHMVaHzNhQrXuafwCA",
+    "/go/v1/AYoNrTLM8-WyayABKAGfia3GeykKzeuEuDgDuxOthWJuVxd66R78N8TkwQE-Fy5u0_BcmybKVpxUPGt991Bb-8ZxjjF3Zwia0KAF_AWiEP1Bt1DRhRJbKjZkamb4BHkiyPYh7ZfJE7QJ4tOdU_-269AFu3djkVoLHvnbo88JhI6IMhaup069sD3nBxIm_DgufWUa3TArOlJ3l5YkAoP635p8fLr_03T4ebs4ZnLKiva4ad91IbXIr2mJAfAjdAQ",
+    "/go/v1/AYoNrTLM8-WyayABKAGfia3GeykKzeuEuDgDuxOthiysxYNvUtCkXkMk3vX4DAQRaoMYBZcO0OTHRf3DrLcgrJ9lDe3b-r3srG1bjCT7u1LAFoP6Scb_S_d9rDqsdcysLMQFy9BaG-KvoSYOa3f9chFPDnaDtRF94G5VYia0-NAmZwTwg1Mg6u4lsFlj6Q1JTmaEM7TdMV1lc1YrLyoiApvrZQdCbGqcFRpqRw2PZ-3vqGZkGFPCW7wnVtrkRHmy9wg",
+    "/go/v1/AYoNrTLM8-WyayABKAGfia3GeykKzeuEuDgDuxOtiEkhLqAKFk3V9OXcQAARKlxMuZbWDZl7tVLZiH4Z9LSrjPIoqiKA32bGJHeHvU1epAKNdIypRKi4VXJnZl_C8rBrCU1hfkinyZnH1-Fdl2Xgcmi0r_Exlf5CYxxIEKZBn3C3W_l2HLt5G9htMaJ4ECHpIFxFRtTSe3jlsaPNY87RRHNr51gOWh66lgUTlHDO2DoKjybaxPTt81D2evD_i2LskMSDymhF8DzGFxghy87cMdUAmYHsg_v2QWQ5BjT75q-mGFk4twI",
+    "/go/v1/AYoNrTLM8-WyayABKAGfia3GeykKzeuEuDgDuxOtiiRze0Zoa7hYuWUaNBlr28o4ZwMrPXs4IliW7lkGTxR9WUlsANdUgKU3F_9lAAnMfvTiO_jkphnQgWLk7NZWmCZtZuxT-SKVI1seOanNqdZPeybT1x6BjDX5JHPPZIFynEYAgoEFlATuQg6UVeXOGMTQFqs6w2DdRLMHxeyGDWeVRfYoQtsQ-5s2hwiHmFtAJ9HdO1b5fU_DYoIIBA",
+    "/go/v1/AYoNrTLM8-WyayABKAGfia3GeykKzeuEuDgDuxOtjUFFDi6hKMgyIWJOsQaxocKcca2PGjazmlP1Ya6k84h63_oYh09om8efUT1WoEMnAAn6MgMVSgjIjUDFo6sBX58MZhKU5o6jYkyaONf_Kvdf15eiSYZR2qFHwW5Ir2lMMu0vSPFC605O4Gr7ZFZ-N9A_1U-7mWA8XkDTvvdT9_WchgOP12VMjDkL"
+   ]
+  },
+  {
+   "query_id": "page__bihar-government-tenders",
+   "query": "Bihar Government Tender Consultant",
+   "from": 4,
+   "to": null
+  },
+  {
+   "query_id": "page__bihar-government-tenders",
+   "new_entrants": [],
+   "dropouts": [
+    "tender247.com/state/bihar-tenders/consultancy-service-tenders",
+    "tenderdekho.com/categories/consultancy-tenders-in-bihar",
+    "tenderdetail.com/State-tenders/bihar-tenders/consultancy-tenders",
+    "tenderkart.in/tenders/consultancy/bihar/active",
+    "tenders.infralens.in/consultancy-tenders/bihar",
+    "tendersontime.com/india/bihar-tenders/consultancy-tenders",
+    "udyoggrowth.com/bihar-government-tenders"
+   ]
+  },
+  {
+   "query_id": "iec__faridabad",
+   "new_entrants": [
+    "consultease.com/experts/import-export-code-iec-in-faridabad",
+    "indiafilings.com/import-export-code/faridabad",
+    "justdial.com/Faridabad/Import-Export-Code-Consultants/nct-11307101",
+    "justdial.com/Faridabad/Import-Export-Code-Number-Consultants/nct-12154746",
+    "napmeridian.com/import-export-consultant/faridabad",
+    "professionalutilities.com/import-export-code-registration-in-faridabad.php",
+    "registerease.in/services/import-export-code/faridabad"
+   ],
+   "dropouts": [
+    "/go/v1/AT9SLhYVvx4maxlBWAHdzIq5hnP-nEtUXVDV1BcmgJmtJsvAalpI68gXSB0tN4H77DPIK-HcIUY8h9XPYIrzy645dmhsl_KZ9GLsZlZNw33Sw71xGqWKO3YLzydyYx3oeTjDq7DRXjl6m8bjn4KjQVXPRthF7hYhbMwU2x16CjJBkckUf19uKh5u9al4KXn6ALoyVpFRQthZXSgG",
+    "/go/v1/AT9SLhYVvx4maxlBWAHdzIq5hnP-nEtUXVDV1BcmgSL2kzNlvoYS1-MN0jMW6eeXLDXFS0alnvbv7uw-Kgtc52UuMX_H5KPQqbWTsHQwToQmUQkp5_mwjnzS3FxTzl6r28IRrGpPER36PBlnz0GJf1PJw8YxSGebnjA_nF45nT58s5MbB8FpGsHw1mOv0JRGnKDcTJVE2bvegzHv71U4KVfCsYROOKSCtgVGifpeHMhuhbkP",
+    "/go/v1/AT9SLhYVvx4maxlBWAHdzIq5hnP-nEtUXVDV1BcmgksAHbVx3q4eImNuFToS3LjUNG9x2VHeGVNXkeJMH7TtFyzJDueoZrgns01lhMvEiuPoGBZ9OP07CnJSYLxoHmBUN3ZeY2q4qzG9QFKWV8H24GuNmIuYmQvIv2BJ3CyoyfvBqNzxGXLvCIoLeg76FwUh_cW-cBv-Z5VU-AJpfNdzUukIQv2264eaYVFKwEMC",
+    "/go/v1/AT9SLhYVvx4maxlBWAHdzIq5hnP-nEtUXVDV1BcmgwAHmI2ozpcoTzBfMPeJy-AZ_oyZ8gWdTIgmxNmGor0OqXML2rtor7vV9eIqLin6QA13EDYXO_d6I-QuH9XOg3_qwrNgXRHtdIn62_F6TuxldWDyNfN812oT_G-hgANWA83ozbT3hBpWknJf9DrQzYHhLMLct8ndDOCpjNPPJa0K3Ms7AyYdnl5zXw8",
+    "/go/v1/AT9SLhYVvx4maxlBWAHdzIq5hnP-nEtUXVDV1Bcmh5TRGKhVEqELA-tIAzq0QRVnTQPYpQmOUGzA81HGNe3K7sBgr_Bp6bQ-rw7UQJnDoKjvQrMEG8t12RDZs96W8_KsSLLVsCY4dtREvLy_iClTA7r4jrUlXL7cuczob1JzyFuli1Lj47bdP4AlGD50_wOgDz_2Gg8CK7iWTA9iCkWOuMs34zNBD-Zj0jSgjFBkZJxCXBPUUGxJkJ-0m3PtM6QG",
+    "/go/v1/AT9SLhYVvx4maxlBWAHdzIq5hnP-nEtUXVDV1BcmhNv8z2d5sGbgP5HbjiQaIEuXN9tYHRUi7WMatqGBnWqqFuQ9dkZHpPSSF0zh4vEGYNbJf895PkEGT1OH8dFvucSm-PCB_68TXdet2V632g9oFmbBHQEwO-EwAtcN06pQSS5DoNtywNHgjAivIL_5DeIPPvgR6V22fsL5nZcEz3DpEsX0SbMRqTvy1FRgt7XiJDIqkuEyjo6o2I31yAs",
+    "/go/v1/AT9SLhYVvx4maxlBWAHdzIq5hnP-nEtUXVDV1BcmhR-2OO4_kY3MPc6l_qj5vrc5k3PkOAVjPi1_Zyd4FX7-QjM30sSQndi_3gpaG2xqeCjJMVNXIeMSqaCBF3gQOCFWfB_h2YeumrZD6tFXKyiux5yOu-g1CUbthfvj7WXvLYnOAtJ_Xb_yOWCRfsDazX2KyMDlM2ueg2xPK62gpMeJbxxnM1HHxE92UJ4uz7ziGM_PAg",
+    "/go/v1/AT9SLhYVvx4maxlBWAHdzIq5hnP-nEtUXVDV1BcmhurMMDAMXi-lAjL-yxfZhxsga4_FUCUksde5g0kV6DPnVoNf3S_ogTrgk_cOneWSeZiGBkJWl83dEuwDFHy90ZtPGNbauReaNQWaM2WfBitQVQ5j0kt_dB4E9iKX2HZkubcDJDmAxfx-9EzBfK_H5eTw9jU3_CaDw8bQfe064WzFgdai7gI",
+    "/go/v1/AT9SLhYVvx4maxlBWAHdzIq5hnP-nEtUXVDV1BcmiOngCq-LfkfshE6_7Uf7p7QPCHNLRxrBkvJVxOCZLt45ez_ZODolk-XBEAx2rweXVU6ph6UnstFsMIuvbcInLrMH5YtKuXF9jIgGFmRzxRkQDUNB6sc6cC0c0ujOYh-DgqnzHSVPJOMc64xFi-HLiNPwKsp_OgriDWRb6dhJcCd2InLJBw",
+    "/go/v1/AT9SLhYVvx4maxlBWAHdzIq5hnP-nEtUXVDV1BcmiYSy91qx018H_M0yQk7n36zCi0TTjPuVaMu3zLArQvMAjly3gGod-FbbasQb47XzTC-FW1Jcl2qHoJ4rGIXvtIpGLL3BpsuUjxFtTaAvdGwNra-BT0fYJIgs8DelF7XAEMPvHr64jCrP7oYzF275cHNSmtpPCjVu1DTZwzWJLKyeq8J0OppmkaHAi0653gs9Yv1Ybn0Aaf2MygdwfXWZdTaWWA4"
+   ]
+  },
+  {
+   "query_id": "clu__gurugram",
+   "new_entrants": [
+    "hindustantimes.com/cities/gurugram-news/haryana-proposes-doubling-land-use-conversion-charges-in-gurugram-101796408160880.html",
+    "jsr-associate.com/",
+    "jsr-associate.com/clu.html",
+    "justdial.com/Gurgaon/Change-Land-Use-Certification-Consultants/nct-12161621",
+    "ksvatc.in/clu-approval-haryana",
+    "realarch.in/",
+    "skdconsultant.com/"
+   ],
+   "dropouts": [
+    "en.m.wikipedia.org/wiki/Land",
+    "land.com/",
+    "land.com/Maryland/all-land",
+    "land.com/United-States/all-land/for-sale",
+    "landrec.msa.maryland.gov/",
+    "landsearch.com/",
+    "landwatch.com/",
+    "landwatch.com/south-carolina-land-for-sale",
+    "zillow.com/ga/land",
+    "zillow.com/us/land"
+   ]
+  },
+  {
+   "query_id": "gst-consultant__patna",
+   "new_entrants": [],
+   "dropouts": [
+    "apnataxconsultant.com/",
+    "blinkdial.com/patna/gst-registration",
+    "disytax.com/gst-consultant-patna-bihar",
+    "gayatariconsultancy.com/hi",
+    "genserve.in/",
+    "gst.bihar.in/",
+    "gst.bihar.in/gst-consultant-in-patna"
+   ]
+  },
+  {
+   "query_id": "gem__delhi",
+   "new_entrants": [
+    "professionalutilities.com/gem-registration-consultants-in-delhi.php"
+   ],
+   "dropouts": [
+    "mygemconsultant.com/gem-consultancy"
+   ]
+  },
+  {
+   "query_id": "loans__5",
+   "new_entrants": [
+    "axis.bank.in/blogs/business-loan/reasons-for-business-loan-rejection",
+    "bajajfinserv.in/insights/8-reasons-your-business-loan-was-rejected",
+    "crestmontcapital.com/blog/why-banks-deny-most-small-business-loan-applications-key-reasons-fixes",
+    "entrepreneur.com/starting-a-business/8-reasons-your-business-loan-was-rejected/284810",
+    "kotak.bank.in/en/stories-in-focus/loans/business-loan/why-business-loans-get-rejected-and-how-to-avoid-common-mistakes.html"
+   ],
+   "dropouts": [
+    "americassbdc.org/7-reasons-you-may-have-been-denied-business-financing",
+    "crestmontcapital.com/blog/top-10-reasons-small-businesses-get-denied-loans-and-how-to-avoid-them",
+    "fincash.com/l/loan/top-reasons-for-loan-rejection",
+    "honorecredit.com/business-loan-rejection-why-business-loans-rejected-2026",
+    "upmetrics.co/blog/sba-loan-denied"
+   ]
+  },
+  {
+   "query_id": "page__pollution-noc-noida-ghaziabad",
+   "new_entrants": [
+    "agileregulatory.com/blogs/pollution-noc-registration-in-delhi-ncr-noida-and-gurugram",
+    "timesofindia.indiatimes.com/city/noida/slow-wind-and-rise-in-min-temp-raises-pollution-levels-across-noida-greater-noida-and-ghaziabad/articleshow/136665434.cms"
+   ],
+   "dropouts": [
+    "psr-compliance.blogspot.com/2026/03/pollution-noc-online-in-ncr-complete_31.html",
+    "timesofindia.indiatimes.com/city/noida/as-wind-speed-drops-pollution-levels-pick-up-in-noida-but-aqi-remains-in-moderate-category/articleshow/136603789.cms"
+   ]
+  },
+  {
+   "query_id": "page__bis-certification-isi-crs",
+   "new_entrants": [
+    "bis-certifications.com/what-is-bis-certificate-indian-bis",
+    "bis.gov.in/?lang=en",
+    "bis.gov.in/product-certification/products-under-compulsory-certification?lang=en",
+    "biscertificate.com/",
+    "bl-india.com/blogs/general/bis-certification-in-india-types-cost-and-how-to-apply-online",
+    "ltfinance.com/blog/business-loan/bis-certificate",
+    "taxguru.in/corporate-law/bis-certification-quality-standards-indian-products.html"
+   ],
+   "dropouts": []
+  },
+  {
+   "query_id": "udyam__ghaziabad",
+   "new_entrants": [],
+   "dropouts": [
+    "accountssolution.co.in/ghaziabad/msme-registration.html",
+    "e-startup.in/udyam-registration/uttar-pradesh/ghaziabad",
+    "legal24by7.com/msme-registration/ghaziabad",
+    "raagconsultants.co.in/msme-registration-ghaziabad",
+    "registerease.in/services/msme-udyam-registration/ghaziabad",
+    "taxclue.in/msme-udyam-registration-in-ghaziabad",
+    "varahii.com/udyam-msme-registration-consultant-in-ghaziabad"
+   ]
+  },
+  {
+   "query_id": "gst-consultant__noida",
+   "new_entrants": [
+    "charteredhelp.com/",
+    "mkdassociate.com/",
+    "rastogiassociates.com/locations/noida"
+   ],
+   "dropouts": [
+    "dir.indiamart.com/noida/gst-consultant.html",
+    "justax.in/locations/gst-consultant-noida",
+    "kyragst.com/trusted-gst-consultant-in-noida"
+   ]
+  },
+  {
+   "query_id": "gst-consultant__faridabad",
+   "new_entrants": [
+    "bizmunim.com/top-gst-consultant-in-faridabad.php",
+    "dir.indiamart.com/faridabad/gst-consultant.html",
+    "justdial.com/Faridabad/GST-Registration-Consultants/nct-11378547",
+    "taxlexindia.com/blog/gst-consultant-faridabad.html",
+    "taxlexindia.com/location/gst-consultant-in-faridabad.html",
+    "yellowpages.webindia123.com/d-py/Haryana/Faridabad/GST-Consultants-411/1",
+    "yellowpages.webindia123.com/d-py/Haryana/Faridabad/GST-Consultants-411/4"
+   ],
+   "dropouts": [
+    "cbic-gst.gov.in/",
+    "en.wikipedia.org/wiki/GST",
+    "gst.gov.in/",
+    "gst.gov.in/help/returns",
+    "investopedia.com/terms/g/gst.asp",
+    "payment.gst.gov.in/payment",
+    "reg.gst.gov.in/registration",
+    "selfservice.gstsystem.in/",
+    "services.gst.gov.in/services/login",
+    "services.gst.gov.in/services/searchtp"
+   ]
+  },
+  {
+   "query_id": "agreements__3",
+   "new_entrants": [],
+   "dropouts": [
+    "cert-in.org.in/PDF/NON-Disclosure_Agreement.pdf",
+    "indiafilings.com/learn/non-disclosure-agreement-template",
+    "startbusiness.co.in/blog/how-to-make-an-nda-agreement-in-india",
+    "startupindia.gov.in/content/dam/invest-india/Templates/public/Tools_templates/internal_templates/legal_templates/Non+Disclosure+Agreement.docx",
+    "texlaculture.ai/hr-templates/nda",
+    "vakilsearch.com/learn/nda-agreement-format-india",
+    "wonder.legal/in/modele/non-disclosure-agreement"
+   ]
+  },
+  {
+   "query_id": "public-ltd__3",
+   "new_entrants": [
+    "veefiling.com/guides/private-to-public-company"
+   ],
+   "dropouts": [
+    "theclassicpartners.com/inc-27-conversion-of-company"
+   ]
+  },
+  {
+   "query_id": "itr__4",
+   "new_entrants": [
+    "irs.gov/faqs/irs-procedures/refund-inquiries/refund-inquiries-0",
+    "irs.gov/refunds",
+    "sa.www4.irs.gov/wmr",
+    "sschandak.com/insights/income-tax-refund-not-received-reasons-fixes",
+    "taxesforexpats.com/articles/tax-saving-strategies/tax-refund-delay.html",
+    "taxguru.in/income-tax/income-tax-refund-delay-tracking-causes-section-244a-interest.html",
+    "taxpayeradvocate.irs.gov/get-help/refunds/i-dont-have-my-refund"
+   ],
+   "dropouts": [
+    "/go/v1/AWg43z3F61vXayABKAHQYUjjykEx4IRBjkZtG4K8g2xJoQyHBrUP8JHavuurpO3U6Jy8lL7vFStkjcbeYISH9DuMUabep0NRTRnfv18Jfv-f6LH72PbOr7xv20QxBLwiH8DIbiQJyB9PbT-sKs5xkGFqaIG-M3Zt2jFBvDfYmT_qc98zKOygIUmoxzhr4QntnQyInvRvaXtdea92Iu3yhzrwnE6Zv7gF5U4sz_fWffhYs9ijjgBM4GdIgwE8rgo",
+    "/go/v1/AWg43z3F61vXayABKAHQYUjjykEx4IRBjkZtG4K8gMV6sqcj_U2Gh05Nn9KfsdsUUkefjMC5wI9iRmx3FHR1oK1jEkhfILhJoAuhaaajdMtfUYmO7G2Hlc8z_CqIrXSx4FqiuGOphqv2uaS1iqqaG_5jtiVfSUIfLMJyVlMLvXzi-dAkJfeIglBJML7Ty4REgbfKEUIzsltIwptdZECf_TTofKtuhdEiUR084zvwa3CmAKjE1sbwFDLMQQ0CDQ",
+    "/go/v1/AWg43z3F61vXayABKAHQYUjjykEx4IRBjkZtG4K8gSiIHVvNtTm1JEdDuNK-NOHtcTPN7jZZgsEZlH9pyIzwqpMsFqyMsWYGBhCSr6xlbnupwzQrOazflJxRThipDmEplNpuv97qn0EvRMWgi7MieqMTp35ZUYCiO4IXIfsFOXsws4M_1qzcn4KpzyXscqwilYrZZlgJd8SThUt22SrNnTIKu4HQcOQlntcdeGzFSDQLAbWzEg-7b03WCw",
+    "/go/v1/AWg43z3F61vXayABKAHQYUjjykEx4IRBjkZtG4K8gjoa-0i0VaA-CFULtCZtihOAoGgCkcr1YScjwNBoXW8dQEvdLp2-zyyQ6w8OwN9nRZ3-DDA_0BvBEP5kd8uvKsyh_wM6dMpP_pw-QVDOEZC7V2Id_X4jMYQOHHqz8mhaEyqmr90tobOuipJ-162a3WpvZefIQX-h9dY5vJEH",
+    "/go/v1/AWg43z3F61vXayABKAHQYUjjykEx4IRBjkZtG4K8hCcrWGkeQTpLMvR51MznqKNe6Dq1K21kNjHIdoEq3ZJKVpDqLxot6n3hjWt7iU0FEB85V_S05MQpMhkHmW5wOi5RNokRCjB_u232N-riD4kuv0oHCey11mD2wlCCJ_jEyBAwKGz0VVoe5zJyl51qDw",
+    "/go/v1/AWg43z3F61vXayABKAHQYUjjykEx4IRBjkZtG4K8h_xZ77jdTFN7jyMTHJ--UA5X9wwvgkQFWXWthKZ7Dcet_Z3k7VBcM6BdGgNaFijkyVXDQtYaTzNLOtHeyJUcRx-DdeDurG_9DXUL-set7XAUQKITZu07GzHHuLYiRhyfvskjrkCnB_9gr_VmAWK01d03ESuhdGiHCxGBE6wtSCUj_Dq3-e-_1V3EOwWgXtCXC-yzv9T7aKNT3FVDtsR1EXFDAw",
+    "/go/v1/AWg43z3F61vXayABKAHQYUjjykEx4IRBjkZtG4K8ha1QtwSr4CPeYY6gb-WGLcbBtK6aT9H-4o_YHrStzhPtSqg5_clDY-RaTpSVwvNnVDTJdg1x1tYB2Hy9mjxXj97CONCjOFUx1zySEumV3BXhDFF3qeosNtM3Hbnk3Tq-mvjvzBID9SR9SXbpBzBzbeWMp_zzx9Mh_zHq4Sqd-3c7AE9n8hbvkxlLUCtkr9Z7yGL1pOktkFNWl-fNRswwBg",
+    "/go/v1/AWg43z3F61vXayABKAHQYUjjykEx4IRBjkZtG4K8hsEYwCibHNrwxD5mnsHrFaxIlMm1lFjqwfX_Xpx4l8Fr_qsELXBSj-HeP4cc-E7y5Bbx4f4CsoNr1s4rwfmW2Uk3RPnRuXb-zPbPvtrvARfd5v84JJf4S5AU_wwzByBQsk16rLhxroJuVuTFIxtDlUV4piYk461Zahg0uOekhcGS1XhKDGkEQyGdqj2ViZcHSJkXL5YOTZaM9HqKgYOEFwg",
+    "/go/v1/AWg43z3F61vXayABKAHQYUjjykEx4IRBjkZtG4K8iNm6XSHGbKZ3WlSRahDvyiFxG_BUuYsNDY69WQUg-fzOxQO7cX2gfbJ0hRyWZ4671POSIj2QBEFtYKqwpVs2p2hSiQ3xvc86G9bWwiw9scdMCJH8XNO9byrhd1oH8KAodPXHlZafwKJfIYle8F3uU0oky8ibvayqogOxd4JNYQ3hjcnximovS51mgtzIPUo8K5mEn6W2p16D9i4Wy4_e6wg",
+    "/go/v1/AWg43z3F61vXayABKAHQYUjjykEx4IRBjkZtG4K8ied-vGPVRKKgFpMkmfBtI9x5LzLvZejU8dP4Gu4cXAXC_D0jrEN7orOO6hXng_ijh6DmybYdWD5KdXbd5Ir5DabzURtn7UafAMWX1xFnCxzhfdKepxHo1tnH-tgdNOHA2UE0q4Jy5ilOScQr_ETdHX5Jh17L2NFoX6OfMk2y3oTGuaX8oqAfwbJVEg-pEAeOW9ZYS5jasL4QUZxMj5NK95Ppxa__TnymXJZ3s1sL4nnilAg"
+   ]
+  },
+  {
+   "query_id": "loans__6",
+   "new_entrants": [],
+   "dropouts": [
+    "bajajfinserv.in/mudra-loan-in-delhi",
+    "indiamart.com/proddetail/canara-bank-mudra-loan-2854795315233.html",
+    "justdial.com/Delhi/Mudra-Loan-Consultants/nct-11381090",
+    "justdial.com/Delhi/Mudra-Loan-Report-Consultants-in-New-Delhi/nct-11381095",
+    "mudra360.com/",
+    "mudracredit.com/",
+    "varahii.com/pm-mudra-yojana-consultant-in-delhi"
+   ]
+  },
+  {
+   "query_id": "page__labour-code-compliance-epf-esic",
+   "new_entrants": [
+    "alp.consulting/labour-law-compliance-checklist",
+    "taxguru.in/corporate-law/indias-labour-codes-complete-hr-compliance-guide-employers-employees-industry.html",
+    "tmservices.co.in/labour-compliance-in-india-2026-rules-checklist"
+   ],
+   "dropouts": [
+    "empxtrack.com/blog/labour-law-compliance-checklist-hr-employers",
+    "labourcodesadvisor.com/",
+    "praansconsultech.com/labour-code-compliance-checklist-2026-hr-cfo-guide"
+   ]
+  },
+  {
+   "query_id": "pollution-noc__gurugram",
+   "query": "pollution NOC consultant Gurugram",
+   "from": null,
+   "to": 1
+  },
+  {
+   "query_id": "pollution-noc__gurugram",
+   "new_entrants": [
+    "corpseed.com/service/haryana-state-pollution-control-board",
+    "craigslist.org/view/d/pollution-noc-in-noida-and-gurugram-for/uK65s3PkLuVxg1bAucWnii",
+    "indiamart.com/global-enviro-consulting/certification-services.html",
+    "indiamart.com/proddetail/industrial-pollution-noc-certificate-service-2850558060055.html",
+    "jsr-associate.com/noc-compliance.html",
+    "psrcompliance.com/blog/pollution-noc-in-gurugram-2026",
+    "udyoggrowth.com/pollution-noc-gurugram-faridabad"
+   ],
+   "dropouts": [
+    "britannica.com/science/pollution-environment",
+    "education.nationalgeographic.org/resource/pollution",
+    "education.nationalgeographic.org/resource/water-pollution",
+    "en.wikipedia.org/wiki/Pollution",
+    "livescience.com/22728-pollution-facts.html",
+    "merriam-webster.com/dictionary/pollution",
+    "niehs.nih.gov/health/topics/agents/air-pollution",
+    "sciencefacts.net/types-of-pollution.html",
+    "who.int/health-topics/air-pollution",
+    "worldatlas.com/articles/what-is-pollution.html"
+   ]
+  },
+  {
+   "query_id": "page__pmfme-subsidy-bihar",
+   "query": "PMFME Subsidy Consultant Bihar",
+   "from": 2,
+   "to": 3
+  },
+  {
+   "query_id": "page__pmfme-subsidy-bihar",
+   "new_entrants": [
+    "jagvani.com/bihar-pmfme-recruitment-2026-apply",
+    "umsas.org.in/pmfme-recruitment/index.php"
+   ],
+   "dropouts": [
+    "pmfme.mofpi.gov.in/mis",
+    "pmfme.org/"
+   ]
+  },
+  {
+   "query_id": "strike-off__5",
+   "new_entrants": [],
+   "dropouts": [
+    "acumenca.in/llp-closure-consultant-company-closure-exit-and-compliance-service-providor",
+    "caindelhi.in/company-closure",
+    "fcsfilings.com/closure-of-one-person-company-in-delhi",
+    "incorpx.io/business-closure-services-in-delhi",
+    "indiamart.com/proddetail/company-closure-services-20545560491.html",
+    "industax.com/company-closure-delhi",
+    "onetaxconsultant.co.in/company-llp-closure-strike-off"
+   ]
+  },
+  {
+   "query_id": "trademark__delhi",
+   "new_entrants": [
+    "delhitrademark.com/",
+    "justdial.com/Delhi/Trademark-Registration-Consultants-in-New-Delhi/nct-10491142",
+    "justdial.com/Delhi/Trademark-Registration-Consultants/nct-10491142",
+    "legismith.com/trademark-registration-consultant-in-delhi",
+    "professionalutilities.com/trademark-registration-in-delhi.php",
+    "registrationconsultant.com/pages/trademark-registration-consultants-delhi",
+    "trademarkdelhi.in/"
+   ],
+   "dropouts": [
+    "/go/v1/Aad9RP00USQUayAIbAGolkE4IU812phE--POgxmMgINzBCmQ7SQfRUToVaS8H2XkZ8nir6z7wNjUa9Y43S4lkEBs20jJRRD78-tVH5_U_I-T0q5swO03Rw_EKXcKqVag9U7TUtqaCkXnKByWdY-jVpjGBybcV84VF3Q4ExwrlUITn83oHN3ZmsiupIOJCA",
+    "/go/v1/Aad9RP00USQUayAIbAGolkE4IU812phE--POgxmMgRGfdJ8BWI2KhWToTguaa56RNlXjcmWF-WZ08iyqJS8-zMj-FcW_doBIeevHb0GrJ4D6KIJgO-MawjGTvjP-mftgMaYjRvkBuaMITXjvwKnrtaz3JGAOR5YlT51d5ZGv1XeQ6J3o4ABfUgL1kc_nJMF7CcGrCA",
+    "/go/v1/Aad9RP00USQUayAIbAGolkE4IU812phE--POgxmMgo9ptaMnXrZgKWYEMm5s8FxCdhOkmL7XVeRZa37kxB4zoAwNqZru2FleCB07QMd3kAFpc2S81RyV2SjykjuZHNkTni1V1bxVPeMXyGwVz38qnVxP_BkFSUJddT4BlG2vfopDu7Ypn3d74o6LdN37KK3_XmCUxB2N1suiXNdg4Lv799-5bAoK6iqg_wE",
+    "/go/v1/Aad9RP00USQUayAIbAGolkE4IU812phE--POgxmMgxENKoUI1FQftI9TzvwSzizihHWNtyFxNfYd7EDLcT-Uc6rn2e0R9mJXNI9MIYCdlqJKVKwfV2bKz1SwC1qNu2DA9ZDKi1fqbcQL7brvTPoOtFfC30i906PvHOyYFPuj1Hh3O6uftJ6xONoJqKpm951LNEKDbdgK4dysg_EDqpzz-yyF-kIQhfpyMMim5FoC",
+    "/go/v1/Aad9RP00USQUayAIbAGolkE4IU812phE--POgxmMhMdZwREZxDc9BVSHunrB1nPxbtG9pWkafWBpd01ufijlY4MRzq4KNRgYam5Q_l0I7jvTbC9alKfOnuJVPeeh0Hl-tlA4CAtM20vK7W_FXIiBx6nXtITKDzX2zZowjfsMSeT0C23c33AhvAwf0i9xosdHuV_sVAY7kCv5CnZM1nQaGp73xXLhIv0K",
+    "/go/v1/Aad9RP00USQUayAIbAGolkE4IU812phE--POgxmMh_K-xwqTliCIiunJNRqpQ0H1FPjrBMpXPpFC1bq87YY3CHRIPozKyFhK-mARO9ZsbDMc7WUlca-gt739a3RxRp4krMZatVs94JWaIEk34E0xQqvbKKVczFI0HTd4Qf1PVn6lqq8cfI4z01OQCvb5E9H_H89_24XYhs_ZYgo",
+    "/go/v1/Aad9RP00USQUayAIbAGolkE4IU812phE--POgxmMhbBaCKpTIaXozbdvwrkUOggHK2HJAWiwfRz4gMOwAiTp1dGLjkMRUshSTV78qyQ-KhPurIfz3fiq5fTqRvGCyPjE3bDTvUezJ597vUj3hDpFsH-FUpsILH_taekHAfxGjXjq-CQOQy67pjQrqg0ydyvxLMVWT5uh3O-zl7LsKT58o4pwebrcy6h2fXpGwTuXLE1TvvZF6oxEjUErMQoDASsl4m7EBA",
+    "/go/v1/Aad9RP00USQUayAIbAGolkE4IU812phE--POgxmMhtNcKeJP_MtnpUvl4vb16Q59uOohMvvk3axqBytQTTBx3xGY1eeoPOTqdmrglMECqf4dyfMvaBtXOC0NIF0wbV1Fgbge28_bJHmvgjB94AuGOUIyUZI5OkM3GlJVrLeYvM7d6qEMCsH60JrGpJED1YgvvXteBQ",
+    "/go/v1/Aad9RP00USQUayAIbAGolkE4IU812phE--POgxmMiIwQmAUF1SZFq391zUhNp1OK2ikJ9J8vvtzQtfhcjrYMdlctt7sGC5AxNGz48QfuYbHObvYuxJvriI7UvUONtmp1hxFy8esVF8Cqchaj4ww_8dDol7phahibZwdH9MNOL7STvfeEpY_uevTz6i9VL8XRJVHQDpz5OBsiX-bK8AZrvZ62abQMNbd8fmUS9vv8xwo",
+    "/go/v1/Aad9RP00USQUayAIbAGolkE4IU812phE--POgxmMiZM2hN84uBbNfAnYZAVmGnmHS7t_Ui-O1fPvspL4vAcLSEUwZwXDv9eMdJLr4WJwOxTxvIAECDrdK08aV1u3Y8i9hVDTPZ2rxWemttwRggU5Agl4GFd6leuUe4LHHTxjZdVmeq_7g23AG1PPJFGQrcka9yOslGYNBWoPmLUyjxG4I5J0hKMsDphPzmv0kwM"
+   ]
+  },
+  {
+   "query_id": "l17",
+   "new_entrants": [],
+   "dropouts": [
+    "/go/v1/AQVOPdF-arnCayABKAHvnAiWWoDqlPrkMwkRH5t-gAUgS0N_Q34M32N6ivHtxCy5hk5RBUce5PzaOWggtQJlMbjTqAnWLGRqqNogyfSDOrfEirFfdQWFB6E9BWUCKtFNz9xLle1KWBXt4rdyOQxqqzW1XweLut2PnivdKG7H-5bqlgCJVBNa-30g4VZ-yH3TRhDz9nEitNp9KklVl97D0at6oxRyJmAC",
+    "/go/v1/AQVOPdF-arnCayABKAHvnAiWWoDqlPrkMwkRH5t-gvC_jqWNsb3fbj7NxKX26PeLf2syq9aMf7xvrJJr0CIgBTgiTInQrdcZ-5eJmv7Z1TIRU_bHGbAznAXNeNGfcGT0m7S0taYN8b60SdocRPvzxcD5M6zBc-aJfOXtvv41tWlB6vhNgU4ULbsyoTITw5Zeo-gNfxHr7fV3cg63Sr564dR5_GVbjcS_fR1892H1lkzBqxovJIfJTjx4pLcdaNDtYJWqL0KCBQ",
+    "/go/v1/AQVOPdF-arnCayABKAHvnAiWWoDqlPrkMwkRH5t-hAjA4k36Rq3lrvFhqweCUXsN1sSBnWWCD2m4aEfkDypWd-CUO8qokvsos2En4Rf-unMTc05VQeerA0R8k8q6ZrTOIiblPgqjCvtArTXcJFNOICel4rjXHuAeJdqKRYzJAeFiiXzLlt8L3TiATT6qPlAHCkf4Fhd-c1JLfrCl3tjBPiVoqbihBnuny6zrd6pGby8P"
+   ]
+  },
+  {
+   "query_id": "fssai__gurugram",
+   "new_entrants": [
+    "dir.indiamart.com/gurgaon/fssai-registration-service.html",
+    "foodlicenseindia.com/fssai-food-license-registration-consultant-in-gurugram",
+    "fssaiconsult.com/fssai-license-gurugram",
+    "fssaiindia.in/fssai-food-safety-license-registration-consultants-in/haryana/gurugram",
+    "infigo.co.in/gurgaon-gurugram",
+    "mrdxregulatory.com/fssai-license-gurugram",
+    "pioneerfoods.in/locations/gurugram"
+   ],
+   "dropouts": [
+    "eastregion.fssai.gov.in/",
+    "en.wikipedia.org/wiki/Food_Safety_and_Standards_Authority_of_India",
+    "fcstraining.fssai.gov.in/",
+    "foscos.fssai.gov.in/",
+    "fssai.gov.in/",
+    "fssai.gov.in/business",
+    "fssai.gov.in/cms/food-safety-and-standards-regulations.php",
+    "stg-old.fssai.gov.in/",
+    "stg-old.fssai.gov.in/cms/food-safety-and-standards-regulations.php",
+    "westregion.fssai.gov.in/"
+   ]
+  },
+  {
+   "query_id": "annual-roc__3",
+   "new_entrants": [
+    "calcguru.in/adt-1-auditor-appointment",
+    "corplawupdates.in/updates/form-adt-1-auditor-appointment-guide",
+    "practiceflow.in/tools/roc-compliance-calendar/adt-1-due-date"
+   ],
+   "dropouts": [
+    "indiafilings.com/learn/form-adt-1",
+    "legalwiz.in/blog/form-adt-1-due-date-late-fees",
+    "mcafiling.in/blog/adt-1-auditor-appointment-form-process-due-date-2026"
+   ]
+  },
+  {
+   "query_id": "page__peso-license-consultant",
+   "new_entrants": [],
+   "dropouts": [
+    "acplgroupindia.co.in/peso-license-consultant-in-india",
+    "indiannexus.com/blog/peso-license-consultant",
+    "indiaxis.in/2025/12/17/peso-license-consultant",
+    "pesoconsultancy.com/about",
+    "pesoconsultant.com/peso-license-consultant-11219628.html",
+    "pesolicense.com/",
+    "pesolicense.com/peso-license-consultants"
+   ]
+  },
+  {
+   "query_id": "pollution-noc__patna",
+   "query": "pollution NOC consultant Patna",
+   "from": null,
+   "to": 1
+  },
+  {
+   "query_id": "pollution-noc__patna",
+   "new_entrants": [
+    "bspcb.bihar.gov.in/",
+    "clearlycomply.org/services/pollution-noc/pollution-noc-certificate/patna",
+    "filinglab.com/patna/pollution-noc",
+    "justdial.com/Patna/Borewell-NOC-Consultants/nct-16093737",
+    "justdial.com/Patna/Noc-Consultants/nct-10338438",
+    "patnaconsultant.com/patna/bihar-state-pollution-license-consultant-patna-bihar",
+    "udyoggrowth.com/pollution-noc-patna-bihar"
+   ],
+   "dropouts": [
+    "britannica.com/science/pollution-environment",
+    "education.nationalgeographic.org/resource/pollution",
+    "education.nationalgeographic.org/resource/water-pollution",
+    "en.wikipedia.org/wiki/Pollution",
+    "livescience.com/22728-pollution-facts.html",
+    "merriam-webster.com/dictionary/pollution",
+    "niehs.nih.gov/health/topics/agents/air-pollution",
+    "sciencefacts.net/types-of-pollution.html",
+    "who.int/health-topics/air-pollution",
+    "worldatlas.com/articles/what-is-pollution.html"
+   ]
+  },
+  {
+   "query_id": "pollution-noc__faridabad",
+   "query": "pollution NOC consultant Faridabad",
+   "from": 2,
+   "to": null
+  },
+  {
+   "query_id": "pollution-noc__faridabad",
+   "new_entrants": [],
+   "dropouts": [
+    "filinglab.com/faridabad/pollution-noc",
+    "indiamart.com/drishticonsultancy/pollution-noc-services.html",
+    "indiamart.com/proddetail/pollution-noc-services-2858179552455.html",
+    "justdial.com/Faridabad/CGWA-NOC-Consultants-in-Adarsh-Nagar-Ballabhgarh/nct-14442421",
+    "justdial.com/Faridabad/Pollution-Control-Consultants/nct-10380535",
+    "spectratestinglabs.com/noc-monitoring",
+    "udyoggrowth.com/pollution-noc-gurugram-faridabad"
+   ]
+  },
+  {
+   "query_id": "pmfme-2",
+   "new_entrants": [
+    "krishicenter.com/2026/11/08/pmfme-micro-food-processing-subsidy-guide",
+    "labhgrow.in/bank-schemes/pmfme-bihar-loans-subsidy-extension-march-2027",
+    "muvsi.in/pmfme-scheme-guide",
+    "pmfme.mofpi.gov.in/",
+    "pmfme.mofpi.gov.in/mis",
+    "pmfmeap.org/basic-page/guidelines",
+    "pmfmeap.org/sites/default/files/2026-10/PMFME+Extension_upto+31st+March+2027_0.pdf"
+   ],
+   "dropouts": [
+    "cybo.com/VI-biz/moes-fresh-market-redhook",
+    "facebook.com/moesfreshmarket/videos/welcome-to-moes-fresh-market-redhook/381816766330303",
+    "foursquare.com/v/moes-fresh-market-redhook/543725a0498ee8034f1d270a",
+    "mapquest.com/us/virgin-islands-us/moes-fresh-market-redhook-796641250",
+    "mindtrip.ai/attraction/red-hook-us-virgin-islands/moes-fresh-market-redhook/at-MI1ZkzEj",
+    "moesvi.com/",
+    "moesvi.com/moes-red-hook",
+    "visitusvi.com/listing/st-thomas/5443/moes-fresh-market-redhook",
+    "wanderlog.com/place/details/491502",
+    "yelp.com/biz/moes-fresh-market-redhook-saint-thomas-2"
+   ]
+  },
+  {
+   "query_id": "gst-returns__5",
+   "new_entrants": [
+    "calcguru.in/gstr-9-9c-fy-2025-26-due-date-thresholds",
+    "cleartax.com/in/gstr-9-annual-return",
+    "corplawupdates.in/updates/gstr-9-annual-return-filing-guide",
+    "masterbrains.co.in/gst-annual-return-filing-gstr-9-9c",
+    "retales.in/knowledge/articles/gstr-9-annual-return-fy-2025-26-due-date-31-december-2026",
+    "taxgenie.in/guides/gstr-9-fy-2025-26",
+    "taxgst.in/gstr-9-gstr-9c-annual-return-guide"
+   ],
+   "dropouts": [
+    "/go/v1/AaTI5GHE8D9xayABoAH1M4kfCd7lu3XBwnJYhjsZg3eZ2f2N4uBnB9_eQl-RTUOwBUEyWJQJSxPyGN8dM4vqBNxryPT0Te0F2LngqG_djNkSPftq86bbwkhc-q3CDUxMFyT0fGNHqaTbCr2wmQf2hSQ578X-gpvjkUg0tgoHxLWv7dc8hq_pbEfrwR0d8VHwFWZl0tnVXinprEvKh2aXn6-jiQo",
+    "/go/v1/AaTI5GHE8D9xayABoAH1M4kfCd7lu3XBwnJYhjsZgMRTvu2xbuVGsCmFAbgcVwhlXoK4JBP1zL_UYzhjPEqB3K4iHQRiLpDVtfizDCAYKGu7yyr9UDCjuMr0KWdj1NAl3cj0rJGEbA_ME7-yVY_6S25WJJSNATLONouL33HPug-nu2ECEyRmeUB91uAxlCb8NQekr4lZzzY23UM96DyIDT6tUP2YW3CneOM4_pzqxr3S195hWQJxu2NLd2Gz0bMJ",
+    "/go/v1/AaTI5GHE8D9xayABoAH1M4kfCd7lu3XBwnJYhjsZgZhtjLqKof-8KrOQmifygjD7eoT0W5dTNw6vcy6bHci5jFtxTzZ7ei2E7gEBn5RPrmEt02NW38KTJF1Y6IOx51hpoLUwJ6KfqWRGSEUbg93y82YYAw72CcAcknzrHyE24Au7vtJW4c7pAhVhR3Dqq88C8Z6Y2jV_jsC4WbuXBylpTlLqR7FxugeaiB8oLIaYuoRyCmH-uDadK1iRiSG5hEhr6X49neKcU0XdHPyQVdM35lTzBqxMsL6iGliOa2uaZHzsJQw",
+    "/go/v1/AaTI5GHE8D9xayABoAH1M4kfCd7lu3XBwnJYhjsZgvEGr5DlGPFJ376R0XfK-wp6LLkH6ic_n9u69RkI9u3ytEb9-w2mRs0izTsQ8bfepOD9pQri3w1CpL1TmeVP-_fMjs3CKJe73nKZvU4f8Z3CJB1n8k22lQ4NqPWPlBHNUXD0Z-U1oLn3OAc0ODq_MbcQjMF_DBBh4dFCmUcfkUNKahHF5_ay3zEfqO-SzGnzH008p4fIr9ZdmpNd4JmX0fNI5wI",
+    "/go/v1/AaTI5GHE8D9xayABoAH1M4kfCd7lu3XBwnJYhjsZh63ht_tr8-LedXz4k66v2sBqo4xqAgD6AdvMleT8Plq7v6F17V45KF175kcqNZ8s_bdGLpl_Ya7gepGkIu7ooHFEZuNwYGwLqrBI-aMmWKftXUXwaX3624VTqydTaTlsb11iCv0_I1jCxY3JxJ-kBRZXP3wzsL9peArijdyOI8QvJsq7Au9h8wPV-gzBYtPSCF1yAcUfXN4lGSlIAgYfGQQ",
+    "/go/v1/AaTI5GHE8D9xayABoAH1M4kfCd7lu3XBwnJYhjsZhE0AOOwwaHECc2V8lBfpFmwcvDy2n3sp6LeQc2TpZ21gPDDSeeqSI3L589O7Moyq6wHAHwSgn37b1kXdsnpIUn80TXGOZrT4mMJZ7BeajC8oBPaxqLfTRZoJfxFCWPDXXNO91NU7Zn_8DhN4g0hF1yKBBGSYNGIAQ_fZSXm7_Ixxd3U_qXf8NoUZA3L1dIZhyuYH",
+    "/go/v1/AaTI5GHE8D9xayABoAH1M4kfCd7lu3XBwnJYhjsZhQLWdlgDXdUumqERnuxUSrnaRfH6IQio76b9AVKHfdKS2VxCswdI_sgddLJ2lwiE6sadS-7WbzMopoHoaWvwQoG2Vhomu2OFIbjirBrITO2eUqJAaDxta-5tQ8j_6aDjX8d7Bg_P-_6EeQF8-8SA0iQ3jcpLZqkH2kfqK6qhYb3uNMvYAA",
+    "/go/v1/AaTI5GHE8D9xayABoAH1M4kfCd7lu3XBwnJYhjsZhukQBzNHULAY_JScPp7ICkGdYbCDQiGneGij9a3r8cK-VSKd86uXplNoa7I9ceijFDQT_ZwqfoWCU5Eh1wQN64Cl8YqqwImup8UmkcyI6zMEqtc6gHr0xkejXH6-5PswFr_AkzvYgtZU6xqFCVMoqsp2yiig2vXi4b-qt82RtCgEunVrKkZ4OBzoIK9GIuyVpdWAIKwP",
+    "/go/v1/AaTI5GHE8D9xayABoAH1M4kfCd7lu3XBwnJYhjsZiNdI8pIjCnFBUsa6aThFk5ggS0du50NtchDQZYH-TQaykg1VZpNSMBTzP0jiu4JiyXcUvGmT6GF8L_ydbzke37Ndi-eUEYSWPrfVTle3K7UZ1NGjfOo3OYNCaNrAK2biyCVEoGDZ0siWVJT4poErM1t3tMr65DOzkSXSsBzVtpXzkaIYhWLRoRKisF-X8-T23U9qzhR-WFXrSlbtGgMEMcO-6z6IhcbnvGcF3St4rKAvDA",
+    "/go/v1/AaTI5GHE8D9xayABoAH1M4kfCd7lu3XBwnJYhjsZihbJ3svgV2xhlQU6kTZGxzJJIn3pqwnnhg_7fXvcEP0qAMDmR1VKIgZ4bWwHvj-zkcGVEXTFlNVR1XttwfHAiLOjt23g7TLEZ7kDtr_69dRWKa2cD5ZvboTDnu9ZeGbLFXPPLDcjt_mIpiNBJBMPlAm1ffpLr5jx6o-KhAC4zTorUBX9vNT2YItMvcIJHJtGlUjsPqcE"
+   ]
+  },
+  {
+   "query_id": "page__solar-subsidy-pm-surya-ghar",
+   "new_entrants": [
+    "jagranjosh.com/tools/pm-surya-ghar-yojana-calculator",
+    "myscheme.gov.in/hi/schemes/pmsgmb",
+    "myscheme.gov.in/schemes/pmsgmb",
+    "solarsavingshub.org/india/pm-surya-ghar"
+   ],
+   "dropouts": [
+    "pmsolar.org.in/en/pm-surya-ghar-yojana",
+    "solarcalculators.in/blog/pm-surya-ghar-high-rise-apartment-society-mdu-solar-subsidy-rules-2026.html",
+    "solarpanti.com/solar-subsidy",
+    "solarsquare.in/blog/pm-surya-ghar-2-0"
+   ]
+  },
+  {
+   "query_id": "gst-returns__6",
+   "new_entrants": [],
+   "dropouts": [
+    "aaaa.co.in/gst-consultant-delhi",
+    "gscca.co.in/gst-return-filing-services-in-delhi",
+    "gstconsultants.net/gst-return-filing-consultants-in-delhi",
+    "guptataxconsultants.in/",
+    "justdial.com/Delhi/GST-Return-Filing-Services/nct-11617810",
+    "kyatax.com/",
+    "legalntaxindia.com/service/gst-return-filing"
+   ]
+  },
+  {
+   "query_id": "epf-esic__ghaziabad",
+   "new_entrants": [
+    "/go/v1/AQddDITdqrlfayGcQAF-webE4pxHxnBehjqZWe77gIZEpoddch03o3cQdrw0RrN7Qq-RBWNePY0z3sxYieT0JE1AXqya6gVbzJzXOaqOhAHUhglAIK0HKkfB0h2pcDOTTZwH2EBOczHyzs2giqQR41XgeI4_acyaBOnOtj5yYN-YsB9CCaGcY3Kes8O9aQQfdb_K_f26lefSXFqznLNRurzpUxnYByxhSUTWBmx5egum-Y_sBlvPXhX37Q4",
+    "/go/v1/AQddDITdqrlfayGcQAF-webE4pxHxnBehjqZWe77gfp9FSbYrYSvOJcaaakAkERDdYM85mtmGVRuRV74wJ8KhtIcwbwGqzRFvU4PlOyd2mp-qUvfBHW3HEc0DZOPF-NDnus4XKjwYIei9_q52yFmwusMlDUMdUQNB3gdyby7-N-dgSqMbmEpYREiFjxTkl-GZ_S-aHVy8DIvqKfX_t-czr8nasW7CHxIza0L",
+    "/go/v1/AQddDITdqrlfayGcQAF-webE4pxHxnBehjqZWe77gvCgjCKVPAUIzEVqOzzeYVgLvfYFmOaOqMQ5rDo-RG-joQ0G2IZJMzEW5CGFG_AO3oxBFleWjQF0Z-wDooqxehhT1V-ZjhpSQhcoyF18FuUBNjmIOk4Hx6iL_v5h2f71ruWGfxH2bV6Lgt9_216WSOYBobC0767XgBJ9aR4zdVz7TaRxOD6rTrGTtNlQhcg4-eDsww0",
+    "/go/v1/AQddDITdqrlfayGcQAF-webE4pxHxnBehjqZWe77h1Y7nLvda0pnwhIqFgjaMVbk0anF1DlPX-DR5MJdp_BrSXE6dPzJhGebi5kQTmvp0cZ5vvfvacRhDpvW22Ki9bIjEwey3gM2H0jpNu6aFje7hqoCgvAiKisTnQ1eyoWfvjr0kXAikf7w5eoY608_JbMOSSRQQwZGtP_7RW2JcbMsAFRUrvOuOAOxPMesVw0",
+    "/go/v1/AQddDITdqrlfayGcQAF-webE4pxHxnBehjqZWe77hHWWtCg8yL-WvUbBRt1YNROQtZIsClJGymp1y-QYqEN7mkw3xi1AURXzTU6DBZ1-kINf9RgUYRydF0eMVBzDHs3EhoHRiVWnzW-HMp6PssTx-KkrEDPBdC2eNNW2Sttfbo4YAQLrpqZWoghJMYomcz8mJ1lOX1K9Nyl6fp8ZJMbGjcthT9OYAs9qRSMPgrd-EOEzIQA",
+    "/go/v1/AQddDITdqrlfayGcQAF-webE4pxHxnBehjqZWe77hUHBGItT1uqNA6RgG3TRyK6zBPpUdybGMt7HJo3kCud6mQmPD2MWs6td4By7IIfMPlzONnE94pEU4iOx0p-makVQxcErONSzjy5u3e9jNhrS3sD73Sv40a_oVzuqV0BIQmjFZwJt2Sd1IuRzR8cV3aOcaXnTB7SQjcIxQl9Y4a1C-glDkn4o3ViCBHynazTIFBcABQ",
+    "/go/v1/AQddDITdqrlfayGcQAF-webE4pxHxnBehjqZWe77hqJ0uzvm3PTJCWVMY01b0YanoV39ySy0dSjGp9GCidcKOPz7NxbOQbgCD2RjWjqSdDSRQM-kbPYDRknx9WQ6Q5zyiQQxIBhoyvHOxE4ZiR7prDb-8qJ-1f7v4thu3ZLHz575StusVdEAwDp7rpDTOYGEhBkM",
+    "/go/v1/AQddDITdqrlfayGcQAF-webE4pxHxnBehjqZWe77iGSXjdaom6NbXzr5NoJI0CsF06TOcdQ2GlA3YVjQRccXpGgTU3Y2twRYGRTAHgh3JMKZGohOxBgSIDgOX_ZsejOvIjUzzhjJcaRNZcfZJhRhufiSZgbQhakCaNlbXVxHX053uJpJWicdybhlawg",
+    "/go/v1/AQddDITdqrlfayGcQAF-webE4pxHxnBehjqZWe77ifNcCh5xAstWGn1ebQe-rnWRRP4dJKtDWvPDiwydPOaBiEFn7koUAKhvIsAAdO_bQ8kw26HSDcNSEX1UW_V4oX9OdFxCJfC1GgfkgCP_nT0iflujFUyfI7M2As17gUESxHSPM9r-JpqdL2Usj-9WRS8m5fqMZOHp1Nc_HhCHAA",
+    "/go/v1/AQddDITdqrlfayGcQAF-webE4pxHxnBehjqZWe77ivBGznTxzSWgUVpZc2_Lb15o_Ys5xeaEH87z61dihU_6CvpFgPfR9S7f2ruM1XEy6Zp0MgHs1hDogGS0usP_QhrB4dzLIx0vyObCxM-C_yE4PDBxI37zHNQyvM5zDMeZZsDQVrClv3wIYnU9xxLwQtY6o8wA"
+   ],
+   "dropouts": [
+    "/go/v1/AbrkuD2xFs_fayABKAEOqL4PxS8b31Qp4_VCwMlfgMbASHJ4lEIgOi_WEBBHIXPCKWsMDCDym64ugZefSxTHG3DVmreDOjSumZg4onW3bFMScIh14pweRd_G66mDyfo2wkoiOxSOClcMcygEo_W50N4DEvU8nAtuYwnEgEcJDq2M8cYcVOp7aF10pn_psWi-umTA5TrIcksEoF0XqQFNHYaYDOT-2e_nOCNbQ4w1fcDzmiyg86wrtUflEwA",
+    "/go/v1/AbrkuD2xFs_fayABKAEOqL4PxS8b31Qp4_VCwMlfgT7qEhIfWw7C1NKv2rb6BOITjMcwytuVy5DWdJ1co5Xqrcvy9us7RzMxE-ajPBLthTJEz3FxlxUGKO9j-M6D9vkqDSGkajd6g4cwaKHglOMYw__iTpu_3Z95O77KPaMx9jC7nBktdnotawwCzt0fw7jFxQ723mcG-9-IGDhQ96JWalawsbvWaACgo3QH",
+    "/go/v1/AbrkuD2xFs_fayABKAEOqL4PxS8b31Qp4_VCwMlfgvn3zSeGBiTDBzupyzHL2yeJ5dlD_bJ0oQ86oSnslWs_EGMdsDt7Ojd4s9eCZXmfPv4zHXm-XYmuqJNLbktNx3yC-yQ4zNF8klexcVge4e9c1XpyheSljtleU8uvBQWIAHPSNF3FBn1E3n3X_8N90T3bJ3dRCPF_5RrsymiA5z9TQgEC07ABW287on1tUNOPGC39lQk",
+    "dir.indiamart.com/ghaziabad/esic-consultant.html",
+    "epfwala.com/pf-consultant-in-ghaziabad",
+    "globalhrsolutions.in/services/esic-epf-registration-ghaziabad",
+    "justdial.com/Gaziabad/Epf-Registration-Consultants/nct-10393272",
+    "justdial.com/Ghaziabad/Provident-Fund-Registration-Consultants/nct-12376203",
+    "legalhubindia.com/pf-esi-consultant-in-ghaziabad",
+    "namanconsultant.com/"
+   ]
+  },
+  {
+   "query_id": "trademark__patna",
+   "new_entrants": [
+    "indiafilings.com/trademark-registration/patna",
+    "justdial.com/Patna/International-Trademark-Registration-Consultants-in-Patna-High-Court/nct-11380744",
+    "legalraasta.com/trademark-registration-patna",
+    "registerease.in/services/trademark-registration/patna"
+   ],
+   "dropouts": [
+    "bihartaxconsultant.com/trademark-registration-in-patna",
+    "iptrademarkclinic.com/",
+    "patnaconsultant.com/patna/trademark-registration-patna-bihar",
+    "patnaconsultant.com/trademark-registration-in-patna"
+   ]
+  },
+  {
+   "query_id": "page__land-conversion-clu-consultant",
+   "new_entrants": [
+    "apple.com/",
+    "fastercapital.com/content/Land-conversion--How-to-Convert-Your-Land-and-Change-Its-Use.html",
+    "lawwiselab.org/what-is-land-conversion-how-is-it-regulated",
+    "magicbricks.com/blog/change-of-land-use-certificate-clu/140699.html"
+   ],
+   "dropouts": [
+    "jsr-associate.com/",
+    "jsr-associate.com/clu.html",
+    "schwabe.com/service/land-use",
+    "skdconsultant.com/change-of-land-use-clu"
+   ]
+  },
+  {
+   "query_id": "fssai__faridabad",
+   "query": "FSSAI licence consultant Faridabad",
+   "from": null,
+   "to": 7
+  },
+  {
+   "query_id": "fssai__faridabad",
+   "new_entrants": [
+    "justdial.com/Faridabad/Fssai-Consultants-in-Faridabad-Sector-39/nct-11240404",
+    "udyoggrowth.com/fssai-license-faridabad"
+   ],
+   "dropouts": [
+    "dir.indiamart.com/faridabad/fssai-registration-service.html",
+    "fssailicenseindia.org/faridabad"
+   ]
+  },
+  {
+   "query_id": "pmfme__ghaziabad",
+   "query": "PMFME subsidy consultant Ghaziabad",
+   "from": 4,
+   "to": 6
+  },
+  {
+   "query_id": "epf-esic__patna",
+   "new_entrants": [],
+   "dropouts": [
+    "indiafilings.com/esi-registration/patna",
+    "justdial.com/Patna/PF-Registration-Consultants/nct-12376203",
+    "legalhubindia.com/pf-esi-consultant-in-patna",
+    "patnaconsultant.com/patna/esic-registration-patna-bihar",
+    "pfesiconsultancy.com/pf-consultant-patna",
+    "yourlawplace.com/pf-and-esi-registration-patna.php",
+    "yourskart.in/EPF-ESIC-registration-patna"
+   ]
+  },
+  {
+   "query_id": "public-ltd__1",
+   "new_entrants": [],
+   "dropouts": [
+    "/go/v1/Ad3_3v2aLVe9ax6hmAFMGIRXdsoZ-csOCw-XVCxTg0ocD1YNL87dvxjEbGWexKRP-JAn0Xe7SGMVIr-9KOdJzAgtBWSc0IolIWzgdGwZWMV7S1nRvpLIh4XiWVJwP0rFqqjeOlQb4DjWX_6fO1LZ-loh3hbrQb_mCpSFXMRAquFIR1RP3UG2T5A-Zd4RyV0pgPikedxexZu7TiMG3owm7w2NjgqMUe74ptxTGE0sgJVPUAM",
+    "/go/v1/Ad3_3v2aLVe9ax6hmAFMGIRXdsoZ-csOCw-XVCxTgHvae9Msgsw1dntsafxSYK-m8M6e2l8VRvZ7KdjLDKYgezADYmYjg11pDaU_uzOrfG80ptev0Kek_D-LAYwqz3yth0dDBm9fxWUAZT8o2myqHpooXB6SlrjiIyGNM1FiFM6kZsz1UbRLOsRYFaYocFtSvWb-q0xH5eihQa8NjJInQZb57tH0GfWnfdGGsDc69cyxtMwY4cBenf8iUdf0Q6DDd0akY3jICfGQYXVAZp8eWD1KvXEH",
+    "/go/v1/Ad3_3v2aLVe9ax6hmAFMGIRXdsoZ-csOCw-XVCxTgt5lN1RHIPO5lBOTdVLskyCr79RS2qlBbWIFKDe8iaGyGA1qHhsVtk-oNJPTI0P29cUVrFXP1rJUOXYVlM5EekhmRHVYLEltsjgquSgVaIZJ41dr-8IFSvzN1TmWn-zOT_x6U-UUOQEpqexOMuevfaduQNxjHaxXxUZZBhYTsa8YD6U0fnlcv_stIUF_-Al_2_6jflWS0BIamJ_wYGbPCT5FR4IVaHrZFmfex6KaHnNquFapRhk5E1Y2kYwnsDsN",
+    "corpbiz.io/public-limited-company-registration",
+    "corpseed.com/service/public-limited-company-registration",
+    "indiafilings.com/public-limited-company/public-limited-company-registration-guide",
+    "professionalutilities.com/public-limited-company-registration.php",
+    "psrcompliance.com/public-limited-company-registration",
+    "registerkaro.in/public-limited-company-registration",
+    "taxlegit.com/public-limited-company-registration"
+   ]
+  },
+  {
+   "query_id": "page__gstat-appeal",
+   "new_entrants": [],
+   "dropouts": [
+    "efiling.gstat.gov.in/",
+    "efiling.gstat.gov.in/helpInner.drt",
+    "en.wikipedia.org/wiki/The_Great_Appeal",
+    "gst.lkslaw.com/appeal-filing-guidelines",
+    "gstat.gov.in/",
+    "gstat.gov.in/case-status",
+    "taxguru.in/goods-and-service-tax/gst-appellate-tribunal-gstat-procedure-rules-2025-practical-guide.html",
+    "taxguru.in/goods-and-service-tax/gstat-forms-complete-guide-templates-case-scenarios.html"
+   ]
+  },
+  {
+   "query_id": "strike-off__2",
+   "new_entrants": [],
+   "dropouts": [
+    "d78ydx8s015io.cloudfront.net/104010000000098076/166927_24.pdf?fm=pdf",
+    "filingbase.in/llp-strike-off-form-24",
+    "indiafilings.com/learn/llp-form-24-easily-close-a-llp",
+    "industax.com/services/business-changes/llp-closure-form-24",
+    "llpconsultant.com/resources/forms/application-to-strike-off-close-an-llp",
+    "mcafiling.com/application-for-striking-off-closure-form-24",
+    "patronaccounting.com/llp-strike-off-form-24"
+   ]
+  },
+  {
+   "query_id": "iec__noida",
+   "new_entrants": [],
+   "dropouts": [
+    "exportconsultant.in/top-import-export-consultant-in-noida",
+    "industax.com/import-export-code-registration-consultant-in-noida",
+    "justdial.com/Noida/Export-Code-Consultants/nct-11157025",
+    "justdial.com/Noida/Import-Export-Code-Number-Consultants/nct-12154746",
+    "napmeridian.com/import-export-consultant/noida",
+    "registerease.in/services/import-export-code/noida",
+    "tradeindia.com/noida/export-import-consultants-city-209017.html"
+   ]
+  },
+  {
+   "query_id": "pmfme__gurugram",
+   "query": "PMFME subsidy consultant Gurugram",
+   "from": 3,
+   "to": null
+  },
+  {
+   "query_id": "pmfme__gurugram",
+   "new_entrants": [],
+   "dropouts": [
+    "aglobalconsulting.com/scheme-pmfme",
+    "infigo.co.in/gurgaon-gurugram/services/government-subsidies",
+    "justdial.com/Gurgaon/PMFME-Consultants/nct-16284915",
+    "keyurfoodprocessingandfinance.com/",
+    "pmfme.mofpi.gov.in/",
+    "pmfme.satyasupport.co.in/",
+    "udyoggrowth.com/pmfme-subsidy-consultant"
+   ]
+  },
+  {
+   "query_id": "udyam__patna",
+   "new_entrants": [
+    "anishaassociates.com/services/udyam-msme-registration",
+    "patnaconsultant.com/udyam-registration-in-patna",
+    "registerease.in/services/msme-udyam-registration/patna",
+    "saketco.in/msme-registration-patna",
+    "webonlineca.com/page/udyam-aadhaar-msme/bihar/patna",
+    "yourskart.in/msme-udyam-registration-patna",
+    "zerocorporates.com/udyam-msme-registration/patna"
+   ],
+   "dropouts": [
+    "india.com/sports/cricket/ind-vs-wi-2026-1st-odi-virat-kohli-ruturaj-gaikwad-share-special-moment-during-team-indias-training-session-8529995",
+    "india.com/sports/cricket/ind-vs-wi-2026-4th-t20-abhishek-sharma-breaks-suryakumar-yadav-world-record-becomes-batter-with-most-t20i-sixes-in-a-calendar-year-8536214",
+    "india.com/sports/cricket/ind-vs-wi-2026-live-streaming-info-2nd-t20i-match-at-jsca-international-stadium-complex-ranchi-9-oct-when-where-how-to-watch-india-vs-west-indies-live-score-tv-telecast-online-8534258",
+    "india.com/sports/cricket/ind-vs-wi-2026-t20-asian-games-gold-medallist-begin-five-match-series-in-lucknow-full-squads-schedule-tv-timings-live-streaming-details-8532887",
+    "india.com/sports/cricket/ind-vs-wi-2026-weather-updates-1st-t20i-match-6-oct-india-vs-west-indies-match-pitch-reports-ekana-stadium-lucknow-weather-forecast-8533271",
+    "india.com/sports/cricket/ind-vs-wi-live-streaming-details-when-and-where-to-watch-india-vs-west-indies-clash-8530494",
+    "india.com/sports/cricket/india-vs-west-indies-2026-live-score-1st-odi-match-27-sept-ind-vs-wi-squad-players-list-shubman-gill-shai-hope-rohit-sharma-virat-kohli-greenfields-international-stadium-thiruvananthapuram-8530506",
+    "india.com/sports/cricket/india-vs-west-indies-2026-live-score-1st-t20i-match-6-oct-ind-vs-wi-squad-players-list-shreyas-iyer-shai-hope-sanju-samson-ekana-stadium-lucknow-8533416",
+    "india.com/sports/cricket/india-vs-west-indies-2026-live-score-2nd-odi-match-30-sept-ind-vs-wi-squad-players-list-shubman-gill-shai-hope-rohit-sharma-virat-kohli-barsapara-cricket-stadium-guwahati-8531517",
+    "india.com/sports/cricket/india-vs-west-indies-2026-live-score-3rd-odi-match-3-oct-ind-vs-wi-squad-players-list-shubman-gill-shai-hope-rohit-sharma-virat-kohli-pca-international-stadium-new-chandigarh-8532377"
+   ]
+  },
+  {
+   "query_id": "annual-roc__7",
+   "new_entrants": [],
+   "dropouts": [
+    "complianceforindia.com/Annual-Filing",
+    "cssunnygupta.com/service/roc-annual-filing/delhi",
+    "legalxindia.com/delhi-ncr/annual-roc-filing-in-delhi-ncr",
+    "mrgassociates.com/mca-roc-compliance.html",
+    "nbassociates.net/roc-annual-filing-consultant-india",
+    "nischaypartners.in/company-compliances-consultant-delhi",
+    "taxfiniti.com/roc-filing"
+   ]
+  },
+  {
+   "query_id": "company-registration__ghaziabad",
+   "new_entrants": [
+    "incorpx.io/private-limited-company-registration-for-consultants-in-ghaziabad",
+    "indiafilings.com/company-registration/ghaziabad",
+    "justdial.com/Ghaziabad/Company-Formation-Consultants/nct-10891268",
+    "registerkaro.in/private-limited-company-registration-in-ghaziabad",
+    "startupadvisory.in/company-registration-ghaziabad.htm"
+   ],
+   "dropouts": [
+    "/go/v1/AcTeMPvATMJkax6hmAFwbd9iIjRM6O3e5wzWLC9eg6YiF2s-lMrJqSx-FrqWNEXg8CPqn0mgD2-24yq70fuN_b0pJzhZxNeq8Qmur-q7KHAwbjDnTc7OqaTltC25i3_shs4rPm_dqfVPp5jcaKjzmwVBsQDHIrbTzekOBgH1szeRQb6uyGM36UQVLEikwbYv0ka_zbFfAeFcve1x4Msf1TH_nutv6wuqzPQsgPDmXLuMmL0UCQ",
+    "/go/v1/AcTeMPvATMJkax6hmAFwbd9iIjRM6O3e5wzWLC9egKQeBM3x9APwJgVaiX6JCoTgi9a2RDxzPlg2-poAFYgw8Lwh_0xVw95x8zZqow1-hJ5yWo-klPUP4rn5yjLmrfWnJ40Wf_DiiK5-OsiLAbLFssvFRcCpNJ1wRRbUsVP2mPM6gKQ-vWnrpyD962Bi-cn25JwAtdxvX2mbtHIUr57SdDUMg7oQMsiQhSSlWf2N1h11Sugw1hlL4mf3Aw",
+    "/go/v1/AcTeMPvATMJkax6hmAFwbd9iIjRM6O3e5wzWLC9egVFieynlYobbf9-F3_1MjYsi3IHd8EWDTndLscTRgO7FTv9CImABe1ogSb9uVpTffbClXRGu3aY_xIuzIkcZNeiWHhLbaGmusND2vdiUBdz7LeXnFFKGrG6tsKdrgzzJcFW6bQOwb3DEILg1KlhZLjf6Imq2ULvNO4fZhHlpwLiKLCtLft8ptB3ne5x0BreLOMAyPd5Fam-dWYsUQ-ilQY6rodQJ",
+    "cadeoassociates.com/company-registration-in-ghaziabad",
+    "dir.indiamart.com/ghaziabad/company-registration-consultant.html",
+    "ghaziabadstartups.com/",
+    "indiamart.com/proddetail/company-registration-consultant-20320692012.html",
+    "justdial.com/Ghaziabad/Registration-Consultants/nct-10572737"
+   ]
+  },
+  {
+   "query_id": "page__asmt-10-reply",
+   "new_entrants": [],
+   "dropouts": [
+    "clawlaw.in/blog/gst-asmt-10-scrutiny-notice-how-to-respond-2026",
+    "customsai.in/gstnotice/asmt-10-reply",
+    "gstreplyai.com/asmt-10-reply",
+    "legalsuvidha.com/blog/gst-scrutiny-notice-and-reply",
+    "rnegi.com/asmt-10-notice-reply-format-with-sample-and-explanation",
+    "subsidysetu.com/blog/asmt-10-notice-reply-gst",
+    "taxguru.in/goods-and-service-tax/form-gst-asmt-10-meaning-procedure-reply-section-61-of-cgst-act.html"
+   ]
+  },
+  {
+   "query_id": "page__pollution-noc-patna-bihar",
+   "new_entrants": [
+    "bpsc.guru/air-pollution-in-bihar-aqi-patna-hajipur-ncap",
+    "bspcb.bihar.gov.in/notic.html",
+    "forestsclearance.nic.in/DownloadPdfFile.aspx?FileName=0_0_8112122512121PollutionNOC.pdf&FilePath=../writereaddata/Addinfo/"
+   ],
+   "dropouts": [
+    "agileregulatory.com/service/bihar-state-pollution-control-board",
+    "bspcb.bihar.gov.in/Guideline-1.pdf",
+    "enterclimate.com/bihar-state-pollution-control-board-bspcb"
+   ]
+  },
+  {
+   "query_id": "gst-returns__1",
+   "new_entrants": [
+    "finin2min.com/articles/gst-return-filing-guide.html",
+    "smfgindiacredit.com/knowledge-center/how-to-file-gst-returns-online.aspx",
+    "taxaj.com/learn/gst-return-filing-due-dates"
+   ],
+   "dropouts": [
+    "gst.gov.in/download/returns",
+    "indiafilings.com/gst/how-to-file-gst-returns-online",
+    "services.gst.gov.in/services/newlogin"
+   ]
+  },
+  {
+   "query_id": "gst-audit__2",
+   "new_entrants": [
+    "taxgarden.in/blog/gst-scrutiny-notice-reply",
+    "taxguru.in/goods-and-service-tax/gst-scrutiny-notice-section-61-12-key-discrepancies-reply-strategy-escalation-timing.html",
+    "taxguru.in/goods-and-service-tax/respond-gst-notices-practical-guide-taxpayers.html"
+   ],
+   "dropouts": [
+    "charteredhelp.com/gst-notice-reply",
+    "filingsuvidha.com/blogs/news/gst-assessment-notice-response-guide",
+    "ltcglobaltax.com/how-to-reply-gst-notice.html"
+   ]
+  },
+  {
+   "query_id": "gem__patna",
+   "new_entrants": [],
+   "dropouts": [
+    "bidz365.com/gem-portal-consultant-service-provider-in-patna",
+    "gemtenderservice.com/gem-consultant-patna",
+    "globaldeshconnect.in/",
+    "justdial.com/Patna/Gem-Consultants/nct-12070033",
+    "legalpapersindia.com/patna/gem-registration",
+    "nivixindia.com/gem-registration-patna",
+    "tender18.com/gem-consultant-registration-services/patna"
+   ]
+  },
+  {
+   "query_id": "page__regulatory-affairs-departmental-representation",
+   "new_entrants": [
+    "/go/v1/AWcib_WOQw7YayGeXAGuVZbMr5LvEFXYjaGGWkg_g0IhTRj0BkbE5o2PXi5fcnhMTZUMqXCzfz5HnpMviIG0APkw373hg1zWYfhGMb6bINujfZKP0hu0em8lMKmxbaHMWvcrJ_KFDlcaPu89_KGIGmONJy4MhNmOI7z1-FaElv7HZvKHSNGybBHinqLZqI6BXAgSav2oOwG8iQgkw_kshm_19o1UFfQ-bqSVuA_KDQ",
+    "/go/v1/AWcib_WOQw7YayGeXAGuVZbMr5LvEFXYjaGGWkg_gKy6eMB-alVi0KbRyEjBztW8UoUMNMxHSR8KOXy2o7l5sR780bfSi6qU9U_vECZXJR4XEzBx_igdKEXyMhIL_pvOoDWF_JtTEYmPX6KXKHPSgwU0Ofk3hetBzdUWF5U9bdY2nJH08-XDjqukI0eQ8uMJfSvE-QyXEjT0qZp6uCw2wQCKAFwJjdqCZqZAQU_ElpRmanRryT9yPJtPCw",
+    "/go/v1/AWcib_WOQw7YayGeXAGuVZbMr5LvEFXYjaGGWkg_gfkUeEN9OHhBMYK26o3wVODWHTmki29MdIGFzYv0HgVpXlZZvNUePFXbv9zgb9OZwpEdWfHcfEVH7sydQ3kmwYGa2-kLJ4JpCn9zmFdDKfT8Cl9Vk9svWoYl4YMU1UKRSFPlhIESG9vPpfRADX-uo6h5ah3IwPiJePZNtJgZ0IHKtuHHhBKgfH_X_Y_iKUVgn-spjdbymwg",
+    "/go/v1/AWcib_WOQw7YayGeXAGuVZbMr5LvEFXYjaGGWkg_gjXil9gBsUSHsILi4b8EJx4n-GvPjKA0IKTZ8Ep9q-7ehpDiIvIxGmsepjvfJmETIhQJfbF3jmFGjnHArTITvnLhXkjeB7qgYE2HrvfxikrCOqN5ate9uuvx1J8w9mZcUsJNgDHPu95JcBRgOHtz5eH2au-6V9exf4lb8o4bRT5IX71bWEczvHMskkc4FNA_W0SIAb2fKiS3M_IrBg",
+    "/go/v1/AWcib_WOQw7YayGeXAGuVZbMr5LvEFXYjaGGWkg_h-3Pfhlx7o8dNUQNw5-Mdnss4NS2KqKi9x-_aKgE0wvGWGvVcPL57VvQ2ei3HJ7FbpWjuVLXUKLL0qCF42V-ZVnRX-m5aiggWhY_6JJZ4mvJHmVT29FISp33yJujx40q_vfVEkduLoLOHSdHZmI20T0sJnRGkD-_jeq4ga3bOXMSHncC",
+    "/go/v1/AWcib_WOQw7YayGeXAGuVZbMr5LvEFXYjaGGWkg_hKBsBKQFtpOmFNGds6i2jA-dLWfbHf-z9AUYCzO2SHP-YXAK_DEaXoL2VjlzYb7FtQj-gzTRSGzQXFtejKm86vbollhlTqoG7H_HdX8eHXCyA_fdmp0MNKJB__vz8hYVVKf6RjusrdN-4SjgB-y74eGMGHG64KVyOEOm1JeP4jgVNrIxAmgVI47YmLl1AjQg6pdb4eUQrK9GPLucczOBCugReFueDA",
+    "/go/v1/AWcib_WOQw7YayGeXAGuVZbMr5LvEFXYjaGGWkg_ha8UbLP-23wYkI1uf5-UTn0bqi_n5RsKE7NRa7pCBy11_6nCntIwKKEjcQPV6z-o7RyROr705FTXYcYo_aeJmIqSK_Avx_6mRntmABRjo_Zx-c3FSzxma1TxyWRexn8_O-8blw8VTbMNUrz7OFM4LSCUD5msYejbxRwOFh8qCOs6QnPFXfmeGP-iGOfW9o9DEzbJq37kqqbccUHKDUcabs9-DoWY13lnU4YB",
+    "/go/v1/AWcib_WOQw7YayGeXAGuVZbMr5LvEFXYjaGGWkg_hgQ44Artl7a4uLP8XuKJqvGLbKPD21_uee8LpBYm-e9eAxiM_fZy4U_ko6q5GRR-JmQtTW7Sv7edjY1cH9EpO38Gjjn7MlKZFp6GcAdNMtHdFnyz9Ekn76aSH8yYf6PUZ8Q5SZjW3ZnOzXD1ZBCKjCvPnPap5ALlFaoBvrOkhHBfB37Yp5ioHMXULYRP5AmkJJW6VPXiVhBtTERNzWGP3qcS_VAlmAPZ32Qy-1maKJwD",
+    "/go/v1/AWcib_WOQw7YayGeXAGuVZbMr5LvEFXYjaGGWkg_iB3XOjqylI95kbUgH0J2LZkwaWXbaBQ2tn0SIGHIAcs34vZIVUm3SHtt3z_hVT3ruwHGoRYx4VvbfsvuSJHOg3MFzVoWQW6JVlcoAcAdYfAV_25Uw0EtFPXyMay3dtMQUefgT1p4XsZuAY0kSnhlqQvkk1DJuxFT6oneSWDqSnwjUnqAYxJpGUz_pwsRD3fSBA"
+   ],
+   "dropouts": [
+    "indeed.com/q-Regulatory-Affairs-Consultant-jobs.html",
+    "indeed.com/q-Regulatory-Affairs-Consultant-l-Chicago,-IL-jobs.html",
+    "jobs.mgaaonline.com/career/regulatory-affairs-consultant-ra-consultant",
+    "jobs.parexel.com/en/regulatory-affairs-consultant-qualifications",
+    "jobs.parexel.com/en/what-does-a-Regulatory-Affairs-Consultant-do",
+    "linkedin.com/jobs/regulatory-affairs-consultant-jobs",
+    "linkedin.com/jobs/regulatory-affairs-consultant-jobs-chicago-il"
+   ]
+  },
+  {
+   "query_id": "agreements__5",
+   "new_entrants": [],
+   "dropouts": [
+    "aaptaxlaw.com/Legal-Formats/Lease-Agreement-format-for-Residential-House-Office-Lease-Deed-Rent-Agreement-Format-Residential-Accommodation.html",
+    "ashrayliving.com/lease-agreement-in-india",
+    "enterslice.com/learning/lease-agreement",
+    "indiafilings.com/learn/rental-agreement-format",
+    "nobroker.in/lease-agreement/guides/what-is-a-lease-agreement",
+    "nobroker.in/rental-agreement",
+    "rentagreementgenerator.com/in"
+   ]
+  },
+  {
+   "query_id": "company-registration__gurugram",
+   "new_entrants": [
+    "corporatewalla.com/gurugram/private-limited-company-registration",
+    "filingbase.in/startup/company-registration-in-gurugram",
+    "incorpx.io/company-registration-in-gurugram",
+    "taxaj.com/private-limited-company-registration-in-gurugram"
+   ],
+   "dropouts": [
+    "bizsetups.com/company-registration-in-gurugram",
+    "icplegal.com/local-page/company-registration-consultant-in-gurugram",
+    "legal24by7.com/company-registration/gurugram",
+    "mcafiling.in/location/gurugram"
+   ]
+  },
+  {
+   "query_id": "gst-audit__3",
+   "new_entrants": [
+    "blog.taxrobo.in/gst-investigation-by-dggi",
+    "taxguru.in/goods-and-service-tax/diggi-guidelines-gst-investigations-summons.html"
+   ],
+   "dropouts": [
+    "blog.taxrobo.in/reply-to-dggi-summons",
+    "marshalattorneysandcounsels.com/guide.php?s=gst-dggi-summons"
+   ]
+  },
+  {
+   "query_id": "dpdp__1",
+   "new_entrants": [],
+   "dropouts": [
+    "au.finance.yahoo.com/quote/NVDA",
+    "finance.yahoo.com/quote/NVDA/chart?fr=sycsrp_catchall",
+    "finance.yahoo.com/quote/NVDA/news?fr=sycsrp_catchall",
+    "fool.com/investing/2026/12/02/this-will-be-nvidias-stock-price-2030-wall-street",
+    "fool.com/investing/2026/12/09/heres-how-much-nvidia-stock-will-be-worth-by-the-end-of-2027-according-to-wall-street-analysts",
+    "investor.nvidia.com/stock-info/stock-quote-and-chart/default.aspx",
+    "marketwatch.com/investing/stock/nvda",
+    "stockanalysis.com/stocks/nvda",
+    "stockanalysis.com/stocks/nvda/forecast",
+    "tradingview.com/symbols/NASDAQ-NVDA"
+   ]
+  },
+  {
+   "query_id": "page__fssai-license-by-business-type",
+   "new_entrants": [
+    "incorpx.io/blog/fssai-license-registration-types-cost",
+    "incorpx.io/blog/fssai-license-types-basic-vs-state-vs-central",
+    "indiafilings.com/fssai/license-types",
+    "indiafilings.com/learn/food-license"
+   ],
+   "dropouts": [
+    "complianto.in/post/fssai-licence-types",
+    "fssai.gov.in/cms/licensing.php",
+    "tallysolutions.com/business-guides/fssai-licence-requirements-for-manufacturers-restaurants-traders-e-commerce-more",
+    "taxclue.in/fssai-by-business-type"
+   ]
+  },
+  {
+   "query_id": "page__gem-registration-fees-documents",
+   "query": "GeM Fees & Documents",
+   "from": 6,
+   "to": null
+  },
+  {
+   "query_id": "page__gem-registration-fees-documents",
+   "new_entrants": [
+    "govttenderhub.com/blog/gem-registration",
+    "professionalutilities.com/gem-registration.php",
+    "smfgindiacredit.com/knowledge-center/gem-registration-in-india.aspx"
+   ],
+   "dropouts": [
+    "gem.gov.in/",
+    "leegal.org/gem-documents-and-fees",
+    "udyoggrowth.com/gem-registration-fees-documents"
+   ]
+  },
+  {
+   "query_id": "gst-returns__9",
+   "new_entrants": [
+    "indiafilings.com/gst-and-itr-filing/patna",
+    "taxgensolutions.com/gst-return/patna",
+    "taxvio.in/state/bihar/gst-services/patna-city",
+    "webonlineca.com/page/gst-return/bihar/patna"
+   ],
+   "dropouts": [
+    "industax.com/locations/bihar/patna/gst/gst-filing",
+    "taxclue.in/gst-return-filing-in-patna",
+    "taxvio.in/state/bihar/gst-services/patna",
+    "veefiling.com/gst-return-filing-regular/patna"
+   ]
+  },
+  {
+   "query_id": "dpdp__5",
+   "new_entrants": [
+    "abym.in/blog/best-dpdp-consultants-in-india-for-dpdp-compliance",
+    "dcomply.in/",
+    "dpdpconsultancy.in/",
+    "dpdpconsultants.com/",
+    "dpdpconsulting.in/",
+    "tcsa.in/resources/top-dpdp-consultants-india",
+    "tcsa.in/services/consulting/dpdp-compliance-india"
+   ],
+   "dropouts": [
+    "/go/v1/AYJuZOvbpf60ax1hrAHYfVicIhzaBOnA7eyGlJz9g2coTxKI-ArwWjojhHrhLOVzl3qgcYIdnPBl0-6qcEFJzJdH5ocRRmG4qTfkdv9k67_frFGvEF-aO7yPn3nEKVxOXrFVa-iK-tXBUHDA_KMpmlCEwkh70XU-ws-oOaHBE2V507WDl2SZrVGZdBflLCFQbMuVlBqlerDZjEsrtpEkqyvmKZsH",
+    "/go/v1/AYJuZOvbpf60ax1hrAHYfVicIhzaBOnA7eyGlJz9gPTfVTEthPe3A2LNnQv8Qf9nR8AN0NdcO98UN4_7kyK395RFiEPdDhKXUiI4VTzvLUntqTKnVPuyTCpDu04q8PTVkChDmlKNovc8lfQsM_fRBLezR8A4-Cx31vQF1sauCspg0FY5Oi0NoGwH-KxwXCK4YZEC",
+    "/go/v1/AYJuZOvbpf60ax1hrAHYfVicIhzaBOnA7eyGlJz9gdCvVreL8GFjaozPXRwsqXdHTmrIdCuFb5qTRa5zC3ky3nxtkxT6Ci8OnczqgDGUsShx8cygoBS-AGyeIzL-0P9oJMH2AZWve2g-WgLZnzQgdgHK_HgQxhMBSmhdyb-sdaUdO0NpAhdWaW1a1Ayc3Q70hSw6gdxvmS0woT_mrwMWLvbPqjsfjx4gxIwK71BvSQM",
+    "/go/v1/AYJuZOvbpf60ax1hrAHYfVicIhzaBOnA7eyGlJz9gtgwGB20tpw7Pmf5-VSJpdIh8opx6UsSAthp8wertWrOiN5ndYYNW7kLwQWk2TwIBdcPSd8-T4fd-4Q8duy-v1imChTxelS2Kt74IBTUBdrXP1dK2DtN9D1ynV3X3hN305tJMadfebJuby5CRetIiXTtCg",
+    "/go/v1/AYJuZOvbpf60ax1hrAHYfVicIhzaBOnA7eyGlJz9hEv47cUjbskNKz9338fRtutwGzIFkWZBeIITu8WQ1_FBFsxHfXj9tVHMPkMiVwFqCdhop6D3nQWIh4ibQOicxZvrP0I4I5DqDovNv19Tkzv71O0BVQmgqAJqB9JRwbwNTXtFtNsTajX123-yvdn_YkyDdRATsdVcD7XeS7s7puyMPI6-Rtdjr4KhnfqexhI6hOXhmpI6SHsSLiT2xLviWx3JuphkA_F1EmM7cGUYyzNyXzC6Ls94flzmNjoVgrOc4NxSIxpxjYJ5jDmrxRXN6Tg6aiwp57lTYKtCJOsoMsNUecQshzHXLzfZqtpH3Q5tvZ3_QIFWzNcYCHXX7nnnluLLEQo",
+    "/go/v1/AYJuZOvbpf60ax1hrAHYfVicIhzaBOnA7eyGlJz9hVelYWm586azJNu6MiAM1gTYJSEypTApfOgKE9f1Mugk81t5_YASoX9GPMQ65qVtRMczB3S8rKx6R_Eoe93yIJjBotU7FDhOuFSbnsGXzEV8Od4wMuXflx8PvfHiEu717g6a9aVnSAZSNRZYyyTIk3h0Ch6GG8njhc3r_NNI2nTsqt0I",
+    "/go/v1/AYJuZOvbpf60ax1hrAHYfVicIhzaBOnA7eyGlJz9hos4CJ6267bd_xZd-Z5NNan9d0xj1RVyvfSOgw8v6q_7ECDLk-xXFTlLo6JEZYWLZ4o7uPkwfPUkVJSKvR5g54_ELC3qn0fFifcqJbG4pn0Poh85f6NNspL0wWGEFEUfMuTQk7cT5iWLIIjhoprgl8CaJpYNVMWoLnj27nleBGfJaqCh6EcPHFkvpzGX01yUlgw",
+    "/go/v1/AYJuZOvbpf60ax1hrAHYfVicIhzaBOnA7eyGlJz9hwEi8HJNBF2j3LcHTEwjmoE82s_geUHWZxhGeb_mGO9ALupyCc-3L_0nMykvBf3LIpC-nHsY7iuB0_yYLB5VMA-xOKpHP9bbFMuNWLW9hok2bF28rJj8cLyaCNvrgQK1xwEPA5odsoDlqakUGkDz29Am3tPilCXHjoYkPtTzuJ-T0SFTcEooedpzaZQG",
+    "/go/v1/AYJuZOvbpf60ax1hrAHYfVicIhzaBOnA7eyGlJz9iHyI_61rHiv7f3YkcnqgGOY5iSYFJvl5pj4pB35MBND7dL2pVZPyUdSI_7_xuR6vC_jwjb4kxjVI93VCB5u-tKFEYvd3xgtSTqCDTC6Tb2G1cZdNbUJtQI9F4rZqdNIg5P0tGFdCHabu5bqdOr_5VJMzm5EJhwo",
+    "/go/v1/AYJuZOvbpf60ax1hrAHYfVicIhzaBOnA7eyGlJz9iSnVbyoLfZz8d2-m8MB27YlyIa6mmihgAvwAEYGLGe-oyoiVJR12b1J54LmUXhOrUQyquwuPBJ3d1-XhAPkVCeroAnnwvv3XbwVvLoLAxYPKmtwHDsyLLZGHXM413qkmhl3cwx9lKljL0IIJIOO4DyAdC-60i-rTulrkvpKHb1_jjrFWiwvreY4iZC4Or7_8_2cHbWLyFuiCJtEmELEwPWGgjrK0t8YvDw"
+   ]
+  },
+  {
+   "query_id": "annual-roc__6",
+   "new_entrants": [
+    "taxaj.com/learn/llp-form-8-due-date-30-october-2026",
+    "taxgarden.in/blog/llp-annual-compliance-form-11-form-8-due-dates-2026"
+   ],
+   "dropouts": [
+    "csrushil.com/blog/llp-annual-filing-form8-form11",
+    "llpconsultant.com/llp-compliance-calendar"
+   ]
+  },
+  {
+   "query_id": "page__bihar-gst-consultant",
+   "new_entrants": [],
+   "dropouts": [
+    "bihartaxconsultant.com/",
+    "bihartaxconsultant.com/category/gst-consultant",
+    "chandangst.com/",
+    "disytax.com/gst-consultant-bihar",
+    "disytax.com/tax-consultant-bihar",
+    "gst.bihar.in/",
+    "gst.bihar.in/gst-consultant-in-patna"
+   ]
+  },
+  {
+   "query_id": "gst-returns__8",
+   "new_entrants": [
+    "gstnumber.com/gst-return-filing-in-gurugram",
+    "incorpx.io/gst-return-filing-in-gurugram",
+    "industax.com/locations/haryana/gurugram/gst/gst-filing",
+    "ntaxsolution.com/locations/gurugram/gst-filing",
+    "patronaccounting.com/gst-returns/gurugram",
+    "taxvio.in/state/haryana/gst-services/gurugram",
+    "veefiling.com/gst-return-filing-regular/gurugram"
+   ],
+   "dropouts": [
+    "/go/v1/AeVXWrzK577iayABKAHoIZv0WchGT1_JVgOWB2Dhg2ocrFuAqJC7LT21dIHMp2cC03Z3gW2i3_InqKJEK1YYuMob8JWjR8Q5ijVgKQ-iS9slrjevc24uTvSpXU0QCftEpNd-c4EozcDoP_7wwoRjtdo-eFGIi0WNErYtT_9dYfVLfiGRSPtuf7z9ecS9LsTlZXgS0dRmbMUXdjomwpZ2JP99gwqwBw",
+    "/go/v1/AeVXWrzK577iayABKAHoIZv0WchGT1_JVgOWB2DhgGH3ec0GNWX2rSRiw5_U-bltL84iO7IM5TajJMBveYj1Of927SCAn6feqqvLJfyeFmAdI9Ps9qx1GnNzoWABAwkaTY0bvc7axdh9OjjGQcdtwTz8ER3cKLD0TgTjgk49yILODNByVXd9LEgRt4OyJUbKgbjqj68kPH_YzsBuK0AHXlyd66aD_A7Svu-SYYm5z_CdBQ",
+    "/go/v1/AeVXWrzK577iayABKAHoIZv0WchGT1_JVgOWB2DhgWxNQ5TJ_QsMCWqmp_Mbc92De9TMi30oXr-KX6dCP41c9pGBsnG0KakcEc8B49fbL2ArX4pqTEutPO2CLwtLuCdIdy8Qh1emu9lQl9RZTZzyin3RYIrFB-czmowoVhhNGQ6N8DKC69NPQ9bsOPmrSGfClTv-wUA5jwZHIx1jKpZPsHPMdAZcxfDR-My4UlwI5TElagA",
+    "/go/v1/AeVXWrzK577iayABKAHoIZv0WchGT1_JVgOWB2Dhgo3UPM0kzW71XZOrs2K8-mzPRcjaO8lVTQfLHwKI39zDAMMOgYujMD788cxtr_-i20Rdskh-_NMs_mCe_WjRYG76jjNspM_cZN5A2bsWiYzZ3Z8BUtcTZFKyzjBCjo6EmbLnNBjH-BOoEIDBDrVGnWi7zJscOzFHsqmlwiS2ji7LPwdErjxvpGi-ARQMWnsdwC64E5idIgb0Aw",
+    "/go/v1/AeVXWrzK577iayABKAHoIZv0WchGT1_JVgOWB2DhhA9C-voFnrm1ysKKEO_mNaUA13SUIpSq2fmW1OFleSoPOWKEZ3ijo4WG92rOAgu0ohE8Y8zLz8A04ycp63qqYx2vQl2Zw6NaxDux5dfj7VibrVOcDNOnaj_BzvzS0xRnTyihRuwA35sQfMd32WaFwkq81wHi88_y_FsfBTzKsc1MZeqk3MkI",
+    "/go/v1/AeVXWrzK577iayABKAHoIZv0WchGT1_JVgOWB2DhhSJhW8Mp7WuDeB_1gS9JvTh7QhNEagEjrD3Mrst3oB6ca-MZTLCvlZZ17xgDrmogyAc32awk04YXShQgXKGh_36QSdfHKfJ9rNCwJhugE_mPyiP1phhsjKquK6tfalH1ecmORir0zkodTjSqM47inOQmYwil26KPfSB69QKqK31W73r4xZ_xv67jv_n71gI",
+    "/go/v1/AeVXWrzK577iayABKAHoIZv0WchGT1_JVgOWB2Dhh_xI8xcT_IVu-i6chtuJ1JbFYaGd2Gao69rcvMuXn7Gadc7Vtl10MYU6njIceoPesn1CsdaGlQqETbIPX5vr0F54dx34Desdn2WHtveMSRVSkb8AvodPMTxNfIHDgLjTgMK13VfvSJ8tJwI",
+    "/go/v1/AeVXWrzK577iayABKAHoIZv0WchGT1_JVgOWB2Dhhu71QvvEdh14aVql9EPpZpe_GCByruccvW6kqSkpmq5FvKdz9sxgmf1ATV4uhS1DEHy2YSmXKY3Y9OxDmzr-ULwJyvwaBuyCNOGf2Nr6GhpSXDvnuHbcyEzq5DsnDiVcILw0d00B9D7cu55xTyJXb7Nj7pSZGbfr4MKGNjbxynt-s3ipJjnelVO22Djf-JkB",
+    "/go/v1/AeVXWrzK577iayABKAHoIZv0WchGT1_JVgOWB2DhiEZqjEiu8PIUbZlQoDv6W-RYCycJBxiWLPRkn89_Hutm8wXhuU0q7Gwg-3K-zANxyjxb9kaw8IF5MElWuLVMWHFQkmcyVKeE2_53sp_lKg2lQOWWQtbmDnzXfItsmSg_L4bsd1evdRYFJQSEM1EOHKfT6YbzLQDG8X7FnurgD2ErHI_InPjUltEyAlJAl6qRb-LdoNMASsF6U_Chx0sayg4rREjnTlxFhYbz92BI2lJqcXheI84Jf4nQeoaheU_8_rCfDQ",
+    "/go/v1/AeVXWrzK577iayABKAHoIZv0WchGT1_JVgOWB2DhiS9VjY8TbkG1-EJQlsQKc3I3Poyud5CtSzmouC7WBmNjQazMEfry8CLXShmyhV8lY3dSILDcZ3XSGH2BTAtPN4GRZwH3At3fcA5YWu9SYDsUr1oUGmNL7VHsPyBmL7lazPQQd2aczPbai8SIuwOTOzqPjV68dgUKQY6UhGqjHrDWSEMWeoyX9gqNKBLLAA"
+   ]
+  },
+  {
+   "query_id": "page__company-registration-delhi",
+   "new_entrants": [
+    "bajajfinserv.in/company-registration-in-delhi",
+    "complylocal.com/blog/company-registration-in-delhi",
+    "linkedin.com/pulse/company-registration-delhi-complete-process-documents-qsdmc"
+   ],
+   "dropouts": [
+    "psrcompliance.com/blog/company-registration-in-delhi",
+    "psrcompliance.com/blog/how-to-register-a-new-company-in-delhi",
+    "stratrich.com/insights/company-registration-in-delhi"
+   ]
+  },
+  {
+   "query_id": "udyam__faridabad",
+   "new_entrants": [],
+   "dropouts": [
+    "/go/v1/AUh57TtVVYGaayAE6AF0YC2nHD9vv2vRBzf-hxE0g14oNcglzDBZXoDI8VeEkYy42j4vZWu84CCVpfwp9wGGKva2TiwGHcTqsu4p44W8uKhaWRCku02gKJnNzPiowomcWw2lXJxEFMXj4PVjs1H8j-56kCPqbhES5QN0ZfUNgOz5NWAujurMhHagj1cLhZ5eiTyoXemXOvhgrvHnQMd6MHMgVu0yXb_rpDgtZUhpPCExydbcdpMe2Gurzw4vIdc5Nuz4Gpzf0xNKYS3ZxiiN6UnEgutJ13GuVSxZa-jQCNukODsP",
+    "/go/v1/AUh57TtVVYGaayAE6AF0YC2nHD9vv2vRBzf-hxE0gLt8gwyaDM6l65i_6QBFFbbC8wF8Pu4P8YDaVcxr7WjB6exjWu0CNZt43YHuxm2f2PsT5mCIJMneFy40hS_SlfSXSAx7f1uOcsERBZTttt1INFqqOxuy2Hoz4a5PN3EovwtVlhrSzo7IkzY0uKH6O12BBazbkMXzI-I2c2DfdToMZUOZk6hpMyj8Cg",
+    "/go/v1/AUh57TtVVYGaayAE6AF0YC2nHD9vv2vRBzf-hxE0gRVT40qCHamaNLOAGLJKQ_JveIlBEDuRZPWYMAqgSL_OedsVHbfZmzOwDWrI1QKB-dTUfwZUTvYNFuO1ix3C0qmU5XKN_73SMl4kwnBMWO7zmHmp1cgUNpVl3w6P6Or-eFoUzW-r6o1Yen6gV7hVMnxIqMdlRWUk5cWMaCUHwcEIDupLeu2RMjwetxP_JCevzdhXFR3LcwA",
+    "/go/v1/AUh57TtVVYGaayAE6AF0YC2nHD9vv2vRBzf-hxE0gjGThxWFzujzfPDVhca8K1c9alKc8kXf1jFDEyF0iDSp-P7Iq1fmURQFDsgjGghEkIqAD4YQ6QYMaH8fDocadGJ7A5y6Uw1mG5Jr6DMM07li5DOpNe_GdpQFCfzFXTPj7Ekp_3WweBVPqhmcIRqBT2hw6x7Sphfr18851j-hsT30DoSj9x1HNFnca1nQlHflpgskrjXiixD4ETRPNb8H",
+    "/go/v1/AUh57TtVVYGaayAE6AF0YC2nHD9vv2vRBzf-hxE0h-0oPl93B41YWAyLFRYvWZKLHYrkNEHYaGhvuyyCbwjSLKWVq3EqZZvH0Fn-jQCTHGndiDDZJMnV8Kg-nmDPpO6FGuL-xpqn-jMtalov1P-JnUxeCRf8vt8VSa8QFhZljX9GGxK7_uduV3WCGmk61hA1RKSyHhYGEC5fi0DZ8ByZIYkOlCRXyjIRuq4JOMQi3pVIDQ",
+    "/go/v1/AUh57TtVVYGaayAE6AF0YC2nHD9vv2vRBzf-hxE0hPw6tLz-UAwBCbIcsDjdc2M5e-5vS6SDnjlVM5nXnr44hY_AqaAsZinDgq6jAFQKAjgRG1tBbh7-MYoMDO-qqboDwbBJqabTWOUN-1fnguaLgmZLy3soH9fRYRDpdJHLFzTECMXSBnq7aP51heWpv0g6QNlYBhOZlOzR5tVPAihaUSS0uncq5SUR_z7JMuBbBIwZM8ZKuswe9nlu-cAB",
+    "/go/v1/AUh57TtVVYGaayAE6AF0YC2nHD9vv2vRBzf-hxE0hhvK8JKOg3QR23lrgHfLvMEIMKiUjxBiMuIoJxLnDDJp2pZ-zRZTtXARgxUV6AwasKHgzMZSLOnPhtT3MLxNjFa5_p_qHlxLzob_IaYPSnXRe43fzKRooAkzth5SbR5BWjRcwneqCDdW2Qibk-i2S9j-yVy1erwFfsVQWyfZwQ9X5KFr_WCwRQ9hc5NYEhwE",
+    "/go/v1/AUh57TtVVYGaayAE6AF0YC2nHD9vv2vRBzf-hxE0iOdEVWQS52fAtmBjEleYmolguuSdLrwixpuF4ZQAUQVdCCjSfLhL7N3VtBILh_d4n2cZCxMwZH2GWCtagItrq3ic_r79C8ck-KLEAwo8V-vAwn5prDbEcLhcXf67-9hZDDCunty6Cedb4k40WB1VSBI7AjnOWac_xacoljgTuIL1-85ePWa0rzsIIdu-RaP0cLechGUG",
+    "/go/v1/AUh57TtVVYGaayAE6AF0YC2nHD9vv2vRBzf-hxE0iQZLbekibgsO4Pmvr-SwyjZc2dE0ENU0McGOFlh2pPdweyJeE2AYhO9XrZqJUcwLSf6SZ28EFC2q5TZmg8cbcAAkzM6ei1P2guKiDIyMV9jETTBFCQPP7H9OzwAcJdYO64olvFseszjI7jfumZYCuk40PFiz_NVRnjCjkvHLd3aP3wwXtudEBfTXcQwgd0uI73ZJ3xgJyCtSigc",
+    "/go/v1/AUh57TtVVYGaayAE6AF0YC2nHD9vv2vRBzf-hxE0ipJzqFn4Pb9BT1lgNM5JeSy38aam0BMESsSRKSiEfTLoNKOUJK1H_NzCsCcDuMjx6M18m74-gqXu6IbRaVVj5pLZ1qjTvfp_1eIYGs_qptBGXAr4l86Ia7b7mwVoB-eL9WCFuundYTO3Ux3bJW3CnLsDozZ_HhnluGWSKAU8ziHB_XYMCA"
+   ]
+  },
+  {
+   "query_id": "gst-notice__noida",
+   "query": "GST notice reply consultant Noida",
+   "from": 6,
+   "to": null
+  },
+  {
+   "query_id": "gst-notice__noida",
+   "new_entrants": [
+    "charteredhelp.com/gst-consultant-in-noida",
+    "incorpx.io/gst-notice-reply-in-greater-noida",
+    "ncagrawal.com/goods-service-tax-gst"
+   ],
+   "dropouts": [
+    "cadelhincr.com/ca-noida/gst-notice-reply",
+    "kyragst.com/gst-notice-reply-consultant-in-greater-noida",
+    "udyoggrowth.com/gst-consultant-noida"
+   ]
+  },
+  {
+   "query_id": "gst-consultant__delhi",
+   "new_entrants": [
+    "/go/v1/AW7MQPEH0EdSayGgPAH5DMQ2tcyZ4RDgS46rpm1fg6aU9VPOkBAnszD5F3wgWRQfPBYLK6FuZoIqhlpRTYjU0Fi4jbXMjFfv9iKUiVLdnsyIQmrmeNvnqnSa9393cCMH5YGtQX40C3oAKoCEdz2CrNuR5tNX6_MY2bg1KouHow-j6jn7Ev2jgimujvYyTG5QFbH7Frh69T0HIwo",
+    "/go/v1/AW7MQPEH0EdSayGgPAH5DMQ2tcyZ4RDgS46rpm1fgH2sA2w9Y2BCpdNfbu-Fs6QXOLvXolsmle8FoKDSuZ9RbJ4mgaoFMksfs65eupi8Xsf1oaOOa18k-gAoMUw7C4DjTuWwhMa8iuBNEHE59zR3kfg0Uh9sVTkVJ7MC2OTR1DeFKSUIo-DKZRbsxBHOoo9jbAuZJQxXbNZxKZG0-XIE8zE2ev8-kDOEBQ",
+    "/go/v1/AW7MQPEH0EdSayGgPAH5DMQ2tcyZ4RDgS46rpm1fgQdACP8qdSHzB8Rlr4gcskF2Fc-RmOZ5OrAekvB9Gmn3PUXihI7vbMNzSPAvAsTUMuYPfTsug2Gs7cNBNTktz1yAgaMP4a_0Q-Tdroo_DDy5uZrU9wp67DFQ5AJyYqR_mLFNk72J9CmzPJgUxoKKtxWJntNx9UhOKgTNFAY",
+    "/go/v1/AW7MQPEH0EdSayGgPAH5DMQ2tcyZ4RDgS46rpm1fhAXOnavvVmHWeea-wQIDstG34oqP7pHmLmrKNFgO9Wf37_BIb0n7Idh7Ox6uUvyrbKdfWwbKqqsOV92I8bFImaMBcHT5s-qNTXmtm1wcGRJzVwgMGgeyMUOlKuhcOzc-DyssSZQPs7xZyMzJ5wXfnjPp6WnnLk4SQfddpAZh1oebaE3gLyduAA",
+    "/go/v1/AW7MQPEH0EdSayGgPAH5DMQ2tcyZ4RDgS46rpm1fhRfH3VPdRFzwhF4sZWu9rQ6T9bWcGXQTP3dqeiGmN5yrLOvY2TDrheRNG2nDdyeolMZ_9oEwanM4NuJZhZ_zLp0Tgi1iKzrEEBBm9a7D6BrrxsvGUUG6cPmcLxCvMYotzdepZwVer4EP",
+    "/go/v1/AW7MQPEH0EdSayGgPAH5DMQ2tcyZ4RDgS46rpm1fhjitL2TAfUx5QosHFQJHgWJjOclMxvxgrybEM2Rh9G31zha93HzSwhs8rg4C1iGIF8uQ2BcxUC1ARYN9hjprhfpjPoaK7udJ6aYhppWJDF2Y8cnn6Rm5k8sp84INlyk4eSTm_fmLUkIid-L41N3UbTcquo-KkLibaHHFcR2aaMrUAQ",
+    "/go/v1/AW7MQPEH0EdSayGgPAH5DMQ2tcyZ4RDgS46rpm1fiLsr91vCKN02wXIECNAW_jc3g4h5R9wqYXM5D1QBGr6KVeRRu4JVmSteHuBZxtC7cqS_apKVKu60GzMY1QOUavfQ_9OmeRcrCoXDixAcfFlRQ1WamtISgkoGMl6VWzCdCeOncKVRZLTbksk2Tfcu2emP9a4MWBFOSGs5fbpBAg",
+    "/go/v1/AW7MQPEH0EdSayGgPAH5DMQ2tcyZ4RDgS46rpm1fiZRYrlfmZAjSO6Gkoo60fmwI4oCtySkCfsfnFj7zcIbo9WkOgVl3Jt8xydcLKwsQCcYTJ4DMNTHJWgBCEW3apkVZsCYeMwAIsPT0q92pBOOPbmGjcXQQX7m7324aJ7_Ddb514i07ol5l17Fjjb_kzAQ",
+    "/go/v1/AW7MQPEH0EdSayGgPAH5DMQ2tcyZ4RDgS46rpm1fikISuwv2j9zG-lHVk4EDxKlAMRuz6RSLBxZXesVdCse0wOu3MrPxQmiPkB6GkhseEPOkiuiHayyutZqPj8DZ6pAoVL89zUHiwTftHrcUlmy_Ltm4_0noGDNIh9g-DWDc9udGXX_0PA6FNK-WXdPNgipCCQWVmYsmuJpt6tTf8avBhf9no9S_ASkR3JT5Aw",
+    "/go/v1/AW7MQPEH0EdSayGgPAH5DMQ2tcyZ4RDgS46rpm1fiz92Rcy5VS63ixS7D1Vsk6zM1rqH0UEmyux8rdeb75GEHyesHcsRtcsumcrZcxX0ipJilyM95piIBtlqHDPMHzGcAQNrnFtb1dJbHFoGGVMu69_Qz6GVlUvbmcda_sWwRZdKzVh0xxPb8rmH_GpuaQqviQRIYrWoQ6dJnI6m63kPEbmIwa_M7pE2DA"
+   ],
+   "dropouts": [
+    "/go/v1/ATLxi94XtJYVayAKTAFiZDIxne4HeAoqXIG99_CxgOmT7Vi2ZMtfer1_dyiZVzVfHPAb72D-hqeslj5zwFWNaC-LQLpmrZZP5jFfcKv1GLT94Yr8tXXIl0YXR7Ql_BCHq5b9_gZwXmQeC6JZH0dwMOSK_BcAYiAlA7nTwF9kJ9fCRp7W6UuiYQGp1rpm859sfgbmmUlg7DluALA7DodNV-TEctIu2gyjDQ",
+    "/go/v1/ATLxi94XtJYVayAKTAFiZDIxne4HeAoqXIG99_Cxga5OJyHsadJz1fcB9qT_2jHe-EDbWH-rNLlAXjt595X5Be3v0w62ucOxOTPseAWmozvhpg5WWaYGdBaNvqHrH3t7U8WoRwn2UUDmo7w3MHfhjvdt3--YdNZoqYlCM0qT2yZK8fITZ-RxmdtEiD3dLB5tTlOWnirjnkN5FAU",
+    "/go/v1/ATLxi94XtJYVayAKTAFiZDIxne4HeAoqXIG99_Cxglv9thdH3PFetaUNXXmmtv2QBS8ouH1yJdhcDEK6kyw73QpxpBXZJUwQADF4wVck-ga8YQ67dogHhmsOhXB_Nog5EG4yqxvagX4fLTpLPgWpxvALXeLNAgDhwQF9wRGK7YpBtWXScrAEjp6s74Zeu5vY9oRitVPOkE6Apg8",
+    "apnagst.com/",
+    "arassociates.tax/gst-consultant-delhi.html",
+    "dir.indiamart.com/delhi/gst-consultant.html",
+    "gst-consultants.com/",
+    "marckenconsulting.com/gst-consultant-in-delhi",
+    "masterbrains.co.in/gst-consultant-in-delhi",
+    "mundhraconsulting.com/locations/gst-consultant-in-delhi"
+   ]
+  },
+  {
+   "query_id": "annual-roc__2",
+   "new_entrants": [],
+   "dropouts": [
+    "blog.saginfotech.com/mgt-7-form",
+    "caportal.saginfotech.com/blog/mgt-7-form-due-dates",
+    "companyji.com/learn/mgt-7-due-date",
+    "corplawupdates.in/updates/form-mgt-7-mgt-7a-annual-return-guide-2026",
+    "taxaj.com/learn/aoc-4-mgt-7-due-date-fy-2025-26",
+    "taxguru.in/company-law/mca-extends-aoc-4-filing-31-december-2026-mgt-7-31-january-2027-without-additional-fees.html",
+    "taxguru.in/company-law/mca-extends-aoc-4-mgt-7-filing-deadlines-fy-2025-26.html"
+   ]
+  },
+  {
+   "query_id": "ngo-12a-80g__faridabad",
+   "new_entrants": [
+    "enego.co.in/services/ngo-registration/faridabad",
+    "indiafilings.com/12a-80g-registration/faridabad",
+    "legalfidelity.com/12a-80g-registration-online/faridabad",
+    "ngoconsultancy.org/12a-80g-registration",
+    "professionalutilities.com/12a-and-80g-registration/faridabad.php",
+    "startright4u.com/service/80g-and-12a-registration-in-faridabad",
+    "startupfino.com/services/12a-and-80g-registration-in-faridabad"
+   ],
+   "dropouts": [
+    "bbc.co.uk/bitesize/articles/zsdv7v4",
+    "britannica.com/topic/nongovernmental-organization",
+    "candid.org/help/researching-verifying-nonprofits/ngo-definition-and-role",
+    "en.m.wikipedia.org/wiki/Non-governmental_organization",
+    "grantstation.com/gs-insights/nongovernmental-organizations-ngo-examples-purpose",
+    "humanrightscareers.com/issues/what-is-ngo",
+    "investopedia.com/ask/answers/13/what-is-non-government-organization.asp",
+    "onlinedegrees.sandiego.edu/ngo-vs-nonprofit",
+    "sciencedirect.com/topics/earth-and-planetary-sciences/non-governmental-organisation",
+    "state.gov/bureau-of-democracy-human-rights-and-labor/releases/2025/01/non-governmental-organizations-ngos-in-the-united-states"
+   ]
+  },
+  {
+   "query_id": "gst-audit__4",
+   "new_entrants": [
+    "asagst.com/resources/gst-health-checkup",
+    "gstverify.co.in/gst-health",
+    "taxguru.in/goods-and-service-tax/checklist-gst-health-check.html",
+    "taxzentic.com/gst-health-score"
+   ],
+   "dropouts": [
+    "intelligentgst.com/gst-compliance-health-check",
+    "pnpcglobal.com/services/gst-services/gst-health-check",
+    "subsidysetu.com/tools/gst-return-health-check",
+    "taxclue.in/gst-health-check"
+   ]
+  },
+  {
+   "query_id": "page__trademark-objection-reply",
+   "new_entrants": [
+    "registerkaro.in/response-to-trademark-objection",
+    "taxgarden.in/blog/trademark-objection-reply-india"
+   ],
+   "dropouts": [
+    "indiafilings.com/learn/trademark-objection-process-in-india",
+    "mylegalpal.com/legal-services/reply-to-trademark-objection"
+   ]
+  },
+  {
+   "query_id": "page__iso-certification-consultant",
+   "new_entrants": [
+    "certbetter.com/iso-consultants-directory",
+    "iso-consultants.com/",
+    "myisoconsultants.com/",
+    "quality-assurance.com/",
+    "quality-assurance.com/iso-standards/iso-9001-certification-requirements-consultancy.html",
+    "shinecert.com/",
+    "thecoresolution.com/iso-consulting"
+   ],
+   "dropouts": [
+    "/go/v1/AYBT5F_NCUsBaxlBWAEttmsFUFRz3wrZNCLpyWzCg1x-xcrZqoQcSTUOs-Jyv1FQQXXGnh_E9-SE4z50VusHS_Vhn78CegR0WWLYjddnw1tD6Hi1MZ3EsgH2HKzl2XKdikf0OC_jonJCGJYaoxCqFw_P3Psp2NzcOt_cD-c8goIpN4Ud3SLLfj4dbYYWb7gF3OkjzQHcSgZBv6DRlW2UAg",
+    "/go/v1/AYBT5F_NCUsBaxlBWAEttmsFUFRz3wrZNCLpyWzCgCyRwubLekhs3FxD_wdQ1fDN_3X22caOvb2FgmgDaS9da21m2CHWsnVIovLB8JfmH10El4aNpKJzAUQg6XFYdgU5BYRKjWSzA80fQrHkF10nXKBUaAuoBiAK0CwPsOgN7PM8RIHHeA9hBylarsW3XP-L--qCVIgslAlzb68G",
+    "/go/v1/AYBT5F_NCUsBaxlBWAEttmsFUFRz3wrZNCLpyWzCgUBmmWcYtFTi8B9clliA8_9A3AwfBtiKe0jh1jacZfVwKQJ3dQjIgVGgDziJ-RpOcmxRLZ6eVlvMXQnwvNlNv2-rCFn-YhPQwwkOZVLbMexLegVwMQUWpawWB6Ymto8fWspnQY5mwZ4AzvIiZijt-lh68UlEfZZm7WC_I0nyJJ9QUwg",
+    "/go/v1/AYBT5F_NCUsBaxlBWAEttmsFUFRz3wrZNCLpyWzCgoNM5YzICLNDweaacoAf3C3Lg9UgznmAMG7mXQ48cjW3PwSULcFzbKgndfOdQ53lI1v5VBKVOhI3eDBMIXgL0KwkXpBZ9lYqJHOJUBlF2AufhxbUJpoaD3AdfXaN9RX1HgS_bOsMoEzr0QnG4zu6yhV7AQ",
+    "/go/v1/AYBT5F_NCUsBaxlBWAEttmsFUFRz3wrZNCLpyWzCh-jmipM85HuwyD1i57k1aLU_GAf2ij89p5I3ar2VoPTNHnO_W4UpGLr_wP8Zt9MfqqUFUPfjO9U1Fc1yeBpHN0duACjhMkTihkgim2n9Z3JdqTU_Sz-PLDtFdQzSWWeEVEGCqdgfgd1T3m1ClZ4vo9uGs2L3bfQH",
+    "/go/v1/AYBT5F_NCUsBaxlBWAEttmsFUFRz3wrZNCLpyWzChIYz9dvse0FE7AdtQQXKhnZQAsiEkDprXjKiU-SG37dQi0Z7dtGktebjU6tWhZe6yf069rafNVFfnk5ZdMifA3PpjBqwTnkcL3qPwuO2QK4LM3hkwSek228Igh6jptd9UDwIyFOrtI9iXJUj08CmGczCnxjI0qHSmUEJ8badc4FAJf5aj9no6xy4yYRqpYyACg",
+    "/go/v1/AYBT5F_NCUsBaxlBWAEttmsFUFRz3wrZNCLpyWzChR6ttZZAQdNatYgTlrgXDL7TmLJl57FivjYJmKg0FmV9SQAtguCQgdiUVr-IsbUNGpT_uM0uf9g8-XFUx7f-ex6eBJavmrJY_A4gyWtexiB9sMPKIGcDavU3UQzh4-7bUVwwA9euY4Y1yxteBqhMzMvnKCwJ",
+    "/go/v1/AYBT5F_NCUsBaxlBWAEttmsFUFRz3wrZNCLpyWzChj7KLkODZOWA7EhXT9O3f6MAoYhjs3QKACdp0kOHNsX5RimEwxPz6lDjhnld2dTtL7e79lbJcPDBcBUTveyeJI9jFPWLumGnbswfIQEaB878naJrCGw06hlVw0W_HGJMNxj6z1BNNQv_gV1cDnDsGXNDolPMo4D6tnkCtQTAAjzNwn-OffT4n1YqDYhg-rgqJAg",
+    "/go/v1/AYBT5F_NCUsBaxlBWAEttmsFUFRz3wrZNCLpyWzCiNna9-5JPuvzf5_IRz2Z9RtCD7pXXz8qLBdbRgkdEbkORH6GmF3o1NvycJKH84UrDQBZjQ5BKqFwBstAAwZsjwSH1ndIS6GGInQLji5xDPPwF1TbfFD2eLsCfgQVjiScJj-qLbgc4ZhB1CbI75NrARpdNuTts8uEKCfdDwo"
+   ]
+  },
+  {
+   "query_id": "udyam__delhi",
+   "new_entrants": [],
+   "dropouts": [
+    "eudym.ltd/",
+    "msmeconsultant.com/",
+    "msmelawyers.com/lawyers-by-law-area/udyam-registration-consultant-delhi",
+    "nischaypartners.in/udyam-msme-registration-delhi",
+    "servicebazzar.com/delhi/udyam-registration-consultants",
+    "udyamconsultant.com/",
+    "varahii.com/udyam-msme-registration-consultant-in-new-delhi"
+   ]
+  },
+  {
+   "query_id": "epf-esic__noida",
+   "new_entrants": [],
+   "dropouts": [
+    "epfo.app/",
+    "passbook.epfindia.gov.in/MemberPassBook/login",
+    "unifiedportal-emp.epfindia.gov.in/epfo",
+    "unifiedportal-epfo.epfindia.gov.in/",
+    "unifiedportal-mem.epfindia.gov.in/memberInterfacePohw/member",
+    "unifiedportal-mem.epfindia.gov.in/memberinterface",
+    "web.umang.gov.in/landing/department/epfo.html"
+   ]
+  },
+  {
+   "query_id": "page__advance-authorisation-epcg-consultant",
+   "query": "Advance Authorisation & EPCG Consultant",
+   "from": 3,
+   "to": 2
+  },
+  {
+   "query_id": "page__advance-authorisation-epcg-consultant",
+   "new_entrants": [
+    "assureoffice.in/indialaw/ftp-2023-epcg-scheme-6x-export-obligation-advance-authorisation-eodc",
+    "currentaffairs.adda247.com/schemes",
+    "taxtmi.com/article/detailed?id=14004"
+   ],
+   "dropouts": [
+    "curatedexim.com/epcg-scheme-vs-advance-license-and-authorization-scheme",
+    "lawexim.co.in/blog/dgft-extends-export-obligation-period-for-advance-authorization-epcg-till-august-2026-action-steps",
+    "madhuconsultancy.com/advance-authorization-consultants-in-thane.html"
+   ]
+  },
+  {
+   "query_id": "rule14a",
+   "new_entrants": [
+    "incorpx.io/blog/gst-rule-14a-simplified-registration",
+    "taxgst.in/gst-registration-under-rule-14a",
+    "taxguru.in/goods-and-service-tax/gst-rule-14a-fast-track-gst-registration-practical-issues-solutions.html"
+   ],
+   "dropouts": [
+    "legalserviceindia.com/Legal-Articles/how-to-get-instant-gst-registration-as-per-new-rule-14a",
+    "pujaraandco.com/knowledge/gst-registration-3-days-rule-9a-14a",
+    "taxguru.in/goods-and-service-tax/3-day-gst-registration-scheme-from-1-november-2025-rule-14a.html"
+   ]
+  }
+ ]
+}
