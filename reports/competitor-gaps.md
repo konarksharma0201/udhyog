@@ -1,205 +1,211 @@
-# Competitor content gaps — 2026-12-17
+# Competitor content gaps — 2026-12-18
 
-Groups: 76 · competitor pages audited: 183 · blocked/unreachable: 37
+Groups: 76 · competitor pages audited: 162 · blocked/unreachable: 61
 
 ## Summary (sorted by gaps)
 | Group | Our page | Comp. pages | Avg words | FAQPage | Fee table | Dated | Gaps |
 |---|---|---|---|---|---|---|---|
-| pmfme | /pmfme-subsidy-consultant/ | 6 | 1223 | 4 | 1 | 0 | 10 |
-| dir3kyc | - | 6 | 1499 | 2 | 3 | 1 | 9 |
-| annual-roc | /company-annual-filing-aoc-4-mgt-7-adt-1/ | 6 | 1805 | 2 | 2 | 5 | 6 |
-| itr | /itr-filing-forms-itr-1-to-itr-4-documents/ | 4 | 1278 | 2 | 3 | 2 | 6 |
-| rule14a | /gst-registration-rule-14a/ | 6 | 2411 | 3 | 6 | 0 | 6 |
-| page__asmt-10-reply | /asmt-10-reply/ | 6 | 2178 | 4 | 5 | 2 | 4 |
-| iec | /import-export-iec-dgft-consultant/ | 6 | 3507 | 1 | 0 | 2 | 3 |
+| pmfme | /pmfme-subsidy-consultant/ | 6 | 1500 | 5 | 2 | 0 | 20 |
+| dir3kyc | - | 6 | 1502 | 2 | 3 | 1 | 9 |
+| annual-roc | /company-annual-filing-aoc-4-mgt-7-adt-1/ | 6 | 1884 | 3 | 3 | 4 | 7 |
+| page__asmt-10-reply | /asmt-10-reply/ | 6 | 2175 | 4 | 5 | 2 | 7 |
+| rule14a | /gst-registration-rule-14a/ | 5 | 2305 | 2 | 4 | 1 | 7 |
+| fssai | /fssai-license-consultant/ | 5 | 4669 | 3 | 1 | 1 | 6 |
+| public-ltd | /public-limited-company-registration/ | 6 | 1917 | 4 | 3 | 4 | 6 |
 | sole-prop | /sole-proprietorship-registration-udyam-gst/ | 6 | 1954 | 3 | 3 | 1 | 3 |
-| agreements | /legal-agreements-nda-founders-shareholders-rent-lease/ | 6 | 1490 | 3 | 1 | 1 | 2 |
-| itr-tds | /income-tax-tds-noida/ | 7 | 1112 | 2 | 0 | 0 | 1 |
-| udyam | /msme-schemes/ | 6 | 3577 | 2 | 2 | 1 | 1 |
-| biada | /biada-land-allotment-bihar-industrial-policy/ | 3 | 169 | 1 | 0 | 0 | 0 |
-| clu | /land-conversion-clu-consultant/ | 3 | 557 | 1 | 0 | 0 | 0 |
-| company-registration | /company-registration-gurugram/ | 6 | 1225 | 2 | 1 | 1 | 0 |
-| dpdp | /dpdp-act-compliance-privacy-policy/ | 6 | 2019 | 3 | 0 | 1 | 0 |
-| epf-esic | /labour-code-compliance-epf-esic/ | 5 | 324 | 0 | 0 | 0 | 0 |
-| fssai | /fssai-license-consultant/ | 6 | 4274 | 3 | 2 | 1 | 0 |
-| gem | /gem-registration-tender-bidding/ | 4 | 392 | 0 | 0 | 1 | 0 |
-| gst-audit | /gst-audit-assessment-dggi-health-check/ | 6 | 738 | 1 | 0 | 0 | 0 |
-| gst-consultant | /gst-notice-reply/ | 8 | 603 | 2 | 0 | 0 | 0 |
-| gst-notice | /gst-consultant-noida/ | 5 | 352 | 2 | 1 | 1 | 0 |
-| gst-returns | /gst-return-filing-gstr-1-gstr-3b-qrmp/ | 1 | 2939 | 1 | 1 | 1 | 0 |
-| l17 | /liquor-excise-license-delhi/ | 5 | 1895 | 3 | 4 | 2 | 0 |
-| loans | /business-loan-mudra-working-capital-cash-credit/ | 6 | 1976 | 2 | 0 | 2 | 0 |
-| ngo-12a-80g | /ngo-trust-12a-80g-fcra-registration/ | 6 | 1927 | 1 | 2 | 2 | 0 |
+| gst-returns | /gst-return-filing-gstr-1-gstr-3b-qrmp/ | 6 | 1590 | 5 | 3 | 3 | 1 |
+| agreements | /legal-agreements-nda-founders-shareholders-rent-lease/ | 5 | 1330 | 2 | 0 | 2 | 0 |
+| biada | /biada-land-allotment-bihar-industrial-policy/ | 4 | 128 | 1 | 0 | 0 | 0 |
+| clu | /land-conversion-clu-consultant/ | 6 | 336 | 1 | 0 | 0 | 0 |
+| company-registration | /company-registration-gurugram/ | 5 | 993 | 1 | 0 | 0 | 0 |
+| dpdp | /dpdp-act-compliance-privacy-policy/ | 5 | 1253 | 3 | 0 | 0 | 0 |
+| epf-esic | /labour-code-compliance-epf-esic/ | 6 | 801 | 2 | 0 | 1 | 0 |
+| gem | /gem-registration-tender-bidding/ | 6 | 896 | 2 | 1 | 0 | 0 |
+| gst-audit | /gst-audit-assessment-dggi-health-check/ | 4 | 1845 | 2 | 1 | 2 | 0 |
+| gst-consultant | /gst-notice-reply/ | 7 | 687 | 2 | 0 | 0 | 0 |
+| gst-notice | /gst-consultant-noida/ | 5 | 787 | 2 | 2 | 1 | 0 |
+| iec | /import-export-iec-dgft-consultant/ | 5 | 1113 | 2 | 0 | 2 | 0 |
+| itr | /itr-filing-forms-itr-1-to-itr-4-documents/ | 1 | 4553 | 0 | 0 | 0 | 0 |
+| itr-tds | /income-tax-tds-faridabad/ | 6 | 1412 | 2 | 1 | 2 | 0 |
+| l17 | /liquor-excise-license-delhi/ | 5 | 1897 | 3 | 4 | 2 | 0 |
+| loans | /business-loan-mudra-working-capital-cash-credit/ | 5 | 764 | 1 | 2 | 1 | 0 |
+| ngo-12a-80g | /ngo-trust-12a-80g-fcra-registration/ | 1 | 7 | 0 | 0 | 0 | 0 |
 | page__advance-authorisation-epcg-consultant | /advance-authorisation-epcg-consultant/ | 4 | 1362 | 1 | 2 | 3 | 0 |
 | page__biada-land-allotment-bihar-industrial-policy | /biada-land-allotment-bihar-industrial-policy/ | 3 | 634 | 0 | 0 | 3 | 0 |
 | page__bihar-government-tenders | /bihar-government-tenders/ | 2 | 303 | 0 | 0 | 0 | 0 |
 | page__bihar-gst-consultant | /bihar-gst-consultant/ | 6 | 10 | 0 | 0 | 0 | 0 |
-| page__bihar-startup-policy-seed-fund | /bihar-startup-policy-seed-fund/ | 2 | 1605 | 1 | 2 | 0 | 0 |
-| page__bis-certification-isi-crs | /bis-certification-isi-crs/ | 4 | 3166 | 3 | 1 | 1 | 0 |
-| page__gst-registration-rule-14a | /gst-registration-rule-14a/ | 3 | 2327 | 2 | 3 | 0 | 0 |
+| page__bihar-startup-policy-seed-fund | /bihar-startup-policy-seed-fund/ | 2 | 1614 | 1 | 2 | 0 | 0 |
+| page__bis-certification-isi-crs | /bis-certification-isi-crs/ | 4 | 609 | 1 | 0 | 0 | 0 |
+| page__business-loan-subsidy-consultant | /business-loan-subsidy-consultant/ | 2 | 9 | 0 | 0 | 0 | 0 |
+| page__gst-registration-rule-14a | /gst-registration-rule-14a/ | 1 | 2134 | 0 | 1 | 0 | 0 |
 | page__land-conversion-clu-consultant | /land-conversion-clu-consultant/ | 2 | 787 | 1 | 0 | 0 | 0 |
 | page__pmfme-2-0-update | /pmfme-2-0-update/ | 1 | 2712 | 0 | 0 | 0 | 0 |
 | page__pmfme-subsidy-bihar | /pmfme-subsidy-bihar/ | 1 | 1343 | 1 | 1 | 0 | 0 |
-| patent-design | /patent-design-registration-ip-infringement/ | 6 | 1090 | 0 | 0 | 0 | 0 |
+| page__pmfme-subsidy-consultant | /pmfme-subsidy-consultant/ | 2 | 1610 | 1 | 0 | 0 | 0 |
+| page__pollution-noc-patna-bihar | /pollution-noc-patna-bihar/ | 1 | 10 | 0 | 0 | 0 | 0 |
 | pmfme-2 | /pmfme-subsidy-consultant/ | 4 | 1017 | 1 | 1 | 0 | 0 |
-| pollution-noc | /pollution-noc-patna-bihar/ | 5 | 1219 | 2 | 2 | 2 | 0 |
-| public-ltd | /public-limited-company-registration/ | 5 | 1480 | 1 | 1 | 3 | 0 |
-| shop-act | /shop-act-epf-esic-noida/ | 6 | 5189 | 2 | 2 | 2 | 0 |
-| trademark | /trademark-registration-noida/ | 6 | 3730 | 5 | 3 | 3 | 0 |
+| pollution-noc | /pollution-noc-gurugram-faridabad/ | 6 | 978 | 4 | 0 | 1 | 0 |
+| udyam | /msme-schemes/ | 5 | 813 | 3 | 1 | 0 | 0 |
 
 ## agreements
-Our page: `/legal-agreements-nda-founders-shareholders-rent-lease/` · competitors audited: 6 · avg words 1490 · with FAQPage 3/6 · fee table 1/6 · dated 1/6 · WhatsApp 2/6 · avg FAQs 5.5
+Our page: `/legal-agreements-nda-founders-shareholders-rent-lease/` · competitors audited: 5 · avg words 1330 · with FAQPage 2/5 · fee table 0/5 · dated 2/5 · WhatsApp 5/5 · avg FAQs 3.2
 
 **Competitor pages (by frequency in top-10):**
+- https://lawsikho.com/blog/shareholders-agreement-sha-clauses-guide-2026/ — 8w, 0 FAQs, schema: BlogPosting, ImageObject, Organization, Person, WebPage
+- https://www.altacit.com/shareholders-agreement-in-india-complete-guide-for-founders-investors-2026/ — 16w, 0 FAQs, schema: Article, BreadcrumbList, EntryPoint, ImageObject, ListItem
+- https://legalsuvidha.com/blog/shareholders-agreement-guide — 3310w, 8 FAQs, FAQPage, schema: AggregateRating, Answer, BlogPosting, Brand, BreadcrumbList
+- https://www.captain.legal/in/business/shareholders-agreement-india-template-word-pdf/ — 3306w, 8 FAQs, FAQPage, schema: AggregateRating, Answer, Brand, BreadcrumbList, DefinedRegion
 - https://www.cashfree.com/blog/founders-agreement/ — 12w, 0 FAQs, schema: -
-- https://nilayalegal.com/founders-agreements-in-india/ — 8w, 5 FAQs, FAQPage, schema: Answer, FAQPage, ImageObject, Organization, PostalAddress
-- https://www.captain.legal/in/business/founders-agreement-india-template-in-word-pdf/ — 3266w, 9 FAQs, FAQPage, schema: AggregateRating, Answer, Brand, BreadcrumbList, DefinedRegion
-- https://www.equitylist.co/blog-post/founders-agreement-india — 3180w, 11 FAQs, fee table, schema: BlogPosting, ImageObject, Organization, WebSite
-- https://khannaandassociates.com/blog/founder-agreements-in-india/ — 1771w, 0 FAQs, schema: BlogPosting, ImageObject, LegalService, Organization, Person
-- https://legalsetu.co.in/founders-agreement — 704w, 8 FAQs, FAQPage, schema: Answer, BreadcrumbList, Country, FAQPage, ListItem
 
-**Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (3) Q: founders agreement legally binding
-- (2) key takeaways
+**No multi-competitor topic gaps detected against our page.**
 
 ## annual-roc
-Our page: `/company-annual-filing-aoc-4-mgt-7-adt-1/` · competitors audited: 6 · avg words 1805 · with FAQPage 2/6 · fee table 2/6 · dated 5/6 · WhatsApp 4/6 · avg FAQs 6.2
+Our page: `/company-annual-filing-aoc-4-mgt-7-adt-1/` · competitors audited: 6 · avg words 1884 · with FAQPage 3/6 · fee table 3/6 · dated 4/6 · WhatsApp 5/6 · avg FAQs 6.8
 
 **Competitor pages (by frequency in top-10):**
-- https://taxguru.in/company-law/mca-extends-aoc-4-filing-31-december-2026-mgt-7-31-january-2027-without-additional-fees.html — 872w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/company-law/mca-extends-aoc-4-filing-31-december-2026-mgt-7-31-january-2027-without-additional-fees.html — 880w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://www.corplawupdates.in/updates/mca-extends-annual-filing-deadlines-fy-2025-26 — 2926w, 11 FAQs, FAQPage, fee table, schema: Answer, BreadcrumbList, CreativeWork, FAQPage, ImageObject
 - https://www.legalwiz.in/blog/form-adt-1-due-date-late-fees — 1872w, 10 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, ContactPoint, Country
-- https://taxguru.in/company-law/mca-form-adt-1-september-2026-agm-15-day-filing-rule-auditor-consent-auditor-debate.html — 2788w, 8 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://www.indiafilings.com/adt-1-filing/form-adt1-due-date--late-fees-guide — 823w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, ItemList, ListItem
-- https://www.betterclaw.io/blog/adt-1-form-guide — 1654w, 7 FAQs, fee table, schema: Article, BreadcrumbList, ContactPoint, ImageObject, ListItem
+- https://taxguru.in/company-law/mca-form-adt-1-september-2026-agm-15-day-filing-rule-auditor-consent-auditor-debate.html — 2794w, 8 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 - https://legalsuvidha.com/blog/adt-1-auditor-appointment-filing — 2823w, 12 FAQs, FAQPage, schema: AggregateRating, Answer, BlogPosting, Brand, BreadcrumbList
+- https://calcguru.in/adt-1-auditor-appointment/ — 10w, 0 FAQs, schema: BreadcrumbList, ImageObject, ListItem, Organization, WebPage
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
+- (2) cancellation unvested esop shares without consideration maintainable nclt
+- (2) nclt inherent powers cannot override specific rules governing
 - (2) neelachal ispat nigam merger tata steel sanctioned nclt
 - (2) resigned director personally liable company rent karnataka
 - (2) interim stay application cannot disposed without hearing parties
 - (2) non-payment operational debt alone cannot establish fraudulent cirp
-- (2) demerger approval extinguish existing statutory liabilities nclt ahmedabad
 - (2) get taxguru app
 
 ## biada
-Our page: `/biada-land-allotment-bihar-industrial-policy/` · competitors audited: 3 · avg words 169 · with FAQPage 1/3 · fee table 0/3 · dated 0/3 · WhatsApp 2/3 · avg FAQs 3.3
+Our page: `/biada-land-allotment-bihar-industrial-policy/` · competitors audited: 4 · avg words 128 · with FAQPage 1/4 · fee table 0/4 · dated 0/4 · WhatsApp 2/4 · avg FAQs 2.5
 
 **Competitor pages (by frequency in top-10):**
-- https://www.searchsarkarinaukri.com/jobs/bihar-industrial-area-development-authority-biada-biada-manager-land-all--10124 — 462w, 0 FAQs, schema: AdministrativeArea, BreadcrumbList, EntryPoint, ImageObject, JobPosting
+- https://www.searchsarkarinaukri.com/jobs/bihar-industrial-area-development-authority-biada-biada-manager-land-all--10124 — 463w, 0 FAQs, schema: AdministrativeArea, BreadcrumbList, EntryPoint, ImageObject, JobPosting
 - https://www.freejobalert.com/articles/biada-recruitment-2026-manager-area-officer-3088972 — 8w, 10 FAQs, FAQPage, schema: Answer, BreadcrumbList, EntryPoint, FAQPage, ImageObject
 - https://www.scribd.com/document/48952641/Biada — 37w, 0 FAQs, schema: -
+- https://biadacollect.com/ — 5w, 0 FAQs, schema: -
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## clu
-Our page: `/land-conversion-clu-consultant/` · competitors audited: 3 · avg words 557 · with FAQPage 1/3 · fee table 0/3 · dated 0/3 · WhatsApp 3/3 · avg FAQs 3.3
+Our page: `/land-conversion-clu-consultant/` · competitors audited: 6 · avg words 336 · with FAQPage 1/6 · fee table 0/6 · dated 0/6 · WhatsApp 5/6 · avg FAQs 1.7
 
 **Competitor pages (by frequency in top-10):**
-- https://lanso.in/ — 97w, 0 FAQs, schema: -
-- https://jsr-associate.com/ — 636w, 2 FAQs, schema: LegalService, PostalAddress
 - https://jsr-associate.com/clu.html — 939w, 8 FAQs, FAQPage, schema: Answer, FAQPage, LegalService, Question, Service
+- https://jsr-associate.com/ — 636w, 2 FAQs, schema: LegalService, PostalAddress
+- https://lanso.in/ — 97w, 0 FAQs, schema: -
+- https://realarch.in/ — 8w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, PropertyValueSpecification
+- https://skdconsultant.com/ — 331w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization
+- https://trglandbase.com/ — 8w, 0 FAQs, schema: City, PostalAddress, RealEstateAgent, State
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## company-registration
-Our page: `/company-registration-gurugram/` · competitors audited: 6 · avg words 1225 · with FAQPage 2/6 · fee table 1/6 · dated 1/6 · WhatsApp 6/6 · avg FAQs 5.3
+Our page: `/company-registration-gurugram/` · competitors audited: 5 · avg words 993 · with FAQPage 1/5 · fee table 0/5 · dated 0/5 · WhatsApp 5/5 · avg FAQs 1.6
 
 **Competitor pages (by frequency in top-10):**
-- https://patnaconsultant.com/ — 10w, 0 FAQs, schema: Article, ImageObject, Organization, Person, Place
-- https://registrationconsultant.org/ — 1314w, 0 FAQs, schema: -
-- https://companyji.com/company-registration/patna/ — 0w, 0 FAQs, schema: -
 - https://www.ascgroup.in/company-business-registration-services-consultants-patna-india/ — 1027w, 2 FAQs, schema: Organization
-- https://www.indiafilings.com/company-registration/ghaziabad — 2794w, 18 FAQs, FAQPage, fee table, schema: AggregateRating, Answer, Brand, BreadcrumbList, FAQPage
-- https://www.startupadvisory.in/company-registration-ghaziabad.htm — 2209w, 12 FAQs, FAQPage, schema: Answer, BreadcrumbList, City, FAQPage, GeoCoordinates
+- https://companyji.com/company-registration/patna/ — 0w, 0 FAQs, schema: -
+- https://patnaconsultant.com/ — 10w, 0 FAQs, schema: Article, ImageObject, Organization, Person, Place
+- https://www.blinkdial.com/patna/company-registration — 3921w, 6 FAQs, FAQPage, schema: Answer, FAQPage, GeoCoordinates, LocalBusiness, OpeningHoursSpecification
+- https://www.apliteadvisors.com/business-registration-overview/ — 8w, 0 FAQs, schema: BreadcrumbList, ListItem, Organization, WebPage, WebSite
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## dir3kyc
-Our page: `-` · competitors audited: 6 · avg words 1499 · with FAQPage 2/6 · fee table 3/6 · dated 1/6 · WhatsApp 5/6 · avg FAQs 3.5
+Our page: `-` · competitors audited: 6 · avg words 1502 · with FAQPage 2/6 · fee table 3/6 · dated 1/6 · WhatsApp 5/6 · avg FAQs 3.5
 
 **Competitor pages (by frequency in top-10):**
 - https://taxque.in/guide/dir-3-kyc-three-year-rule — 1599w, 7 FAQs, FAQPage, fee table, schema: Answer, FAQPage, Question
-- https://taxguru.in/company-law/dir-3-kyc-changed-31-march-2026-files-trap-avoid.html — 1227w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://taxguru.in/company-law/dir-3-kyc-amended-rules-fy-2026-27-era-director-compliance.html — 1312w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/company-law/dir-3-kyc-changed-31-march-2026-files-trap-avoid.html — 1237w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/company-law/dir-3-kyc-amended-rules-fy-2026-27-era-director-compliance.html — 1323w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 - https://www.corplawupdates.in/updates/dir-3-kyc-web-2026-complete-guide — 3537w, 5 FAQs, fee table, schema: BreadcrumbList, CreativeWork, ImageObject, ItemList, ListItem
 - https://calcguru.in/dir-3-kyc/ — 12w, 0 FAQs, schema: BreadcrumbList, ImageObject, ListItem, Organization, WebPage
-- https://compliancekart.com/dir-3-kyc-directors-three-year-rule-guide/ — 1311w, 9 FAQs, FAQPage, schema: Answer, Article, BlogPosting, BreadcrumbList, ContactPoint
+- https://compliancekart.com/dir-3-kyc-directors-three-year-rule-guide/ — 1305w, 9 FAQs, FAQPage, schema: Answer, Article, BlogPosting, BreadcrumbList, ContactPoint
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
 - (2) dir-3 kyc
 - (2) Q: dir-3 kyc
+- (2) cancellation unvested esop shares without consideration maintainable nclt
+- (2) nclt inherent powers cannot override specific rules governing
 - (2) neelachal ispat nigam merger tata steel sanctioned nclt
 - (2) resigned director personally liable company rent karnataka
 - (2) interim stay application cannot disposed without hearing parties
 - (2) non-payment operational debt alone cannot establish fraudulent cirp
-- (2) demerger approval extinguish existing statutory liabilities nclt ahmedabad
-- (2) dpt-3 filing director loans exemptions due dates compliance
 - (2) get taxguru app
 
 ## dpdp
-Our page: `/dpdp-act-compliance-privacy-policy/` · competitors audited: 6 · avg words 2019 · with FAQPage 3/6 · fee table 0/6 · dated 1/6 · WhatsApp 3/6 · avg FAQs 4.5
+Our page: `/dpdp-act-compliance-privacy-policy/` · competitors audited: 5 · avg words 1253 · with FAQPage 3/5 · fee table 0/5 · dated 0/5 · WhatsApp 3/5 · avg FAQs 3.8
 
 **Competitor pages (by frequency in top-10):**
 - https://www.ey.com/en_in/insights/cybersecurity/decoding-the-digital-personal-data-protection-act-2023 — 1599w, 0 FAQs, schema: Article, Organization, Person, WebPage
-- https://indiandpdp.com/ — 2664w, 2 FAQs, schema: EntryPoint, ImageObject, Organization, SearchAction, WebSite
-- https://www.dpdpa.com/ — 10w, 0 FAQs, schema: BreadcrumbList, ContactPoint, ImageObject, ListItem, Organization
-- https://www.recordinglaw.com/world-laws/world-data-privacy-laws/india-data-privacy-laws/ — 5193w, 13 FAQs, FAQPage, schema: Answer, Article, ContactPoint, FAQPage, ImageObject
 - https://legaldev.in/website-terms-and-conditions — 12w, 6 FAQs, FAQPage, schema: Answer, Article, BreadcrumbList, Country, FAQPage
-- https://conciergepresswire.com/website-terms-and-conditions-india/ — 2641w, 6 FAQs, FAQPage, schema: Answer, FAQPage, ImageObject, NewsArticle, Organization
+- https://www.kpregtech.com/blogs/terms-and-conditions-for-websites-in-india-why-they-matter-and-what-to-include-2026-guide-india/ — 1207w, 0 FAQs, schema: BlogPosting, BreadcrumbList, ContactPoint, ImageObject, ListItem
+- https://conciergepresswire.com/website-terms-and-conditions-india/ — 2640w, 6 FAQs, FAQPage, schema: Answer, FAQPage, ImageObject, NewsArticle, Organization
+- https://compliance.hjlabs.in/terms-and-conditions-generator — 808w, 7 FAQs, FAQPage, schema: Answer, BreadcrumbList, Country, FAQPage, HowTo
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## epf-esic
-Our page: `/labour-code-compliance-epf-esic/` · competitors audited: 5 · avg words 324 · with FAQPage 0/5 · fee table 0/5 · dated 0/5 · WhatsApp 4/5 · avg FAQs 0.4
+Our page: `/labour-code-compliance-epf-esic/` · competitors audited: 6 · avg words 801 · with FAQPage 2/6 · fee table 0/6 · dated 1/6 · WhatsApp 4/6 · avg FAQs 5.0
 
 **Competitor pages (by frequency in top-10):**
-- https://www.namanconsultant.com/ — 11w, 0 FAQs, schema: -
-- https://www.legalhubindia.com/pf-esi-consultant-in-ghaziabad/ — 781w, 0 FAQs, schema: Article, BreadcrumbList, CommentAction, EntryPoint, ImageObject
-- https://www.globalhrsolutions.in/services/esic-epf-registration-ghaziabad — 10w, 0 FAQs, schema: BreadcrumbList, ListItem, WebSite
-- http://www.aayushmanassociates.com/esi-pf-consultant-noida.html — 397w, 2 FAQs, schema: -
-- https://labourlawadviser.com/ — 421w, 0 FAQs, schema: WebSite
+- https://oamhrconsultants.com/services/pf-esic-compliance/ — 11w, 0 FAQs, schema: Article, ImageObject, Organization, Person, WebPage
+- https://veefiling.com/pf-esi-registration/gurugram/ — 2429w, 16 FAQs, FAQPage, schema: AdministrativeArea, Answer, BreadcrumbList, City, FAQPage
+- http://teamindiacompliance.com/ — 2003w, 14 FAQs, FAQPage, schema: AdministrativeArea, Answer, City, Country, FAQPage
+- http://www.ompranjal.com/ — 331w, 0 FAQs, schema: -
+- https://www.aayushmanassociates.com/esi-pf-consultant-gurgaon.html — 24w, 0 FAQs, schema: -
+- https://oamhrconsultants.com/ — 9w, 0 FAQs, schema: Article, ImageObject, Organization, Person, SearchAction
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## fssai
-Our page: `/fssai-license-consultant/` · competitors audited: 6 · avg words 4274 · with FAQPage 3/6 · fee table 2/6 · dated 1/6 · WhatsApp 5/6 · avg FAQs 8.2
+Our page: `/fssai-license-consultant/` · competitors audited: 5 · avg words 4669 · with FAQPage 3/5 · fee table 1/5 · dated 1/5 · WhatsApp 4/5 · avg FAQs 12.6
 
 **Competitor pages (by frequency in top-10):**
-- https://fssaiindia.in/fssai-food-safety-license-registration-consultants-in/uttar-pradesh/noida/ — 2062w, 16 FAQs, FAQPage, schema: Answer, BreadcrumbList, Country, FAQPage, ImageObject
-- https://www.fssaiconsult.com/fssai-license-noida — 1658w, 10 FAQs, FAQPage, fee table, schema: AdministrativeArea, Answer, BreadcrumbList, City, FAQPage
-- https://www.raagconsultants.co.in/fssai-food-license-consultant-noida — 18560w, 18 FAQs, fee table, schema: ContactPoint, Organization
-- https://fssailicenseindia.org/noida — 2669w, 1 FAQs, schema: -
-- https://mrdxregulatory.com/fssai-license-noida — 682w, 4 FAQs, FAQPage, schema: Answer, BreadcrumbList, ContactPoint, Country, EntryPoint
 - https://patnafssai.in/ — 13w, 0 FAQs, schema: -
+- https://fssaiindia.in/fssai-food-safety-license-registration-consultants-in/bihar/patna/ — 2058w, 16 FAQs, FAQPage, schema: Answer, BreadcrumbList, Country, FAQPage, ImageObject
+- https://velcolegalindia.com/location/patna — 655w, 13 FAQs, FAQPage, schema: AggregateRating, Answer, BreadcrumbList, City, EntryPoint
+- https://www.raagconsultants.co.in/fssai-food-license-consultant-patna — 18560w, 18 FAQs, fee table, schema: ContactPoint, Organization
+- https://fssaiindia.in/fssai-food-safety-license-registration-consultants-in/uttar-pradesh/noida/ — 2062w, 16 FAQs, FAQPage, schema: Answer, BreadcrumbList, Country, FAQPage, ImageObject
 
-**No multi-competitor topic gaps detected against our page.**
+**Topics on 2+ competitor pages that our page does not cover (add or answer):**
+- (2) prepare submit
+- (2) track maintain
+- (2) questions answered
+- (2) official resources
+- (2) Q: approval guaranteed
+- (2) Q: happens authority raises query
 
 ## gem
-Our page: `/gem-registration-tender-bidding/` · competitors audited: 4 · avg words 392 · with FAQPage 0/4 · fee table 0/4 · dated 1/4 · WhatsApp 1/4 · avg FAQs 1.2
+Our page: `/gem-registration-tender-bidding/` · competitors audited: 6 · avg words 896 · with FAQPage 2/6 · fee table 1/6 · dated 0/6 · WhatsApp 4/6 · avg FAQs 3.5
 
 **Competitor pages (by frequency in top-10):**
 - https://gemconsultant.org/ — 3w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization
-- https://gemini.google.com/ — 6w, 0 FAQs, schema: WebSite
-- https://askgem.com/ — 1108w, 5 FAQs, schema: ImageObject, Organization, SearchAction, WebPage, WebSite
-- https://poki.com/en/g/gem-11 — 452w, 0 FAQs, schema: AggregateRating, BreadcrumbList, EntryPoint, ImageObject, ItemPage
+- https://www.professionalutilities.com/gem-registration-in-gurugram.php — 1985w, 9 FAQs, fee table, schema: AggregateRating, Brand, BreadcrumbList, City, ListItem
+- https://www.digimartinfotech.in/gem-registration-gurugram.php — 2021w, 7 FAQs, FAQPage, schema: Answer, BreadcrumbList, City, ContactPoint, FAQPage
+- https://aristotleconsultancy.com/gem-registration-in-gurugram-haryana-process-eligibility-documents-required-benefits/ — 14w, 0 FAQs, schema: EntryPoint, ImageObject, Organization, ReadAction, SearchAction
+- https://gemtenderservice.com/gem-consultant-haryana — 771w, 5 FAQs, FAQPage, schema: AggregateRating, Answer, BreadcrumbList, Country, FAQPage
+- https://www.gemmaster.in/ — 587w, 0 FAQs, schema: -
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## gst-audit
-Our page: `/gst-audit-assessment-dggi-health-check/` · competitors audited: 6 · avg words 738 · with FAQPage 1/6 · fee table 0/6 · dated 0/6 · WhatsApp 5/6 · avg FAQs 1.8
+Our page: `/gst-audit-assessment-dggi-health-check/` · competitors audited: 4 · avg words 1845 · with FAQPage 2/4 · fee table 1/4 · dated 2/4 · WhatsApp 3/4 · avg FAQs 11.5
 
 **Competitor pages (by frequency in top-10):**
-- https://www.legalntaxindia.com/service/gst-audit-in-india — 569w, 1 FAQs, schema: SearchAction, WebSite
-- https://www.rvaca.in/ — 12w, 0 FAQs, schema: -
-- https://www.kyragst.com/professional-gst-audit-firm-in-delhi/ — 1377w, 2 FAQs, schema: Article, BreadcrumbList, CommentAction, EntryPoint, ImageObject
-- https://guptataxconsultants.in/ — 1724w, 0 FAQs, schema: AccountingService, GeoCoordinates, PostalAddress
-- https://gstcomplianceexperts.in/ — 733w, 8 FAQs, FAQPage, schema: Answer, Article, ContactPoint, FAQPage, ImageObject
-- https://cagsachin.com/ — 16w, 0 FAQs, schema: AccountingService, PostalAddress
+- https://www.mbgcorp.com/in/gst-health-check-gst-compliance-review/ — 7w, 0 FAQs, schema: AggregateRating, BreadcrumbList, ContactPoint, Country, ListItem
+- https://intelligentgst.com/gst-compliance-health-check — 1182w, 16 FAQs, FAQPage, schema: Answer, BreadcrumbList, FAQPage, ListItem, Offer
+- https://taxclue.in/gst-health-check — 5602w, 26 FAQs, fee table, schema: BreadcrumbList, Country, EntryPoint, ImageObject, ListItem
+- https://subsidysetu.com/tools/gst-return-health-check — 592w, 4 FAQs, FAQPage, schema: Answer, BreadcrumbList, ContactPoint, Country, FAQPage
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## gst-consultant
-Our page: `/gst-notice-reply/` · competitors audited: 8 · avg words 603 · with FAQPage 2/8 · fee table 0/8 · dated 0/8 · WhatsApp 6/8 · avg FAQs 2.2
+Our page: `/gst-notice-reply/` · competitors audited: 7 · avg words 687 · with FAQPage 2/7 · fee table 0/7 · dated 0/7 · WhatsApp 5/7 · avg FAQs 2.6
 
 **Competitor pages (by frequency in top-10):**
 - https://www.newagetax.in/ — 334w, 1 FAQs, schema: WebSite
@@ -209,113 +215,97 @@ Our page: `/gst-notice-reply/` · competitors audited: 8 · avg words 603 · wit
 - https://www.hemantgarg.com/gst-consultant-gurugram — 128w, 2 FAQs, FAQPage, schema: AccountingService, Answer, FAQPage, PostalAddress, Question
 - https://khatabahitaxpert.com/ — 17w, 0 FAQs, schema: AccountingService, AdministrativeArea, Article, City, ContactPoint
 - https://gst.bihar.in/ — 12w, 0 FAQs, schema: Article, ImageObject, LegalService, Organization, Person
-- https://gst.bihar.in/gst-consultant-in-patna/ — 10w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, LegalService, ListItem
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## gst-notice
-Our page: `/gst-consultant-noida/` · competitors audited: 5 · avg words 352 · with FAQPage 2/5 · fee table 1/5 · dated 1/5 · WhatsApp 4/5 · avg FAQs 3.4
+Our page: `/gst-consultant-noida/` · competitors audited: 5 · avg words 787 · with FAQPage 2/5 · fee table 2/5 · dated 1/5 · WhatsApp 4/5 · avg FAQs 2.2
 
 **Competitor pages (by frequency in top-10):**
 - https://gst.bihar.in/gst-consultant-in-patna/ — 10w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, LegalService, ListItem
-- https://virtualauditor.in/gst-drc-01-notice-reply-in-patna — 1714w, 7 FAQs, FAQPage, fee table, schema: AccountingService, Answer, Article, BreadcrumbList, City
 - https://gst.bihar.in/ — 12w, 0 FAQs, schema: Article, ImageObject, LegalService, Organization, Person
-- https://gstlawyer.in/gst-notice-reply-service-in-patna/ — 14w, 10 FAQs, FAQPage, schema: Answer, Article, BreadcrumbList, FAQPage, ImageObject
-- https://disytax.com/gst-consultant-patna-bihar/ — 12w, 0 FAQs, schema: BreadcrumbList, ListItem
+- https://virtualauditor.in/gst-drc-01-notice-reply-in-patna — 1714w, 7 FAQs, FAQPage, fee table, schema: AccountingService, Answer, Article, BreadcrumbList, City
+- https://bihartaxconsultant.com/ — 11w, 0 FAQs, schema: ContactPoint, Organization, WebSite
+- https://taxamc.com/articles/gst/article-gst-notice-reply-patna.html — 2189w, 4 FAQs, FAQPage, fee table, schema: Answer, Article, FAQPage, ImageObject, Organization
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## gst-returns
-Our page: `/gst-return-filing-gstr-1-gstr-3b-qrmp/` · competitors audited: 1 · avg words 2939 · with FAQPage 1/1 · fee table 1/1 · dated 1/1 · WhatsApp 1/1 · avg FAQs 9.0
+Our page: `/gst-return-filing-gstr-1-gstr-3b-qrmp/` · competitors audited: 6 · avg words 1590 · with FAQPage 5/6 · fee table 3/6 · dated 3/6 · WhatsApp 6/6 · avg FAQs 7.7
 
 **Competitor pages (by frequency in top-10):**
-- https://taxgarden.in/blog/gst-return-due-dates-calendar-gstr-1-3b-9-fy-2025-26-india — 2939w, 9 FAQs, FAQPage, fee table, schema: AccountingService, AdministrativeArea, Answer, Article, BreadcrumbList
+- https://taxgarden.in/blog/gst-return-due-dates-calendar-gstr-1-3b-9-fy-2025-26-india — 2945w, 10 FAQs, FAQPage, fee table, schema: AccountingService, AdministrativeArea, Answer, Article, BreadcrumbList
+- https://ntaxsolution.com/locations/gurugram/gst-filing/ — 255w, 3 FAQs, FAQPage, schema: Answer, City, FAQPage, Organization, Question
+- https://www.quality-tax-service.com/locations/haryana/gurugram/gst-return-filing/ — 1446w, 8 FAQs, FAQPage, fee table, schema: Answer, BreadcrumbList, City, FAQPage, ListItem
+- https://gstnumber.com/gst-return-filing-in-gurugram/ — 542w, 0 FAQs, schema: City, ProfessionalService, Service
+- https://veefiling.com/gst-return-filing-regular/gurugram/ — 1722w, 9 FAQs, FAQPage, schema: AdministrativeArea, Answer, BreadcrumbList, City, FAQPage
+- https://www.industax.com/locations/haryana/gurugram/gst/gst-filing/ — 2631w, 16 FAQs, FAQPage, fee table, schema: AccountingService, AdministrativeArea, Answer, BreadcrumbList, ContactAction
+
+**Topics on 2+ competitor pages that our page does not cover (add or answer):**
+- (2) official sources
+
+## iec
+Our page: `/import-export-iec-dgft-consultant/` · competitors audited: 5 · avg words 1113 · with FAQPage 2/5 · fee table 0/5 · dated 2/5 · WhatsApp 4/5 · avg FAQs 5.8
+
+**Competitor pages (by frequency in top-10):**
+- https://www.napmeridian.com/import-export-consultant/noida — 380w, 0 FAQs, schema: ContactPoint, Country, GeoCoordinates, LocalBusiness, OpeningHoursSpecification
+- https://exportconsultant.in/top-import-export-consultant-in-noida/ — 6w, 0 FAQs, schema: Article, BreadcrumbList, ListItem, Organization, WebSite
+- https://registerease.in/services/import-export-code/noida — 1661w, 20 FAQs, FAQPage, schema: Answer, BreadcrumbList, City, ContactPoint, Country
+- https://raspinternational.in/dgft-consultant-noida/ — 2981w, 9 FAQs, FAQPage, schema: Answer, BreadcrumbList, City, ContactPoint, Country
+- https://brillianto.net/noida/dgft-consultants-in-noida.php — 541w, 0 FAQs, schema: -
 
 **No multi-competitor topic gaps detected against our page.**
 
-## iec
-Our page: `/import-export-iec-dgft-consultant/` · competitors audited: 6 · avg words 3507 · with FAQPage 1/6 · fee table 0/6 · dated 2/6 · WhatsApp 4/6 · avg FAQs 6.0
-
-**Competitor pages (by frequency in top-10):**
-- https://www.napmeridian.com/import-export-consultant/patna — 373w, 0 FAQs, schema: ContactPoint, Country, GeoCoordinates, LocalBusiness, OpeningHoursSpecification
-- https://www.fintaxx.in/import-export-consultants-in-patna-bihar — 5247w, 9 FAQs, schema: Organization, Place, Service
-- https://www.ieccodeindia.com/iec-patna — 19w, 0 FAQs, schema: -
-- https://www.raagconsultants.co.in/import-export-code-in-patna — 13207w, 9 FAQs, schema: ContactPoint, Organization
-- https://registerease.in/services/import-export-code/patna — 1819w, 18 FAQs, FAQPage, schema: Answer, BreadcrumbList, ContactPoint, Country, FAQPage
-- https://www.napmeridian.com/import-export-consultant/noida — 380w, 0 FAQs, schema: ContactPoint, Country, GeoCoordinates, LocalBusiness, OpeningHoursSpecification
-
-**Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (2) fast accurate first-time-right
-- (2) serve major export sectors
-- (2) import export pan-india coverage
-
 ## itr
-Our page: `/itr-filing-forms-itr-1-to-itr-4-documents/` · competitors audited: 4 · avg words 1278 · with FAQPage 2/4 · fee table 3/4 · dated 2/4 · WhatsApp 3/4 · avg FAQs 7.2
+Our page: `/itr-filing-forms-itr-1-to-itr-4-documents/` · competitors audited: 1 · avg words 4553 · with FAQPage 0/1 · fee table 0/1 · dated 0/1 · WhatsApp 0/1 · avg FAQs 0.0
 
 **Competitor pages (by frequency in top-10):**
-- https://taxguru.in/income-tax/itr-filing-due-dates-fy-2025-26-ay-2026-27.html — 1675w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://taxguru.in/income-tax/not-filed-your-it-return-by-4th-august-file-it-now.html — 2821w, 13 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://incometax.tools/india/itr-due-dates — 574w, 4 FAQs, FAQPage, fee table, schema: Answer, FAQPage, Question
-- https://www.taxbuddy.com/blog/belated-itr-last-date-2025 — 42w, 12 FAQs, FAQPage, schema: Answer, BlogPosting, FAQPage, ImageObject, ItemPage
+- https://grokipedia.com/page/Condonation_of_Delay_in_Filing_ITR_Due_to_Company_Merger_or_Amalgamation — 4553w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, ListItem, Organization
 
-**Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (2) failure click button cannot defeat right personal hearing
-- (2) high sale price sale developer alone alter agricultural
-- (2) duplicate bank deposit entries cannot justify reassessment beyond
-- (2) penalty under sections 271 270a unsustainable mere estimated
-- (2) cit cannot dismiss appeal non-prosecution without deciding grounds
-- (2) get taxguru app
+**No multi-competitor topic gaps detected against our page.**
 
 ## itr-tds
-Our page: `/income-tax-tds-noida/` · competitors audited: 7 · avg words 1112 · with FAQPage 2/7 · fee table 0/7 · dated 0/7 · WhatsApp 7/7 · avg FAQs 1.7
+Our page: `/income-tax-tds-faridabad/` · competitors audited: 6 · avg words 1412 · with FAQPage 2/6 · fee table 1/6 · dated 2/6 · WhatsApp 6/6 · avg FAQs 7.3
 
 **Competitor pages (by frequency in top-10):**
+- https://apstaxindia.com/income-tax-noida — 521w, 8 FAQs, FAQPage, schema: Answer, City, FAQPage, GeoCoordinates, LocalBusiness
+- https://charteredhelp.com/itr-filing-in-noida/ — 17w, 0 FAQs, schema: AccountingService, BlogPosting, BreadcrumbList, ContactPoint, Country
+- https://www.tax-eazy.com/income-tax-return-filing-noida — 1955w, 9 FAQs, FAQPage, schema: AccountingService, Answer, BreadcrumbList, City, FAQPage
+- https://taxclue.in/income-tax-return-filing-in-ghaziabad — 5957w, 27 FAQs, fee table, schema: BreadcrumbList, City, EntryPoint, ImageObject, ListItem
 - https://disytax.com/tax-consultant-ghaziabad-uttar-pradesh/ — 14w, 0 FAQs, schema: BreadcrumbList, ListItem
 - https://shubhamanand.com/income-tax-consultant-in-ghaziabad/ — 11w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization
-- https://taxadvisor.net.in/ghaziabad/ — 4w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, PropertyValueSpecification
-- https://blinkdial.com/patna/income-tax-return-filing — 3025w, 6 FAQs, FAQPage, schema: Answer, FAQPage, GeoCoordinates, LocalBusiness, OpeningHoursSpecification
-- https://blinkdial.com/patna/tax-consultants — 2998w, 6 FAQs, FAQPage, schema: Answer, FAQPage, GeoCoordinates, LocalBusiness, OpeningHoursSpecification
-- https://disytax.com/tax-consultant-patna-bihar/ — 14w, 0 FAQs, schema: BreadcrumbList, ListItem
-- https://guptataxconsultants.in/ — 1724w, 0 FAQs, schema: AccountingService, GeoCoordinates, PostalAddress
 
-**Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (2) also searches
+**No multi-competitor topic gaps detected against our page.**
 
 ## l17
-Our page: `/liquor-excise-license-delhi/` · competitors audited: 5 · avg words 1895 · with FAQPage 3/5 · fee table 4/5 · dated 2/5 · WhatsApp 3/5 · avg FAQs 6.6
+Our page: `/liquor-excise-license-delhi/` · competitors audited: 5 · avg words 1897 · with FAQPage 3/5 · fee table 4/5 · dated 2/5 · WhatsApp 3/5 · avg FAQs 6.6
 
 **Competitor pages (by frequency in top-10):**
 - https://remindlegal.com/blog/l-17-licence-for-independent-restaurants-bars-in-delhi — 1347w, 13 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, ContactPoint, FAQPage
 - https://calcguru.in/liquor-license-delhi/ — 10w, 0 FAQs, schema: BreadcrumbList, ImageObject, ListItem, Organization, WebPage
 - https://www.tableandfork.com/blog/liquor-licence-cost-in-delhi — 3131w, 15 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, City, ContactPoint
 - https://grokipedia.com/page/L-17_and_L-18_licences — 2947w, 0 FAQs, fee table, schema: Article, BreadcrumbList, ImageObject, ListItem, Organization
-- https://dineomai.com/blog/liquor-license-delhi — 2041w, 5 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, FAQPage, ImageObject
+- https://dineomai.com/blog/liquor-license-delhi — 2052w, 5 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, FAQPage, ImageObject
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## loans
-Our page: `/business-loan-mudra-working-capital-cash-credit/` · competitors audited: 6 · avg words 1976 · with FAQPage 2/6 · fee table 0/6 · dated 2/6 · WhatsApp 3/6 · avg FAQs 5.7
+Our page: `/business-loan-mudra-working-capital-cash-credit/` · competitors audited: 5 · avg words 764 · with FAQPage 1/5 · fee table 2/5 · dated 1/5 · WhatsApp 5/5 · avg FAQs 1.0
 
 **Competitor pages (by frequency in top-10):**
-- https://www.academybank.com/article/business-loan-denial-reasons-what-to-do-next — 1658w, 5 FAQs, schema: -
-- https://upmetrics.co/blog/sba-loan-denied — 3363w, 10 FAQs, FAQPage, schema: Answer, Article, BreadcrumbList, EntryPoint, FAQPage
-- https://honorecredit.com/business-loan-rejection-why-business-loans-rejected-2026/ — 1025w, 3 FAQs, FAQPage, schema: Answer, BlogPosting, BreadcrumbList, FAQPage, ImageObject
-- https://www.allbusiness.com/reasons-to-get-turned-down-for-a-business-loan — 12w, 0 FAQs, schema: Article, ImageObject, Organization, Person, WebPage
-- https://americassbdc.org/7-reasons-you-may-have-been-denied-business-financing/ — 12w, 0 FAQs, schema: Article, BreadcrumbList, EntryPoint, ImageObject, ListItem
-- https://www.crestmontcapital.com/blog/why-banks-reject-business-loan-applicationsand-how-to-overcome-this — 5786w, 16 FAQs, schema: Blog, BlogPosting, BreadcrumbList, ImageObject, ListItem
+- https://taxguru.in/finance/mudra-loans-complete-guide-shishu-kishore-tarun-tarun-plus-loans.html — 1606w, 1 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://indianbank.bank.in/en/pmmy-mudra-tarun-plus — 618w, 0 FAQs, schema: BankOrCreditUnion, ContactPoint, ItemList, ListItem
+- https://indianbank.bank.in/en/tarun-plus-scheme — 420w, 0 FAQs, schema: BankOrCreditUnion, ContactPoint, ItemList, ListItem
+- https://schemesinindia.in/central/pm-mudra-tarun-plus-20-lakh-loan — 1067w, 4 FAQs, FAQPage, fee table, schema: Answer, Article, Audience, BreadcrumbList, ContactPoint
+- https://www.unionbankofindia.bank.in/en/details/mudra-kishor-and-tarun-stp — 113w, 0 FAQs, schema: ContactPoint, ImageObject, Organization, WebPage
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## ngo-12a-80g
-Our page: `/ngo-trust-12a-80g-fcra-registration/` · competitors audited: 6 · avg words 1927 · with FAQPage 1/6 · fee table 2/6 · dated 2/6 · WhatsApp 6/6 · avg FAQs 5.7
+Our page: `/ngo-trust-12a-80g-fcra-registration/` · competitors audited: 1 · avg words 7 · with FAQPage 0/1 · fee table 0/1 · dated 0/1 · WhatsApp 1/1 · avg FAQs 0.0
 
 **Competitor pages (by frequency in top-10):**
 - https://ngoconsultancy.org/12a-80g-registration/ — 7w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization
-- https://www.icplegal.com/local-page/12a-and-80g-registration-consultant-in-gurugram — 555w, 6 FAQs, schema: BreadcrumbList, ContactPoint, Corporation, ListItem
-- https://www.legalfidelity.com/12a-80g-registration-online/gurugram — 4122w, 19 FAQs, FAQPage, fee table, schema: Answer, BreadcrumbList, Country, FAQPage, ImageObject
-- https://www.professionalutilities.com/12a-and-80g-registration/gurugram.php — 1863w, 5 FAQs, schema: City, Organization, PostalAddress, Service
-- https://www.filingraasta.com/80g-12aa-certificate-ngo — 866w, 1 FAQs, schema: -
-- https://www.patronaccounting.com/80g-registration/gurugram — 4149w, 3 FAQs, fee table, schema: BreadcrumbList, CommunicateAction, ContactPoint, Country, DownloadAction
 
 **No multi-competitor topic gaps detected against our page.**
 
@@ -331,20 +321,23 @@ Our page: `/advance-authorisation-epcg-consultant/` · competitors audited: 4 ·
 **No multi-competitor topic gaps detected against our page.**
 
 ## page__asmt-10-reply
-Our page: `/asmt-10-reply/` · competitors audited: 6 · avg words 2178 · with FAQPage 4/6 · fee table 5/6 · dated 2/6 · WhatsApp 4/6 · avg FAQs 5.7
+Our page: `/asmt-10-reply/` · competitors audited: 6 · avg words 2175 · with FAQPage 4/6 · fee table 5/6 · dated 2/6 · WhatsApp 5/6 · avg FAQs 5.7
 
 **Competitor pages (by frequency in top-10):**
 - https://customsai.in/gstnotice/asmt-10-reply — 2472w, 14 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, Country, FAQPage
-- https://taxguru.in/goods-and-service-tax/form-gst-asmt-10-meaning-procedure-reply-section-61-of-cgst-act.html — 1724w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://taxguru.in/goods-and-service-tax/submit-reply-gst-asmt-10-notice-sample-gst-notice-reply-case-study.html — 1807w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/goods-and-service-tax/form-gst-asmt-10-meaning-procedure-reply-section-61-of-cgst-act.html — 1732w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/goods-and-service-tax/submit-reply-gst-asmt-10-notice-sample-gst-notice-reply-case-study.html — 1792w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 - https://gstmunshi.com/blog/how-to-reply-gst-asmt-10-scrutiny-notice-itc-mismatch — 3132w, 9 FAQs, FAQPage, fee table, schema: AdministrativeArea, Answer, Article, BlogPosting, BreadcrumbList
 - https://gstreplyai.com/asmt-10-reply — 1723w, 5 FAQs, FAQPage, fee table, schema: Answer, Article, FAQPage, HowTo, HowToStep
-- https://clawlaw.in/blog/gst-asmt-10-scrutiny-notice-how-to-respond-2026 — 2214w, 6 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, ContactPoint, DefinedTerm
+- https://clawlaw.in/blog/gst-asmt-10-scrutiny-notice-how-to-respond-2026 — 2202w, 6 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, ContactPoint, DefinedTerm
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (2) gst hearing notice served through whatsapp invalid gujarat
-- (2) gst refund recovery without challenging sanction order invalid
-- (2) orissa rejects bail alleged 379 crore gst itc
+- (2) gst cancellation quashed despite expiry 270-day revocation period
+- (2) calcutta stays release seized gold pending customs appeal
+- (2) gst refund cannot rejected without opportunity hearing gujarat
+- (2) gta freight mustard seeds exempt gst under igst
+- (2) gstr-2a mismatch alone cannot justify itc denial gstat
+- (2) wrong gstin itc claim requires recipient verification gstat
 - (2) get taxguru app
 
 ## page__biada-land-allotment-bihar-industrial-policy
@@ -380,32 +373,39 @@ Our page: `/bihar-gst-consultant/` · competitors audited: 6 · avg words 10 · 
 **No multi-competitor topic gaps detected against our page.**
 
 ## page__bihar-startup-policy-seed-fund
-Our page: `/bihar-startup-policy-seed-fund/` · competitors audited: 2 · avg words 1605 · with FAQPage 1/2 · fee table 2/2 · dated 0/2 · WhatsApp 1/2 · avg FAQs 5.0
+Our page: `/bihar-startup-policy-seed-fund/` · competitors audited: 2 · avg words 1614 · with FAQPage 1/2 · fee table 2/2 · dated 0/2 · WhatsApp 1/2 · avg FAQs 5.0
 
 **Competitor pages (by frequency in top-10):**
-- https://ytrishi.in/bihar-startup-policy/ — 1930w, 8 FAQs, FAQPage, fee table, schema: Answer, FAQPage, ImageObject, NewsArticle, Organization
+- https://ytrishi.in/bihar-startup-policy/ — 1949w, 8 FAQs, FAQPage, fee table, schema: Answer, FAQPage, ImageObject, NewsArticle, Organization
 - https://sarkariyojana.com/scheme/bihar-startup-policy/ — 1280w, 2 FAQs, fee table, schema: BreadcrumbList, ListItem
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## page__bis-certification-isi-crs
-Our page: `/bis-certification-isi-crs/` · competitors audited: 4 · avg words 3166 · with FAQPage 3/4 · fee table 1/4 · dated 1/4 · WhatsApp 3/4 · avg FAQs 19.8
+Our page: `/bis-certification-isi-crs/` · competitors audited: 4 · avg words 609 · with FAQPage 1/4 · fee table 0/4 · dated 0/4 · WhatsApp 2/4 · avg FAQs 3.0
 
 **Competitor pages (by frequency in top-10):**
-- https://bis-certifications.com/ — 1327w, 12 FAQs, FAQPage, schema: Answer, City, ContactPoint, Country, FAQPage
 - https://www.biscertificate.com/ — 500w, 0 FAQs, schema: -
-- https://bis-certifications.com/what-is-bis-certificate-indian-bis — 7485w, 52 FAQs, FAQPage, fee table, schema: AggregateRating, Answer, Article, Brand, BreadcrumbList
-- https://www.certification-india.com/en/bis/what-is-bis/ — 3355w, 15 FAQs, FAQPage, schema: Answer, BreadcrumbList, EntryPoint, FAQPage, ImageObject
+- https://bis-certifications.com/ — 1327w, 12 FAQs, FAQPage, schema: Answer, City, ContactPoint, Country, FAQPage
+- https://www.bis.gov/ — 427w, 0 FAQs, schema: -
+- https://www.bis.gov/training — 184w, 0 FAQs, schema: -
+
+**No multi-competitor topic gaps detected against our page.**
+
+## page__business-loan-subsidy-consultant
+Our page: `/business-loan-subsidy-consultant/` · competitors audited: 2 · avg words 9 · with FAQPage 0/2 · fee table 0/2 · dated 0/2 · WhatsApp 1/2 · avg FAQs 0.0
+
+**Competitor pages (by frequency in top-10):**
+- https://calosba.ca.gov/for-small-businesses-and-non-profits/small-business-centers/ — 12w, 0 FAQs, schema: -
+- https://bankonservices.com/ — 6w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## page__gst-registration-rule-14a
-Our page: `/gst-registration-rule-14a/` · competitors audited: 3 · avg words 2327 · with FAQPage 2/3 · fee table 3/3 · dated 0/3 · WhatsApp 3/3 · avg FAQs 4.7
+Our page: `/gst-registration-rule-14a/` · competitors audited: 1 · avg words 2134 · with FAQPage 0/1 · fee table 1/1 · dated 0/1 · WhatsApp 1/1 · avg FAQs 0.0
 
 **Competitor pages (by frequency in top-10):**
-- https://taxguru.in/goods-and-service-tax/gst-registration-rule-14a-3-day-auto-approval.html — 2131w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://www.pujaraandco.com/knowledge/gst-registration-3-days-rule-9a-14a — 1569w, 7 FAQs, FAQPage, fee table, schema: AccountingService, AggregateRating, Answer, BlogPosting, BreadcrumbList
-- https://taxfetchindia.com/blog/taxation-time/gst-registration-3-days-rule-14a-guide — 3281w, 7 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, FAQPage, ImageObject
+- https://taxguru.in/goods-and-service-tax/gst-registration-rule-14a-3-day-auto-approval.html — 2134w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 
 **No multi-competitor topic gaps detected against our page.**
 
@@ -434,29 +434,33 @@ Our page: `/pmfme-subsidy-bihar/` · competitors audited: 1 · avg words 1343 ·
 
 **No multi-competitor topic gaps detected against our page.**
 
-## patent-design
-Our page: `/patent-design-registration-ip-infringement/` · competitors audited: 6 · avg words 1090 · with FAQPage 0/6 · fee table 0/6 · dated 0/6 · WhatsApp 6/6 · avg FAQs 2.0
+## page__pmfme-subsidy-consultant
+Our page: `/pmfme-subsidy-consultant/` · competitors audited: 2 · avg words 1610 · with FAQPage 1/2 · fee table 0/2 · dated 0/2 · WhatsApp 2/2 · avg FAQs 1.5
 
 **Competitor pages (by frequency in top-10):**
-- https://www.intepat.com/blog/patent-filing-procedure-process-india — 3356w, 8 FAQs, schema: BlogPosting, BreadcrumbList, ContactPoint, ImageObject, ListItem
-- https://ssrana.in/ip-laws/patents/patents-flowchart-in-india/ — 681w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization
-- https://iphelm.com/patent-filing-in-india/ — 12w, 0 FAQs, schema: BreadcrumbList, ListItem
-- https://www.legalserviceindia.com/Legal-Articles/patent-registration-process-in-india/ — 14w, 0 FAQs, schema: Article, BreadcrumbList, EntryPoint, ImageObject, ListItem
-- https://legismith.com/patent-filing-india-guide/ — 8w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, LegalService, ListItem
-- https://csatwork.in/design-registration-india/ — 2471w, 4 FAQs, schema: Article, ImageObject, Organization, Person, SiteNavigationElement
+- https://aglobalconsulting.com/scheme-pmfme — 508w, 3 FAQs, FAQPage, schema: Answer, BreadcrumbList, Country, FAQPage, ListItem
+- https://krishicenter.com/2026/11/08/pmfme-micro-food-processing-subsidy-guide/ — 2712w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, ListItem, Organization
+
+**No multi-competitor topic gaps detected against our page.**
+
+## page__pollution-noc-patna-bihar
+Our page: `/pollution-noc-patna-bihar/` · competitors audited: 1 · avg words 10 · with FAQPage 0/1 · fee table 0/1 · dated 0/1 · WhatsApp 1/1 · avg FAQs 0.0
+
+**Competitor pages (by frequency in top-10):**
+- https://patnaconsultant.com/patna/bihar-state-pollution-license-consultant-patna-bihar/ — 10w, 0 FAQs, schema: Article, ImageObject, Organization, Person, Place
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## pmfme
-Our page: `/pmfme-subsidy-consultant/` · competitors audited: 6 · avg words 1223 · with FAQPage 4/6 · fee table 1/6 · dated 0/6 · WhatsApp 6/6 · avg FAQs 5.0
+Our page: `/pmfme-subsidy-consultant/` · competitors audited: 6 · avg words 1500 · with FAQPage 5/6 · fee table 2/6 · dated 0/6 · WhatsApp 6/6 · avg FAQs 6.7
 
 **Competitor pages (by frequency in top-10):**
 - https://aglobalconsulting.com/scheme-pmfme — 508w, 3 FAQs, FAQPage, schema: Answer, BreadcrumbList, Country, FAQPage, ListItem
 - https://pmfme.satyasupport.co.in/ — 390w, 3 FAQs, schema: -
-- https://infigo.co.in/gurgaon-gurugram/services/government-subsidies — 900w, 3 FAQs, FAQPage, schema: AggregateRating, Answer, BreadcrumbList, City, CreativeWork
-- https://keyurfoodprocessingandfinance.com/ — 1485w, 4 FAQs, schema: -
 - https://infigo.co.in/patna/services/government-subsidies — 874w, 3 FAQs, FAQPage, schema: AggregateRating, Answer, BreadcrumbList, City, CreativeWork
 - https://cred.fastlegal.in/project-report/scheme/pmfme/patna — 3181w, 14 FAQs, FAQPage, fee table, schema: AggregateRating, Answer, BreadcrumbList, ContactPoint, FAQPage
+- https://infigo.co.in/ghaziabad/services/government-subsidies — 890w, 3 FAQs, FAQPage, schema: AggregateRating, Answer, BreadcrumbList, City, CreativeWork
+- https://cred.fastlegal.in/project-report/scheme/pmfme/ghaziabad — 3157w, 14 FAQs, FAQPage, fee table, schema: AggregateRating, Answer, BreadcrumbList, ContactPoint, FAQPage
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
 - (2) found custom project
@@ -469,6 +473,16 @@ Our page: `/pmfme-subsidy-consultant/` · competitors audited: 6 · avg words 12
 - (2) fssai fostac training food safety supervisor certification
 - (2) food safety systems
 - (2) checklist sent
+- (2) report includes
+- (2) eligibility checklist
+- (2) sharma electronics repair
+- (2) executive summary
+- (2) machinery equipment
+- (2) key ratios break-even swot
+- (2) fill form
+- (2) report prepared
+- (2) download submit
+- (2) related resources
 
 ## pmfme-2
 Our page: `/pmfme-subsidy-consultant/` · competitors audited: 4 · avg words 1017 · with FAQPage 1/4 · fee table 1/4 · dated 0/4 · WhatsApp 2/4 · avg FAQs 1.5
@@ -482,60 +496,55 @@ Our page: `/pmfme-subsidy-consultant/` · competitors audited: 4 · avg words 10
 **No multi-competitor topic gaps detected against our page.**
 
 ## pollution-noc
-Our page: `/pollution-noc-patna-bihar/` · competitors audited: 5 · avg words 1219 · with FAQPage 2/5 · fee table 2/5 · dated 2/5 · WhatsApp 4/5 · avg FAQs 4.4
+Our page: `/pollution-noc-gurugram-faridabad/` · competitors audited: 6 · avg words 978 · with FAQPage 4/6 · fee table 0/6 · dated 1/6 · WhatsApp 4/6 · avg FAQs 4.8
 
 **Competitor pages (by frequency in top-10):**
-- https://drishticonsultancy.com/pollution-noc/ — 1299w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, ListItem, Organization
-- http://www.sagarncompany.com/pollution-control-consultant-in-delhi-ncr — 268w, 0 FAQs, schema: -
-- https://mcdcompliance.com/other-services/dpcc-consent-delhi/ — 1676w, 8 FAQs, FAQPage, fee table, schema: AdministrativeArea, Answer, BreadcrumbList, City, FAQPage
-- https://biz-maestro.com/pollution-noc/ — 18w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, ListItem, Organization
-- https://lawgicalguru.in/pollution-noc-in-delhi/ — 2834w, 14 FAQs, FAQPage, fee table, schema: Answer, BreadcrumbList, ContactPoint, Country, FAQPage
+- https://fssaisolution.in/services/pollution-control-noc/ — 738w, 3 FAQs, FAQPage, schema: Answer, BreadcrumbList, City, Country, FAQPage
+- https://factorylicence.in/blogs/pollution-noc-ghaziabad-fees-documents-apply-online — 3446w, 13 FAQs, FAQPage, schema: Answer, BlogPosting, BreadcrumbList, ContactPoint, FAQPage
+- https://www.muamat.com/offers/listing/get-pollution-noc-for-factory-in-ghaziabad-with-proper-guidance/ — 16w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization
+- https://patnaconsultant.com/patna/bihar-state-pollution-license-consultant-patna-bihar/ — 10w, 0 FAQs, schema: Article, ImageObject, Organization, Person, Place
+- https://clearlycomply.org/services/pollution-noc/pollution-noc-certificate/patna/ — 594w, 11 FAQs, FAQPage, schema: AggregateRating, Answer, Brand, BreadcrumbList, FAQPage
+- https://filinglab.com/patna/pollution-noc — 1068w, 2 FAQs, FAQPage, schema: AdministrativeArea, Answer, BreadcrumbList, City, ContactPoint
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## public-ltd
-Our page: `/public-limited-company-registration/` · competitors audited: 5 · avg words 1480 · with FAQPage 1/5 · fee table 1/5 · dated 3/5 · WhatsApp 4/5 · avg FAQs 3.4
+Our page: `/public-limited-company-registration/` · competitors audited: 6 · avg words 1917 · with FAQPage 4/6 · fee table 3/6 · dated 4/6 · WhatsApp 4/6 · avg FAQs 5.5
 
 **Competitor pages (by frequency in top-10):**
 - https://www.indiafilings.com/public-limited-company/public-limited-company-registration-guide — 683w, 1 FAQs, schema: Article, BreadcrumbList, ImageObject, ItemList, ListItem
-- https://www.legalraasta.com/public-limited-company-registration/ — 946w, 2 FAQs, schema: -
-- https://corpbiz.io/public-limited-company-registration — 3474w, 4 FAQs, fee table, schema: AggregateOffer, AggregateRating, ContactPoint, Offer, Organization
 - https://www.taxocity.com/blogs/public-limited-company-registration — 1912w, 9 FAQs, FAQPage, schema: Answer, FAQPage, Question
-- https://www.indiafilings.com/public-limited-company/registration — 387w, 1 FAQs, schema: AggregateRating, Brand, BreadcrumbList, ItemList, ListItem
-
-**No multi-competitor topic gaps detected against our page.**
-
-## rule14a
-Our page: `/gst-registration-rule-14a/` · competitors audited: 6 · avg words 2411 · with FAQPage 3/6 · fee table 6/6 · dated 0/6 · WhatsApp 5/6 · avg FAQs 3.8
-
-**Competitor pages (by frequency in top-10):**
-- https://taxguru.in/goods-and-service-tax/gst-registration-rule-14a-3-day-auto-approval.html — 2131w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://taxguru.in/goods-and-service-tax/gst-rule-14a-fast-track-gst-registration-practical-issues-solutions.html — 1586w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://www.patronaccounting.com/gst-registration-rule-14a — 3200w, 1 FAQs, fee table, schema: BreadcrumbList, CommunicateAction, ContactPoint, DownloadAction, EntryPoint
-- https://www.taxplead.com/blog/gst-registration-rule-14a-simplified-scheme-guide — 2703w, 8 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, FAQPage, ImageObject
-- https://taxfetchindia.com/blog/taxation-time/gst-registration-3-days-rule-14a-guide — 3281w, 7 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, FAQPage, ImageObject
-- https://www.pujaraandco.com/knowledge/gst-registration-3-days-rule-9a-14a — 1569w, 7 FAQs, FAQPage, fee table, schema: AccountingService, AggregateRating, Answer, BlogPosting, BreadcrumbList
+- https://finlaw.in/public-limited-company-registration — 852w, 0 FAQs, schema: -
+- https://taxlegit.com/public-limited-company-registration — 2162w, 6 FAQs, FAQPage, fee table, schema: Answer, BreadcrumbList, ContactPoint, Country, FAQPage
+- https://www.psrcompliance.com/public-limited-company-registration/ — 1954w, 5 FAQs, FAQPage, fee table, schema: Answer, BreadcrumbList, FAQPage, ImageObject, ListItem
+- https://www.registerkaro.in/public-limited-company-registration — 3944w, 12 FAQs, FAQPage, fee table, schema: AggregateRating, Answer, Brand, BreadcrumbList, Country
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (2) gst hearing notice served through whatsapp invalid gujarat
-- (2) mere non-generation e-way bill cannot justify penalty gstat
-- (2) gst refund recovery without challenging sanction order invalid
-- (2) orissa rejects bail alleged 379 crore gst itc
-- (2) gst demand beyond show cause notice invalid gstat
-- (2) get taxguru app
+- (3) limited liability
+- (2) documents required
+- (2) step obtain digital signature certificates dsc
+- (2) step apply director identification number din
+- (2) separate legal entity
+- (2) perpetual succession
 
-## shop-act
-Our page: `/shop-act-epf-esic-noida/` · competitors audited: 6 · avg words 5189 · with FAQPage 2/6 · fee table 2/6 · dated 2/6 · WhatsApp 5/6 · avg FAQs 4.8
+## rule14a
+Our page: `/gst-registration-rule-14a/` · competitors audited: 5 · avg words 2305 · with FAQPage 2/5 · fee table 4/5 · dated 1/5 · WhatsApp 4/5 · avg FAQs 4.4
 
 **Competitor pages (by frequency in top-10):**
-- https://www.patronaccounting.com/shop-act-registration/gurugram — 3241w, 10 FAQs, FAQPage, fee table, schema: AdministrativeArea, Answer, BreadcrumbList, City, CommunicateAction
-- https://www.regiscorp.co.in/shop-establishment-registration-in-gurugram — 898w, 9 FAQs, FAQPage, schema: AdministrativeArea, Answer, City, FAQPage, LegalService
-- https://auditlabs.in/blog/shop-and-establishment-registration-in-gurugram — 593w, 1 FAQs, schema: Article, BreadcrumbList, ListItem, Organization, WebPage
-- https://www.zerocorporates.com/shop-establishment-registration/gurugram/ — 7117w, 0 FAQs, fee table, schema: -
-- https://www.startupfino.com/services/shop-and-establishment-registration-in-gurugram — 2408w, 3 FAQs, schema: -
-- https://www.raagconsultants.co.in/shop-and-establishment-license-registration-in-gurugram — 16882w, 6 FAQs, schema: ContactPoint, Organization
+- https://taxguru.in/goods-and-service-tax/gst-registration-rule-14a-3-day-auto-approval.html — 2134w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/goods-and-service-tax/gst-rule-14a-fast-track-gst-registration-practical-issues-solutions.html — 1591w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://www.patronaccounting.com/gst-registration-rule-14a — 3200w, 1 FAQs, fee table, schema: BreadcrumbList, CommunicateAction, ContactPoint, DownloadAction, EntryPoint
+- https://www.taxplead.com/blog/gst-registration-rule-14a-simplified-scheme-guide — 2703w, 8 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, FAQPage, ImageObject
+- https://getapril.in/blog/rule-14a-gst-registration-3-days — 1899w, 13 FAQs, FAQPage, schema: Answer, BlogPosting, BreadcrumbList, FAQPage, ImageObject
 
-**No multi-competitor topic gaps detected against our page.**
+**Topics on 2+ competitor pages that our page does not cover (add or answer):**
+- (2) gst cancellation quashed despite expiry 270-day revocation period
+- (2) calcutta stays release seized gold pending customs appeal
+- (2) gst refund cannot rejected without opportunity hearing gujarat
+- (2) gta freight mustard seeds exempt gst under igst
+- (2) gstr-2a mismatch alone cannot justify itc denial gstat
+- (2) wrong gstin itc claim requires recipient verification gstat
+- (2) get taxguru app
 
 ## sole-prop
 Our page: `/sole-proprietorship-registration-udyam-gst/` · competitors audited: 6 · avg words 1954 · with FAQPage 3/6 · fee table 3/6 · dated 1/6 · WhatsApp 5/6 · avg FAQs 11.0
@@ -553,32 +562,17 @@ Our page: `/sole-proprietorship-registration-udyam-gst/` · competitors audited:
 - (2) Q: long take register sole proprietorship
 - (2) start proprietorship
 
-## trademark
-Our page: `/trademark-registration-noida/` · competitors audited: 6 · avg words 3730 · with FAQPage 5/6 · fee table 3/6 · dated 3/6 · WhatsApp 5/6 · avg FAQs 10.5
-
-**Competitor pages (by frequency in top-10):**
-- https://www.raagconsultants.co.in/trademark-registration-in-gurugram — 12586w, 14 FAQs, fee table, schema: ContactPoint, Organization
-- https://registerease.in/services/trademark-registration/gurugram — 1806w, 20 FAQs, FAQPage, schema: Answer, BreadcrumbList, City, ContactPoint, Country
-- https://www.eazyshine.in/cities/gurugram/ — 972w, 7 FAQs, FAQPage, schema: Answer, BreadcrumbList, City, FAQPage, LegalService
-- https://ssrana.in/ip-laws/trademarks-in-india/trademarks-registeration-in-gurugram/ — 1846w, 7 FAQs, FAQPage, schema: Answer, BreadcrumbList, EntryPoint, FAQPage, ImageObject
-- https://www.patronaccounting.com/trademark-registration/gurugram — 3539w, 9 FAQs, FAQPage, fee table, schema: AdministrativeArea, Answer, BreadcrumbList, City, CommunicateAction
-- https://www.shresthlegal.in/trademarks/registration/gurugram/ — 1632w, 6 FAQs, FAQPage, fee table, schema: Answer, BreadcrumbList, City, FAQPage, GeoCoordinates
-
-**No multi-competitor topic gaps detected against our page.**
-
 ## udyam
-Our page: `/msme-schemes/` · competitors audited: 6 · avg words 3577 · with FAQPage 2/6 · fee table 2/6 · dated 1/6 · WhatsApp 4/6 · avg FAQs 15.0
+Our page: `/msme-schemes/` · competitors audited: 5 · avg words 813 · with FAQPage 3/5 · fee table 1/5 · dated 0/5 · WhatsApp 3/5 · avg FAQs 10.6
 
 **Competitor pages (by frequency in top-10):**
 - https://udyamconsultant.com/ — 1019w, 20 FAQs, schema: Action, AdministrativeArea, AggregateRating, Audience, BreadcrumbList
-- https://varahii.com/udyam-msme-registration-consultant-in-ghaziabad — 1515w, 8 FAQs, FAQPage, fee table, schema: AggregateRating, Answer, Brand, BreadcrumbList, DefinedRegion
-- https://e-startup.in/udyam-registration/uttar-pradesh/ghaziabad — 1400w, 7 FAQs, schema: Brand, BreadcrumbList, City, ContactPoint, Country
-- https://registerease.in/services/msme-udyam-registration/ghaziabad — 1778w, 20 FAQs, FAQPage, schema: Answer, BreadcrumbList, City, ContactPoint, Country
-- https://taxclue.in/msme-udyam-registration-in-ghaziabad — 5473w, 29 FAQs, fee table, schema: BreadcrumbList, City, EntryPoint, ImageObject, ListItem
-- https://www.raagconsultants.co.in/msme-registration-ghaziabad — 10282w, 6 FAQs, schema: ContactPoint, Organization
+- https://anishaassociates.com/services/udyam-msme-registration/ — 10w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization
+- https://saketco.in/msme-registration-patna/ — 10w, 8 FAQs, FAQPage, schema: Answer, Article, FAQPage, ImageObject, LocalBusiness
+- https://registerease.in/services/msme-udyam-registration/patna — 2040w, 18 FAQs, FAQPage, schema: Answer, BreadcrumbList, ContactPoint, Country, FAQPage
+- https://yourskart.in/msme-udyam-registration-patna — 987w, 7 FAQs, FAQPage, fee table, schema: Answer, BreadcrumbList, City, FAQPage, ListItem
 
-**Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (2) Q: udyam mandatory
+**No multi-competitor topic gaps detected against our page.**
 
 ## Keyword universe (autosuggest)
 Total suggested keywords tracked: 555 · new today: 0
