@@ -2219,6 +2219,10 @@
   "new labour code compliance checklist": {
    "first_seen": "2026-12-04",
    "from": "Labour Code Compliance"
+  },
+  "drc 01 reply for penalty u/s 74 format gst": {
+   "first_seen": "2026-12-20",
+   "from": "DRC-01C Reply"
   }
  },
  "history": [
@@ -2611,6 +2615,11 @@
    "date": "2026-12-19",
    "new": 0,
    "total": 555
+  },
+  {
+   "date": "2026-12-20",
+   "new": 1,
+   "total": 556
   }
  ]
 }
