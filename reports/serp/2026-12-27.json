@@ -1,0 +1,2600 @@
+{
+ "run_id": "2026-12-27_bing",
+ "run_date_ist": "2026-12-27",
+ "engine": "bing",
+ "tool": "ddgs",
+ "locale": {
+  "region": "in-en"
+ },
+ "queries": [
+  {
+   "query_id": "gst-audit__3",
+   "keyword_group": "gst-audit",
+   "city": "india",
+   "query": "DGGI summons what to do",
+   "own_url": "/gst-audit-assessment-dggi-health-check/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:20:57.433919Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://lexverge.com/blog/dggi-summons-what-to-do/",
+     "title": "DGGI Summons Under Section 70: What to Do | LexVerge",
+     "snippet": "Oct 8, 2026 \u00b7 Received a DGGI summons under section 70 CGST? How to verify it, prepare for the statement, retract errors, assess arrest risk and what happens next.",
+     "url_normalized": "lexverge.com/blog/dggi-summons-what-to-do",
+     "domain": "lexverge.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://kpjuris.com/insights/dggi-summons-gst-investigation",
+     "title": "DGGI Summons and GST Investigations: What to Do - KP Juris",
+     "snippet": "Read the summons closely, collect the documents it asks for, prepare a clear chronology and reconcile the figures beforehand. Answer truthfully and within your knowledge, and read the recorded statement carefully before signing it.",
+     "url_normalized": "kpjuris.com/insights/dggi-summons-gst-investigation",
+     "domain": "kpjuris.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://howpremium.com/how-to-report-suspected-gst-evasion-in-india-where-to-report-and-what-to-include/",
+     "title": "Report GST Evasion in India: DGGI Contacts and What to Include",
+     "snippet": "Oct 13, 2026 \u00b7 Find where to report suspected GST evasion in India, what facts and lawful evidence to provide, how rewards work, and how to verify a suspicious DGGI or CBIC summons.",
+     "url_normalized": "howpremium.com/how-to-report-suspected-gst-evasion-in-india-where-to-report-and-what-to-include",
+     "domain": "howpremium.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://taxguru.in/goods-and-service-tax/diggi-guidelines-gst-investigations-summons.html",
+     "title": "Recent DIGGI Guidelines on GST Investigations / Summons",
+     "snippet": "Apr 10, 2024 \u00b7 Explore recent guidelines by DGGI on GST investigations and summons, aimed at improving taxpayer experience and preventing harassment during tax proceedings.",
+     "url_normalized": "taxguru.in/goods-and-service-tax/diggi-guidelines-gst-investigations-summons.html",
+     "domain": "taxguru.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://ca-asr.com/insights/dggi-summons-guide/",
+     "title": "DGGI Summons: What It Means and How to Respond",
+     "snippet": "Jun 8, 2025 \u00b7 A DGGI summons is more serious than a regular GST notice. What it means, what not to say, and how to respond if your business receives one.",
+     "url_normalized": "ca-asr.com/insights/dggi-summons-guide",
+     "domain": "ca-asr.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.lexology.com/library/detail.aspx?g=eb9958fd-3453-4901-a940-126a4a7112eb",
+     "title": "Recent Guidelines from DGGI & CBIC on GST Investigations to ...",
+     "snippet": "Apr 4, 2024 \u00b7 From time-to-time, taxpayers have made representations concerning departmental conduct in investigations and summons and have frequently sought judicial review against high-handed actions by...",
+     "url_normalized": "lexology.com/library/detail.aspx?g=eb9958fd-3453-4901-a940-126a4a7112eb",
+     "domain": "lexology.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://dggi.cbic.gov.in/dggi-ui/",
+     "title": "DGGI - Directorate General of GST Intelligence",
+     "snippet": "Jan 16, 2024 \u00b7 Official website of the Directorate General of GST Intelligence. Verify DIN, RFN numbers, eOffice issue numbers, report GST evasion, and access public information.",
+     "url_normalized": "dggi.cbic.gov.in/dggi-ui",
+     "domain": "dggi.cbic.gov.in",
+     "domain_type": "government"
+    }
+   ]
+  },
+  {
+   "query_id": "page__pvt-ltd-vs-llp-vs-opc",
+   "keyword_group": "page",
+   "city": "",
+   "query": "Pvt Ltd vs LLP vs OPC",
+   "own_url": "/pvt-ltd-vs-llp-vs-opc/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:21:18.584680Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7BygHUcvF8PLnRd8ctTLTyAFnsXUZBlGUhmiWtGV_hCv8wSUeQHFgp6FwnQj-JmAlhwvHLdr_DvIeHRjTNRiEJmSjM-ZocP3pX16e1L8sy8rVMJfqBgUgOlKlAE8Qu7q4yllAXNnhry8Rt471tW3DIXpo27qG-4fdhLwfOYaB0x1SVrb9eDzf-eMgS5SckJDrLUCAc",
+     "title": "Private Limited vs. LLP vs. OPC - Which to Setup",
+     "snippet": "May 26, 2026 - Q: Which structure has the lowest compliance requirements? A: LLPs generally have the lowest compliance burden.",
+     "url_normalized": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7BygHUcvF8PLnRd8ctTLTyAFnsXUZBlGUhmiWtGV_hCv8wSUeQHFgp6FwnQj-JmAlhwvHLdr_DvIeHRjTNRiEJmSjM-ZocP3pX16e1L8sy8rVMJfqBgUgOlKlAE8Qu7q4yllAXNnhry8Rt471tW3DIXpo27qG-4fdhLwfOYaB0x1SVrb9eDzf-eMgS5SckJDrLUCAc",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7BygaJ8F0S4v0dNn-wVHXRO-BkV5DPvHMWjSVFb3O828G_JSpZExdWeNHPLQAg1s1qGhPvRJraR0AvsJ3OaRj96N0VOjtX8rhAyxkkxtSpECTzj3ar93je_pgJvtcDKFIKpctSDuoNNj8baCiNAYGdPMXkIPXVCT3bQZ3Dl-DzqLCOADnD5qbtgZdfJT3gdyBfJEzCKoT9ItogfIX9ZSUvFBVN4jOcA",
+     "title": "Partnership vs LLP vs Pvt Ltd - Comparison & Differences",
+     "snippet": "August 12, 2026 - The primary difference is that a Private Limited Company requires a minimum of two members (shareholders) to incorporate, while an OPC can\u2026",
+     "url_normalized": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7BygaJ8F0S4v0dNn-wVHXRO-BkV5DPvHMWjSVFb3O828G_JSpZExdWeNHPLQAg1s1qGhPvRJraR0AvsJ3OaRj96N0VOjtX8rhAyxkkxtSpECTzj3ar93je_pgJvtcDKFIKpctSDuoNNj8baCiNAYGdPMXkIPXVCT3bQZ3Dl-DzqLCOADnD5qbtgZdfJT3gdyBfJEzCKoT9ItogfIX9ZSUvFBVN4jOcA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7ByglvmDHEFWtw3Hn89o7PYQatgGi8Rn2Fc6floLgDaeEi4ENJrSmZrWxpMeiuunmR9Toxy3ezLCU9hMfjJ3-TwkegJTkR26wulNjcsl285yJBaFYMvgcSh15WCnOzVGCyXLamD03HWa4bVuV1ENP9MxJVVeb2rKeNBiUNsSKQvu5StRj3t_votKzobx7evnyUD",
+     "title": "Pvt Ltd vs LLP vs OPC \u2014 Which Structure Fits? | Pujara & Co",
+     "snippet": "May 30, 2026 - Solo founder who wants a corporate shell with minimal compliance and plans to stay solo \u2192 OPC.",
+     "url_normalized": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7ByglvmDHEFWtw3Hn89o7PYQatgGi8Rn2Fc6floLgDaeEi4ENJrSmZrWxpMeiuunmR9Toxy3ezLCU9hMfjJ3-TwkegJTkR26wulNjcsl285yJBaFYMvgcSh15WCnOzVGCyXLamD03HWa4bVuV1ENP9MxJVVeb2rKeNBiUNsSKQvu5StRj3t_votKzobx7evnyUD",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7Byg4T6UduzoT74ZiX8e7pQqsHE35Eb9skAdatWlgwEAKCRnOHnylcC1RdLNYa9qff6y4yqH7GSVCzH0KJ5f5jiNETs7gWLDgcybe8oe8sBLy9wMCP9eb3wWOrjnwuHF7Hq83Bs-Em3SF_ywmbIMtAaNYRoUjU3EeVeYDrdw4bOcfTgOPWCymF0ZttxDoTLRCzLYO-BbCxEycu6rCVJ8RolESx7kbYHAA",
+     "title": "Pvt Ltd vs LLP vs OPC vs Proprietorship: Which Should You Register?",
+     "snippet": "October 13, 2026 - Alone, want a corporate form, no co-founder available? OPC \u2014 but look hard for a second shareholder first.",
+     "url_normalized": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7Byg4T6UduzoT74ZiX8e7pQqsHE35Eb9skAdatWlgwEAKCRnOHnylcC1RdLNYa9qff6y4yqH7GSVCzH0KJ5f5jiNETs7gWLDgcybe8oe8sBLy9wMCP9eb3wWOrjnwuHF7Hq83Bs-Em3SF_ywmbIMtAaNYRoUjU3EeVeYDrdw4bOcfTgOPWCymF0ZttxDoTLRCzLYO-BbCxEycu6rCVJ8RolESx7kbYHAA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7ByhCWHe97Cdqx4OHjhyR8--sFf79LU1Ag8iytsv8b-Plj_qVLIaOzj-dyY0qtExshpPvD_ufH6p28pP3bjM7Tk7KO3agwl8M9vXMnsqFbq5ZIdAZLpBLsaY_vXkinANaO6uvogdhTrYXcU36XmGqmByzuOBxBB_k845srwmepHVJCtulKh5hETX8Av1Hky8n2Dv5dQBUfXiKWYNGFeduqrUMMJDwA",
+     "title": "Pvt Ltd vs LLP vs OPC \u2013 Which One to Choose in 2026",
+     "snippet": "May 5, 2026 - One Person Company (OPC) is most beneficial for a single entrepreneur who is looking for limited liability protection with full ownership.",
+     "url_normalized": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7ByhCWHe97Cdqx4OHjhyR8--sFf79LU1Ag8iytsv8b-Plj_qVLIaOzj-dyY0qtExshpPvD_ufH6p28pP3bjM7Tk7KO3agwl8M9vXMnsqFbq5ZIdAZLpBLsaY_vXkinANaO6uvogdhTrYXcU36XmGqmByzuOBxBB_k845srwmepHVJCtulKh5hETX8Av1Hky8n2Dv5dQBUfXiKWYNGFeduqrUMMJDwA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7ByheYtD9jGPvmTjGj7Eu-D_z-PVRaGS_aQo9frrbYsmsorfrqBg6IYkvRsmIzjov6t5SmKLWI-534U-FFVV43dzkBuffL822o4ZoVMR1tBZitjpCsa1E3Co9gUK94S6z_MLLRMNcqPPWhUOlNewyI0mjNbtPz8JQ5fkG-u2b9p6YuvJrMctChO8ks_jKnECA",
+     "title": "Pvt Ltd vs LLP vs OPC: Which Should You Actually Register? - Vittara Advisory",
+     "snippet": "September 9, 2026 - Short answer: if you will raise investment or issue ESOPs, register a Private Limited company. If you are one person with no plans to raise, an OPC fits.",
+     "url_normalized": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7ByheYtD9jGPvmTjGj7Eu-D_z-PVRaGS_aQo9frrbYsmsorfrqBg6IYkvRsmIzjov6t5SmKLWI-534U-FFVV43dzkBuffL822o4ZoVMR1tBZitjpCsa1E3Co9gUK94S6z_MLLRMNcqPPWhUOlNewyI0mjNbtPz8JQ5fkG-u2b9p6YuvJrMctChO8ks_jKnECA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7ByhrbQMKP1f0XFv2QBy3suHTb5iNjzzDuqqdugioFHtpkT9gvWxi2Ukw2xeriyAlA3BQOjxKsTVrZ6IeSmRS2WyGbl9NgoOs2VTLait3wKfewfmz1oDXmqYKDhoLc8PEJx5z9hNbUw0xLNbLBt3Yn1o8Y_atUipZaSTK57gjTxfvvCQDgL47XTbKn2jumdyVolfjY8FWarpLZNLBjKyxdiGNgVf3QB",
+     "title": "Pvt Ltd vs LLP vs OPC \u2014 Ultimate Startup Structure Comparison | Golden Verdict \u2014 Golden Verdict | Golden Verdict",
+     "snippet": "June 5, 2026 - Pvt Ltd: highest (enterprise customers, investors, banks). OPC: high (similar to Pvt Ltd but slightly less for cross-border).",
+     "url_normalized": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7ByhrbQMKP1f0XFv2QBy3suHTb5iNjzzDuqqdugioFHtpkT9gvWxi2Ukw2xeriyAlA3BQOjxKsTVrZ6IeSmRS2WyGbl9NgoOs2VTLait3wKfewfmz1oDXmqYKDhoLc8PEJx5z9hNbUw0xLNbLBt3Yn1o8Y_atUipZaSTK57gjTxfvvCQDgL47XTbKn2jumdyVolfjY8FWarpLZNLBjKyxdiGNgVf3QB",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 8,
+     "url": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7Byh2_tscEVRZ08GlN7gUaiMRXG8gjK9rbSEUdAMqoctUYxAKqhjvb4GZxDgLWpxSNzTjcTM7Bsa1pDTupHJN710pqcQU-mAXVEXcmQR8ZGS8JuByrww1rtLyYyisUMZyqisE8pzAxRSuBZAmhiXDGY0cucqsM04Vh5Xd8kFBH8qGwB2JjiP-Co9g-KdvNtbGzmk0VMUAA",
+     "title": "Pvt Ltd vs LLP vs OPC | Virtual Auditor",
+     "snippet": "August 14, 2026 - Choose LLP for professional practices, bootstrapped businesses, or partnership structures wanting limited liability without statutory\u2026",
+     "url_normalized": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7Byh2_tscEVRZ08GlN7gUaiMRXG8gjK9rbSEUdAMqoctUYxAKqhjvb4GZxDgLWpxSNzTjcTM7Bsa1pDTupHJN710pqcQU-mAXVEXcmQR8ZGS8JuByrww1rtLyYyisUMZyqisE8pzAxRSuBZAmhiXDGY0cucqsM04Vh5Xd8kFBH8qGwB2JjiP-Co9g-KdvNtbGzmk0VMUAA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 9,
+     "url": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7ByiID8Mujq-8NUJOmyoikuJqCw3EJeVMQnsf6dojbAtWQBxNVMZn-bIPUDgtI9SPzXl_yT55sB51p3-MLxHizfZzpz869K8q8G7-gbf_BVx7vdaDGUTQauZvamTWZNf1uZuCCwoH0eMXI__hvmXv0d1BTD-AiZ6cA8r9JnxeFqHQeao42j76FuCg",
+     "title": "Pvt Ltd vs LLP vs OPC: Tax, Funding & Compliance 2026",
+     "snippet": "To avoid strict compliance, choose LLP, making it ideal for professional service providers. Private Limited vs. LLP vs OPC: Which Structure is Best in 2026?",
+     "url_normalized": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7ByiID8Mujq-8NUJOmyoikuJqCw3EJeVMQnsf6dojbAtWQBxNVMZn-bIPUDgtI9SPzXl_yT55sB51p3-MLxHizfZzpz869K8q8G7-gbf_BVx7vdaDGUTQauZvamTWZNf1uZuCCwoH0eMXI__hvmXv0d1BTD-AiZ6cA8r9JnxeFqHQeao42j76FuCg",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 10,
+     "url": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7Byin_YRUBjBmZmVPfGqvK2WAbAr8owxSCV970bb_Leupq_1MGkImDEFnj98wLPNeCzJLYewgn714nKct7ESP72pSGgaKK2xdq7ChJcewXzNBzIwi_EzluqMJN2TvNqPSBlHJ3S1NUX571gCbeBCK7RWaaSaWqESh1rgNLcHzKCkCn0sFlx_PaYvb2La5kptcTnap-rcDBaxT5TZ5o6DA",
+     "title": "Pvt Ltd vs LLP vs OPC: Which is Better for Your Business in 2026? | Best Business Coach and Consultant in India",
+     "snippet": "October 10, 2026 - High: mandatory audits, 4+ board meetings, AOC-4 & MGT-7 filings, fines hit Rs 5 lakh for misses. Moderate, like Pvt Ltd but skips AGM.",
+     "url_normalized": "/go/v1/AWBxBd8M7cLpazCuTAELre9X2TjaXAwH0VAFt7Byin_YRUBjBmZmVPfGqvK2WAbAr8owxSCV970bb_Leupq_1MGkImDEFnj98wLPNeCzJLYewgn714nKct7ESP72pSGgaKK2xdq7ChJcewXzNBzIwi_EzluqMJN2TvNqPSBlHJ3S1NUX571gCbeBCK7RWaaSaWqESh1rgNLcHzKCkCn0sFlx_PaYvb2La5kptcTnap-rcDBaxT5TZ5o6DA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "gem__faridabad",
+   "keyword_group": "gem",
+   "city": "faridabad",
+   "query": "GeM registration consultant Faridabad",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:21:40.785204Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.justdial.com/Faridabad/Gem-Registration-Consultants/nct-12070033",
+     "title": "Top Gem Registration Consultants in Faridabad - Best Gem ...",
+     "snippet": "Government e-marketplace (GeM) consultants offer a range of services tailored to help businesses navigate the complexities of selling to the Indian government. The pricing for these services varies widely depending on the scope and duration of the engagement.",
+     "url_normalized": "justdial.com/Faridabad/Gem-Registration-Consultants/nct-12070033",
+     "domain": "justdial.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 2,
+     "url": "https://gemtenderservice.com/gem-consultant-faridabad",
+     "title": "GeM Consultant in Faridabad | Registration & Tender \u2013 Haryana",
+     "snippet": "Expert GeM consultant in Faridabad. GeM registration, tender bidding for Faridabad MSMEs in auto parts, rubber, textiles and industrial goods. Business enquiries welcome.",
+     "url_normalized": "gemtenderservice.com/gem-consultant-faridabad",
+     "domain": "gemtenderservice.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://www.tendersontime.com/faridabad-gem-services-registration-consultant/",
+     "title": "Trusted GeM Consultant in Faridabad \u2013 Simplify Your GeM ...",
+     "snippet": "We are your trusted Government eMarketplace consultant in Faridabad, providing professional services for GeM registration, vendor onboarding, bid participation, catalog listing, and complete assistance throughout the procurement lifecycle.",
+     "url_normalized": "tendersontime.com/faridabad-gem-services-registration-consultant",
+     "domain": "tendersontime.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.legalpapersindia.com/faridabad/gem-registration",
+     "title": "GEM Registration in Faridabad | Legal Papers India",
+     "snippet": "Legal Papers India provides Pan-India GEM registration assistance, helping businesses in Faridabad complete the process smoothly through a fully remote model. We do not operate as a physical office in Faridabad, but we actively assist businesses from the city through secure digital processes.",
+     "url_normalized": "legalpapersindia.com/faridabad/gem-registration",
+     "domain": "legalpapersindia.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://gemconsultant.org/",
+     "title": "Home - gemconsultant.org",
+     "snippet": "Our experienced consultants provide complete guidance for GeM registration, OEM setup, catalogue creation, and government procurement processes. From registration and documentation to bid participation, invoice management, and vendor support, we handle every step with precision.",
+     "url_normalized": "gemconsultant.org/",
+     "domain": "gemconsultant.org",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.digimartinfotech.in/gem-registration-faridabad.php",
+     "title": "GeM Consultant in Faridabad for Bids | Digimart Infotech",
+     "snippet": "Working as a GeM consultant in Faridabad means dealing with engineers, not just traders. Forging shops, fastener makers, panel builders and agri-machinery units here sell technical items, and GeM bids for them are won or lost on specification sheets.",
+     "url_normalized": "digimartinfotech.in/gem-registration-faridabad.php",
+     "domain": "digimartinfotech.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://www.tendersupports.com/gem-vender-registration.html",
+     "title": "Expert Consultants for Government Tenders | GeM Registration",
+     "snippet": "Tender Supports provides GeM Vendor Registration Services in Faridabad for businesses looking to register as sellers on the Government e-Marketplace. We assist local manufacturers, MSMEs, traders, distributors, and service providers with registration guidance, document preparation, and seller profile setup.",
+     "url_normalized": "tendersupports.com/gem-vender-registration.html",
+     "domain": "tendersupports.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 8,
+     "url": "/go/v1/Aa_Hsi-KhutlazCuTAG_kjdHBHL1kp02E4GznvydgJj38vDckTy9IO179Su3SO5oM6MHA_ftKBvBAewMRM717tMomMy1HEM3sTr2s7GtLqpQAtl1W79WJNb2vHbUHJcYXISTwdpM6BCHyUkS7Z2z5IEn3l3-0ShKAMelYFKQDxuoV2q9TyePQTtwzsZPysfc5Np6TuNdge8TSDmKpH5lbfDKHDsDFSfkXAtxEwioOPPa2sTMHVpW7D9zHATrALcC",
+     "title": "Trusted GeM Consultant in Faridabad \u2013 Simplify Your GeM Onboarding",
+     "snippet": "December 31, 2025 - We are your trusted Government eMarketplace consultant in Faridabad, providing professional services for GeM registration\u2026",
+     "url_normalized": "/go/v1/Aa_Hsi-KhutlazCuTAG_kjdHBHL1kp02E4GznvydgJj38vDckTy9IO179Su3SO5oM6MHA_ftKBvBAewMRM717tMomMy1HEM3sTr2s7GtLqpQAtl1W79WJNb2vHbUHJcYXISTwdpM6BCHyUkS7Z2z5IEn3l3-0ShKAMelYFKQDxuoV2q9TyePQTtwzsZPysfc5Np6TuNdge8TSDmKpH5lbfDKHDsDFSfkXAtxEwioOPPa2sTMHVpW7D9zHATrALcC",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 9,
+     "url": "/go/v1/Aa_Hsi-KhutlazCuTAG_kjdHBHL1kp02E4GznvydgcPcvZLs-0GBtRB0RbqRNBq1pAULj3yN-oeAS20veOU2jLSEQS3nE6ZXRHhtNryizsGWPZfepNVK_XiiNYhzErlRirZTPQb9Y727o2-hzsTbVQQmE9BG1A4IUg1aFSYa5tdYm_CrVN_z0PFMGNQtuDfwTbUj0TFpET-BULs5sb-7wORf7rI6luGPisvkBiAsVONrqKBaIQg",
+     "title": "GeM Registration Services | GeM Portal Consultant in Faridabad",
+     "snippet": "Looking for a local and trusted GeM Consultant in Faridabad Tender 18 provides expert GeM portal registration, gem bidding and consultancy services in Faridabad.",
+     "url_normalized": "/go/v1/Aa_Hsi-KhutlazCuTAG_kjdHBHL1kp02E4GznvydgcPcvZLs-0GBtRB0RbqRNBq1pAULj3yN-oeAS20veOU2jLSEQS3nE6ZXRHhtNryizsGWPZfepNVK_XiiNYhzErlRirZTPQb9Y727o2-hzsTbVQQmE9BG1A4IUg1aFSYa5tdYm_CrVN_z0PFMGNQtuDfwTbUj0TFpET-BULs5sb-7wORf7rI6luGPisvkBiAsVONrqKBaIQg",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 10,
+     "url": "/go/v1/Aa_Hsi-KhutlazCuTAG_kjdHBHL1kp02E4GznvydguIKL6CHNvXXiOBYavDU35skbcpFyJAuB3uWcHKT52m33VbHvxA3-T799SN3bkBltgiEKTuUYnM6KH5d99WfH7kEOl19PfMinLxeIF422jZ2bKZqxby_-6VNhQjRPEJ99O48p7P_xt0J",
+     "title": "GemSeva \u2013 Empowering Government. Serving Society.",
+     "snippet": "2nd Floor, Tower-B, SLF Mall, Sector-33, Faridabad - 121003, Haryana",
+     "url_normalized": "/go/v1/Aa_Hsi-KhutlazCuTAG_kjdHBHL1kp02E4GznvydguIKL6CHNvXXiOBYavDU35skbcpFyJAuB3uWcHKT52m33VbHvxA3-T799SN3bkBltgiEKTuUYnM6KH5d99WfH7kEOl19PfMinLxeIF422jZ2bKZqxby_-6VNhQjRPEJ99O48p7P_xt0J",
+     "domain": "",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "company-registration__gurugram",
+   "keyword_group": "company-registration",
+   "city": "gurugram",
+   "query": "company registration consultant Gurugram",
+   "own_url": "/company-registration-gurugram/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:22:03.946696Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.patronaccounting.com/private-limited-company-registration/gurugram",
+     "title": "Pvt Ltd Company Registration in Gurugram | From \u20b92,999 + GST",
+     "snippet": "Dec 15, 2026 \u00b7 Want us to handle your Private Limited Company Registration in Gurugram? Tell us about your business and our team will call you back with the next steps and fees.",
+     "url_normalized": "patronaccounting.com/private-limited-company-registration/gurugram",
+     "domain": "patronaccounting.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://www.industax.com/company-registration-consultant-in-gurugram",
+     "title": "Company Registration Consultant in Gurugram - Indus Tax",
+     "snippet": "Nov 10, 2026 \u00b7 Work with a trusted Company Registration consultant in Gurugram \u2014 with CA-guided setup and ongoing compliance support, fixed scope and transparent pricing.",
+     "url_normalized": "industax.com/company-registration-consultant-in-gurugram",
+     "domain": "industax.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://mcafiling.in/location/gurugram/",
+     "title": "Company Registration & Compliance Services in Gurugram ...",
+     "snippet": "Register a Private Limited Company, LLP, OPC, GST, Trademark or any of 250+ corporate filings in Gurugram (Gurgaon). Filed by qualified Chartered Accountants and Company Secretaries.",
+     "url_normalized": "mcafiling.in/location/gurugram",
+     "domain": "mcafiling.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.regiscorp.co.in/locations/gurugram",
+     "title": "Company Registration & Compliance Services in Gurugram ...",
+     "snippet": "Online-led company registration, GST, trademark, ROC compliance and business advisory for technology, consulting, e-commerce and corporate services in Gurugram.",
+     "url_normalized": "regiscorp.co.in/locations/gurugram",
+     "domain": "regiscorp.co.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://www.taxaj.com/private-limited-company-registration-in-gurugram",
+     "title": "Private Limited Company Registration in Gurugram | TAXAJ",
+     "snippet": "Feb 16, 2026 \u00b7 Register your Pvt Ltd company online in Gurugram with a CA-led team \u2014 SPICe+ filing, DSC, DIN, name approval, MoA & AoA drafting, PAN, TAN and GST.",
+     "url_normalized": "taxaj.com/private-limited-company-registration-in-gurugram",
+     "domain": "taxaj.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.koopindia.com/company-registration/gurugram",
+     "title": "Company Registration in Gurugram | Online Pvt Ltd, OPC & LLP ...",
+     "snippet": "Register your Private Limited Company, OPC or LLP in Gurugram, Haryana. 100% online MCA filing, DSC, DIN, SPICe+, COI in 6 \u2013 8 Working Days with Koop India CA/CS experts.",
+     "url_normalized": "koopindia.com/company-registration/gurugram",
+     "domain": "koopindia.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://bizsetups.com/private-limited-company-setup-gurugram/",
+     "title": "Private Limited Company Registration in Gurugram | BizSetups",
+     "snippet": "Register a Private Limited company in Gurugram with BizSetups Consulting. We handle the name, digital signatures, SPICe+ filing, PAN and TAN, and share a clear fee table for Haryana before you pay. Share your details and an expert will call you, usually within working hours the same day.",
+     "url_normalized": "bizsetups.com/private-limited-company-setup-gurugram",
+     "domain": "bizsetups.com",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "page__pollution-noc-noida-ghaziabad",
+   "keyword_group": "page",
+   "city": "",
+   "query": "Pollution NOC Noida & Ghaziabad",
+   "own_url": "/pollution-noc-noida-ghaziabad/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:22:27.077614Z",
+   "own_best_position": 2,
+   "own_url_found": "https://udyoggrowth.com/pollution-noc-noida-ghaziabad/",
+   "results": [
+    {
+     "position": 1,
+     "url": "https://expressy.co.in/pollution-noc-online-in-ncr-complete-guide-for-noida-ghaziabad-gurgaon-delhi-2026/",
+     "title": "Pollution NOC Online in NCR: Complete Guide for Noida ...",
+     "snippet": "Mar 31, 2026 \u00b7 This detailed guide will help you understand everything about Pollution NOC in Noida, Pollution NOC in Ghaziabad, Pollution NOC in Gurgaon, and Pollution NOC in Delhi, including process, fees, documents, and expert tips.",
+     "url_normalized": "expressy.co.in/pollution-noc-online-in-ncr-complete-guide-for-noida-ghaziabad-gurgaon-delhi-2026",
+     "domain": "expressy.co.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://udyoggrowth.com/pollution-noc-noida-ghaziabad/",
+     "title": "Pollution NOC Noida & Ghaziabad \u2014 CTE/CTO Consultant",
+     "snippet": "Which board issues pollution NOC in Noida & Ghaziabad? The Uttar Pradesh Pollution Control Board (UPPCB), through UPPCB's online consent system (OCMMS), also routed through Nivesh Mitra 3.0 \u2014 Regional offices for Gautam Buddh Nagar and Ghaziabad.",
+     "url_normalized": "udyoggrowth.com/pollution-noc-noida-ghaziabad",
+     "domain": "udyoggrowth.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://www.uppcb.up.gov.in/index.aspx",
+     "title": "Official Website of Uttar Pradesh Pollution Control Board ...",
+     "snippet": "4 days ago \u00b7 U.P Pollution Control Board is a statutory organization entrusted to implement Environmental Laws and rules within the jurisdiction of the state of Uttar Pradesh , India.",
+     "url_normalized": "uppcb.up.gov.in/index.aspx",
+     "domain": "uppcb.up.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 4,
+     "url": "https://www.uppcb.up.gov.in/en/page/no-objection-certificate",
+     "title": "Uttar Pradesh Pollution Control Board",
+     "snippet": "Apr 7, 2026 \u00b7 Contents on this website are published and managed by Uttar Pradesh Pollution Control Board, Lucknow, India. For any query regarding this website, please contact the \"Web Information Manager\".",
+     "url_normalized": "uppcb.up.gov.in/en/page/no-objection-certificate",
+     "domain": "uppcb.up.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 5,
+     "url": "https://www.psrcompliance.com/blog/pollution-noc-in-noida",
+     "title": "Pollution NOC Noida 2026 - psrcompliance.com",
+     "snippet": "Feb 6, 2026 \u00b7 It is a simple guide made for local business owners who want to understand what Pollution NOC is, why it is needed in Noida, and how to get it done smoothly without delays or legal trouble.",
+     "url_normalized": "psrcompliance.com/blog/pollution-noc-in-noida",
+     "domain": "psrcompliance.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.hindustantimes.com/cities/noida-news/air-quality-in-noida-gzb-deteriorates-to-very-poor-101797879259963.html",
+     "title": "Air quality in Noida, Gzb deteriorates to \u2018very poor\u2019",
+     "snippet": "5 days ago \u00b7 Noida Air quality in Noida and Ghaziabad deteriorated and slipped into the \u201cvery poor\u201d category on Monday, recording a 24-hour average Air Quality Index (AQI) of 302 and 313, respectively, as ...",
+     "url_normalized": "hindustantimes.com/cities/noida-news/air-quality-in-noida-gzb-deteriorates-to-very-poor-101797879259963.html",
+     "domain": "hindustantimes.com",
+     "domain_type": "news"
+    },
+    {
+     "position": 7,
+     "url": "https://www.hindustantimes.com/cities/noida-news/17-pollution-hot-spots-flagged-in-noida-ghaziabad-101761244887268.html",
+     "title": "17 pollution hot spots flagged in Noida, Ghaziabad ...",
+     "snippet": "The Uttar Pradesh Pollution Control Board (UPPCB) has identified 17 air pollution \u201chots spots\u201d across Noida and Ghaziabad that remain persistently choked by vehicular congestion, road...",
+     "url_normalized": "hindustantimes.com/cities/noida-news/17-pollution-hot-spots-flagged-in-noida-ghaziabad-101761244887268.html",
+     "domain": "hindustantimes.com",
+     "domain_type": "news"
+    },
+    {
+     "position": 8,
+     "url": "/go/v1/Ae3b0fPDy6P6azCuiAE3q6YOQFuPQGge9Z42K7_XgKzKEJE95EIaodLe6JWyd1dsS-6NLpBnx4QQoqEoV8jEXs1exZ7rO8VCmxF7eqVcKc7LjAmpNouVIgVWcdvXtTxKsDNwYxJHpjbLWn2ighWW-rIIBXz-OCLVb69Uub3m40sXuTNkmpOk6PmnNq5IBgKAEs8LKntEG5UBJfDc3ZOdRKCBeUazzfnf9QdCYGxXA-I5t4JQOuXYPUK2g3ukSEIpHbWuGKBcwGB6haNPBAhi7MOHhEwO6wLJLnDMkgiG3VNfchYzQqbeG4Bs6A4",
+     "title": "Noida\u2019s 2026 Air Plan Skips Pollution Targets While Neighbors Commit to Drastic PM2.5 Cuts | Delhi News - The Indian Express",
+     "snippet": "February 10, 2026 - While Greater Noida and Ghaziabad have set PM2.5 reduction targets and committed to expanding air monitoring stations, Noida\u2019s action\u2026",
+     "url_normalized": "/go/v1/Ae3b0fPDy6P6azCuiAE3q6YOQFuPQGge9Z42K7_XgKzKEJE95EIaodLe6JWyd1dsS-6NLpBnx4QQoqEoV8jEXs1exZ7rO8VCmxF7eqVcKc7LjAmpNouVIgVWcdvXtTxKsDNwYxJHpjbLWn2ighWW-rIIBXz-OCLVb69Uub3m40sXuTNkmpOk6PmnNq5IBgKAEs8LKntEG5UBJfDc3ZOdRKCBeUazzfnf9QdCYGxXA-I5t4JQOuXYPUK2g3ukSEIpHbWuGKBcwGB6haNPBAhi7MOHhEwO6wLJLnDMkgiG3VNfchYzQqbeG4Bs6A4",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 9,
+     "url": "/go/v1/Ae3b0fPDy6P6azCuiAE3q6YOQFuPQGge9Z42K7_XgWzUmCCRtUT7m1P7q34vn87yRtntaBBM8BmxKRzEiA99miVdKt9sUZq8P9JqEO1dcAn0e-otTJxAJ8lc69PaD022EBUq7LEkLyy_HzrThzXVX4AkuQn8izpkoRTskRHoOril2wkdglkbH1Ycw0nLKPfGSluk_efnLSjTFLLyMVxSmCu3pQMcebNv9It6HH3YH0EpahxkVH-2DBRPreoOaDNlEaqkrySrhYkd8ftw9kNyCcnxFM7T8ssqJR-lvSVuA2Opp7VzNz2nf-Ye7lVfsKdJdjgiHJUmXBYNqWLqIeQXh_mAYaKYGR-EWpiqygQ",
+     "title": "Air Pollution: Ghaziabad most-polluted city in India during 2025-26 winters, followed by Noida and Delhi: Report - The Hindu",
+     "snippet": "March 9, 2026 - Noida ranked the second most polluted city, with an average concentration of 166 \u03bcg/m3.",
+     "url_normalized": "/go/v1/Ae3b0fPDy6P6azCuiAE3q6YOQFuPQGge9Z42K7_XgWzUmCCRtUT7m1P7q34vn87yRtntaBBM8BmxKRzEiA99miVdKt9sUZq8P9JqEO1dcAn0e-otTJxAJ8lc69PaD022EBUq7LEkLyy_HzrThzXVX4AkuQn8izpkoRTskRHoOril2wkdglkbH1Ycw0nLKPfGSluk_efnLSjTFLLyMVxSmCu3pQMcebNv9It6HH3YH0EpahxkVH-2DBRPreoOaDNlEaqkrySrhYkd8ftw9kNyCcnxFM7T8ssqJR-lvSVuA2Opp7VzNz2nf-Ye7lVfsKdJdjgiHJUmXBYNqWLqIeQXh_mAYaKYGR-EWpiqygQ",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 10,
+     "url": "/go/v1/Ae3b0fPDy6P6azCuiAE3q6YOQFuPQGge9Z42K7_Xgj2Dj10C3D59ZZ76WpYpjBu97mUZr1kQKFvB1iq7EjPqnes9JuloPIp-FWGRgrI7xIk3Pf3vjittBjce_JUj_eWgcJf_H4AwSyvzoETmac-sQiJv168Zw5tdoPkyjAJ-Y1ge71AICTKT3Lh-bXe3vt8UdT4WTzkwbTjM6dLjFQ7QpgFV4736BAidOCrnJZ6N69jVq9PAbor0zY2MZoSnu61P1fzhtzXuqn6vc53Y1kJkZAwJSOnmIT1Owar0jKmlfAhzldFLlVtstDmJ5Afe3_8WjHYkLg4",
+     "title": "UP pollution alert: Noida, Greater Noida & Ghaziabad bear brunt of post-Diwali air pollution",
+     "snippet": "November 9, 2026 - Noida registered a 24-hour average AQI of 332, Ghaziabad recorded 324, and Greater Noida stood at 252.",
+     "url_normalized": "/go/v1/Ae3b0fPDy6P6azCuiAE3q6YOQFuPQGge9Z42K7_Xgj2Dj10C3D59ZZ76WpYpjBu97mUZr1kQKFvB1iq7EjPqnes9JuloPIp-FWGRgrI7xIk3Pf3vjittBjce_JUj_eWgcJf_H4AwSyvzoETmac-sQiJv168Zw5tdoPkyjAJ-Y1ge71AICTKT3Lh-bXe3vt8UdT4WTzkwbTjM6dLjFQ7QpgFV4736BAidOCrnJZ6N69jVq9PAbor0zY2MZoSnu61P1fzhtzXuqn6vc53Y1kJkZAwJSOnmIT1Owar0jKmlfAhzldFLlVtstDmJ5Afe3_8WjHYkLg4",
+     "domain": "",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "gem__delhi",
+   "keyword_group": "gem",
+   "city": "delhi",
+   "query": "GeM registration consultant Delhi",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:22:47.984743Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.gemregistrationconsultants.com/",
+     "title": "GeM Registration Consultants | Gem Consultant in Delhi | Gem ...",
+     "snippet": "We are GeM Consultants based in Delhi with an expert team providing end-to-end GeM consultancy services across India. We help businesses register on the GeM portal, activate OEM panels, clear vendor assessment, upload product catalogs, and participate in tenders.",
+     "url_normalized": "gemregistrationconsultants.com/",
+     "domain": "gemregistrationconsultants.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://www.bharattenderguru.com/gem-consultant-delhi",
+     "title": "GeM Registration Consultant in Delhi \u2014 Fixed Fees, 48-Hour ...",
+     "snippet": "Delhi-based GeM registration and government tender consultant for MSMEs in Delhi NCR. Fixed fees from \u20b9999, catalog listing, bid preparation and EMD exemption claims.",
+     "url_normalized": "bharattenderguru.com/gem-consultant-delhi",
+     "domain": "bharattenderguru.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://www.tendersontime.com/delhi-gem-services-registration-consultant/",
+     "title": "Best GeM Service Provider, Consultant in Delhi - TendersOnTime",
+     "snippet": "That\u2019s where our GeM registration services in Delhi come in. As a Government e-Marketplace consultant in Delhi, we provide end-to-end assistance, ensuring your registration is quick, error-free, and fully compliant with GeM policies.",
+     "url_normalized": "tendersontime.com/delhi-gem-services-registration-consultant",
+     "domain": "tendersontime.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.mygemconsultant.com/",
+     "title": "Best Gem Registration Consultants in Delhi NCR | My Gem ...",
+     "snippet": "Best Gem Registration Consultants in Delhi NCR. My Gem Consultant provides expert GeM registration, bidding, and account support. Get started today.",
+     "url_normalized": "mygemconsultant.com/",
+     "domain": "mygemconsultant.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://varahii.com/gem-seller-registration-consultant-in-delhi",
+     "title": "GeM consultant in Delhi - varahii.com",
+     "snippet": "From eligibility screening to final approval, our consultants in Delhi support GeM \u2014 Government e-Marketplace Seller Registration applicants at every stage \u2014 including liaising with the relevant department when an application stalls.",
+     "url_normalized": "varahii.com/gem-seller-registration-consultant-in-delhi",
+     "domain": "varahii.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.vedamode.com/",
+     "title": "GeM Consultant in Delhi NCR | GeM Registration | Veda Mode",
+     "snippet": "With a proven track record in GeM registration, GeM bids, and GeM tenders, Veda Mode is a dependable GeM consultant in Delhi, serving businesses across Delhi NCR and India.",
+     "url_normalized": "vedamode.com/",
+     "domain": "vedamode.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://tenderbuddy.in/",
+     "title": "GeM Consultant in Delhi \u2014 Registration, Bidding & Training ...",
+     "snippet": "Independent GeM consultancy in New Delhi. Seller registration, catalogue upload, brand approval, vendor assessment, bidding and order management for MSMEs, OEMs and overseas suppliers.",
+     "url_normalized": "tenderbuddy.in/",
+     "domain": "tenderbuddy.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 8,
+     "url": "/go/v1/ATeepRShHZdjazCuiAGiDfb_6o2QefQW_1Q6A1qpgI0ggyF2UKAYXdZqoYR9np6r926d34VrCWa5wkxmv15m1pbi3U52gRrxiO7B-c2iIqJXCjRdSRdkk9OyT29kususHpshc-75ZZq1o6lVOM6CWM_-SLP-wtf-8uk00CnwRfmbbBQ8htCCp3pXqTqh19h7jeYB",
+     "title": "Best Gem Registration Consultants in Delhi NCR | My Gem Consultant",
+     "snippet": "March 6, 2026 - Best Gem Registration Consultants in Delhi NCR. My Gem Consultant provides expert GeM registration, bidding, and account\u2026",
+     "url_normalized": "/go/v1/ATeepRShHZdjazCuiAGiDfb_6o2QefQW_1Q6A1qpgI0ggyF2UKAYXdZqoYR9np6r926d34VrCWa5wkxmv15m1pbi3U52gRrxiO7B-c2iIqJXCjRdSRdkk9OyT29kususHpshc-75ZZq1o6lVOM6CWM_-SLP-wtf-8uk00CnwRfmbbBQ8htCCp3pXqTqh19h7jeYB",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 9,
+     "url": "/go/v1/ATeepRShHZdjazCuiAGiDfb_6o2QefQW_1Q6A1qpgTjzShPQr4p5Ih0To5KzCXKH6i5ByrTNB6Rk-wIeeK-nrN-sMNemJuk3PUWQsoEA7IiqyLTIf1Fx2KKjHbAeYKuyUHc7J0u1kS8Q_ke9OxFAGJWmaNitKksYMHpVY6ndsCRExvzE0r3Y1i9jqc83hUkhoOFM0RI2B1RNMmc_IeSyF65tcHfAW4zA2asQk0hnjUdmPoOqD9_6I6hGWwg",
+     "title": "Best GeM Service Provider, Consultant in Delhi",
+     "snippet": "October 17, 2026 - TendersOnTime is the most reputed GeM consultant based in Delhi providing services like: GeM registration, Vendor Assessment\u2026",
+     "url_normalized": "/go/v1/ATeepRShHZdjazCuiAGiDfb_6o2QefQW_1Q6A1qpgTjzShPQr4p5Ih0To5KzCXKH6i5ByrTNB6Rk-wIeeK-nrN-sMNemJuk3PUWQsoEA7IiqyLTIf1Fx2KKjHbAeYKuyUHc7J0u1kS8Q_ke9OxFAGJWmaNitKksYMHpVY6ndsCRExvzE0r3Y1i9jqc83hUkhoOFM0RI2B1RNMmc_IeSyF65tcHfAW4zA2asQk0hnjUdmPoOqD9_6I6hGWwg",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 10,
+     "url": "/go/v1/ATeepRShHZdjazCuiAGiDfb_6o2QefQW_1Q6A1qpgvC4cqgMKnjBGr4V1AUxttRsg3W5KFqSCNR84CHUYH8TBW1U0rwy80vABy_dXrUQjZeCpAfdbIN0rZvHJDKlUn4EDaBK7392vG8yoAY6Nep_9tzLKzRSDY-rJfpnS_kMLxssbde9pGxDS-stHeCzHu0HAtINpyK6peogJ7Ew5mFcc2gS5SXWnoU_f0K44fQdIHhzq1DLDNxBihzHrGnbhm-OfQA",
+     "title": "Top GeM Registration Consultant in Delhi | Fast Approval",
+     "snippet": "January 17, 2025 - \u2026all aspects of their business lives from the ground up, including support as a trusted GeM Registration consultant near Delhi.",
+     "url_normalized": "/go/v1/ATeepRShHZdjazCuiAGiDfb_6o2QefQW_1Q6A1qpgvC4cqgMKnjBGr4V1AUxttRsg3W5KFqSCNR84CHUYH8TBW1U0rwy80vABy_dXrUQjZeCpAfdbIN0rZvHJDKlUn4EDaBK7392vG8yoAY6Nep_9tzLKzRSDY-rJfpnS_kMLxssbde9pGxDS-stHeCzHu0HAtINpyK6peogJ7Ew5mFcc2gS5SXWnoU_f0K44fQdIHhzq1DLDNxBihzHrGnbhm-OfQA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "l17",
+   "keyword_group": "l17",
+   "city": "",
+   "query": "L-17 licence Delhi restaurant",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:23:09.795982Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://excise.delhi.gov.in/excise/l17-l18-and-l19",
+     "title": "L17, L18 and L19 | Department of Excise Entertainment ... - Delhi",
+     "snippet": "6 days ago \u00b7 Such restaurants can apply in the office of the Commissioner of Excise in prescribed form and submit documents as indicated in the application form. The restaurant should be situated in commercial area with adequate parking space.",
+     "url_normalized": "excise.delhi.gov.in/excise/l17-l18-and-l19",
+     "domain": "excise.delhi.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 2,
+     "url": "https://excise.delhi.gov.in/excise/grant-l-17-licence",
+     "title": "Grant of L-17 Licence | Department of Excise ... - Delhi",
+     "snippet": "6 days ago \u00b7 Grant of L-17/L-18 Licence in Independent Restaurant: L-17 / L-18 Licence is granted to an independent restaurant approved by Department of Tourism, Govt. of India.",
+     "url_normalized": "excise.delhi.gov.in/excise/grant-l-17-licence",
+     "domain": "excise.delhi.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 3,
+     "url": "https://remindlegal.com/blog/l-17-licence-for-independent-restaurants-bars-in-delhi",
+     "title": "L-17 Licence Delhi 2026-27: Fees, Documents & Process",
+     "snippet": "Feb 21, 2026 \u00b7 L-17 Licence in Delhi (2026-27): Fees, Eligibility, Documents and Process An L-17 licence is the Delhi excise licence that allows an independent restaurant to serve Indian liquor to customers on its premises. To serve foreign liquor as well, the restaurant also pays for the L-17F permission.",
+     "url_normalized": "remindlegal.com/blog/l-17-licence-for-independent-restaurants-bars-in-delhi",
+     "domain": "remindlegal.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.tableandfork.com/blog/liquor-licence-cost-in-delhi",
+     "title": "Liquor Licence Cost in Delhi (2026): L-17, P-10 Fees | Table ...",
+     "snippet": "Dec 10, 2026 \u00b7 A restaurant liquor licence in Delhi (L-17) costs about \u20b916.4 to 39.7 lakh a year in 2026 to 2027. A one-day party permit (P-10) costs \u20b97,500 or \u20b915,000.",
+     "url_normalized": "tableandfork.com/blog/liquor-licence-cost-in-delhi",
+     "domain": "tableandfork.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://dineomai.com/blog/liquor-license-delhi",
+     "title": "Liquor License in Delhi 2026: L-17 Bar Licence Fees",
+     "snippet": "Dec 2, 2026 \u00b7 Which licence does a restaurant need to serve liquor in Delhi? An independent restaurant needs an L-17/L-17F licence from the Delhi Excise department to serve Indian and foreign liquor.",
+     "url_normalized": "dineomai.com/blog/liquor-license-delhi",
+     "domain": "dineomai.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://sws.delhi.gov.in/swsdelhistoreapi/api/SiteDocuments/getanydocs/5076324469819023_5/5/2",
+     "title": "E-abkari Delhi License L-17 &L-17F - sws.delhi.gov.in",
+     "snippet": "2. Fill Application Form (Form of 6 Steps) Step 1:- Enter applicant details L17 & L17F (Service of Indian and Foreign Liquor in Independent Restaurant)",
+     "url_normalized": "sws.delhi.gov.in/swsdelhistoreapi/api/SiteDocuments/getanydocs/5076324469819023_5/5/2",
+     "domain": "sws.delhi.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 7,
+     "url": "https://restronaut.in/restronomics/articles/restaurant-licences-delhi-ncr",
+     "title": "Restaurant licences in Delhi NCR: MCD, fire, FSSAI, L-17",
+     "snippet": "6 days ago \u00b7 The department's page says the licence is for an independent restaurant approved by the Department of Tourism, Government of India, in a commercial area with adequate parking, meeting Rule 51 of the Delhi Excise Rules, 2010 (Delhi Excise).",
+     "url_normalized": "restronaut.in/restronomics/articles/restaurant-licences-delhi-ncr",
+     "domain": "restronaut.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 8,
+     "url": "/go/v1/AVpYBJFEEAFSazCuxAE-GQoRrqi7z6ARb7FnufPpgIHZEsPw0PaGr2K-S1-T3hAM0NftZaUsd8f2dQIRaZSirMpUbdTBF5SCj9b-6sDWPp_ZML-o7jIAyzEbXrSuLnKVTQynxXiL0MzpEa9BAL4uFuR0jFyfMs0C9MR8mUuDLM6Z0yO66FdLbymH3z3vjPD8oV0K3mw9zez5ixDJaijktYM0jqvOIikJ",
+     "title": "Grant of L-17 Licence | Department of Excise Entertainment & Luxury Tax",
+     "snippet": "Grant of L-17/L-18 Licence in Independent Restaurant: L-17 / L-18 Licence is granted to an independent restaurant approved by Department of Tourism, Govt.",
+     "url_normalized": "/go/v1/AVpYBJFEEAFSazCuxAE-GQoRrqi7z6ARb7FnufPpgIHZEsPw0PaGr2K-S1-T3hAM0NftZaUsd8f2dQIRaZSirMpUbdTBF5SCj9b-6sDWPp_ZML-o7jIAyzEbXrSuLnKVTQynxXiL0MzpEa9BAL4uFuR0jFyfMs0C9MR8mUuDLM6Z0yO66FdLbymH3z3vjPD8oV0K3mw9zez5ixDJaijktYM0jqvOIikJ",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 9,
+     "url": "/go/v1/AVpYBJFEEAFSazCuxAE-GQoRrqi7z6ARb7FnufPpgmtT23ghSqADAepmEaIuKpFelzTPayisX5-4ArBmetDXOrASBoBsV6vP7Pu85xo7BPnyN0ZKMciPJUZcID3i9Axs7F1cBp2z4cxnhjsc9G09FCwbaLTO0tMt07u_A3YXgd0_4_Sh6ztIegEXfXqlgJ8DaxTYbPI43XjEdSa8227GyQ_JchgMbKbZ-Fvhal11IALCnYVb_bzR7qI0hyj2D5f0Z0nofIFXDg",
+     "title": "L-17 Licence for Restaurants in Delhi (Up to 50 Seats) \u2013 2026",
+     "snippet": "For an independent restaurant in Delhi with up to 50 seat covers, an L-17 licence is legally mandatory to serve the alcohol.",
+     "url_normalized": "/go/v1/AVpYBJFEEAFSazCuxAE-GQoRrqi7z6ARb7FnufPpgmtT23ghSqADAepmEaIuKpFelzTPayisX5-4ArBmetDXOrASBoBsV6vP7Pu85xo7BPnyN0ZKMciPJUZcID3i9Axs7F1cBp2z4cxnhjsc9G09FCwbaLTO0tMt07u_A3YXgd0_4_Sh6ztIegEXfXqlgJ8DaxTYbPI43XjEdSa8227GyQ_JchgMbKbZ-Fvhal11IALCnYVb_bzR7qI0hyj2D5f0Z0nofIFXDg",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 10,
+     "url": "/go/v1/AVpYBJFEEAFSazCuxAE-GQoRrqi7z6ARb7FnufPpgwCS458tEE7JQQfcrG4GrvbBDxenThwen9Pm2GPGmvUxkdMjVbAL1dgYlmYl95C70sjZOHshOGinTcp990Q3bhNwF6lwoxnD0uYmGcDVcJaJiReffxK9UCX3dGaF4dZ8ldP0foAAKIsSUJJl0Li6h22FEnvQTWMNSCVDgivSt_pgioh09r7-BD9FU02eU0Qt2t4A",
+     "title": "Liquor Licence Cost in Delhi (2026): L-17, P-10 Fees | Table & Fork",
+     "snippet": "2 weeks ago - A restaurant liquor licence in Delhi (L-17) costs about \u20b916.4 to 39.7 lakh a year in 2026 to 2027.",
+     "url_normalized": "/go/v1/AVpYBJFEEAFSazCuxAE-GQoRrqi7z6ARb7FnufPpgwCS458tEE7JQQfcrG4GrvbBDxenThwen9Pm2GPGmvUxkdMjVbAL1dgYlmYl95C70sjZOHshOGinTcp990Q3bhNwF6lwoxnD0uYmGcDVcJaJiReffxK9UCX3dGaF4dZ8ldP0foAAKIsSUJJl0Li6h22FEnvQTWMNSCVDgivSt_pgioh09r7-BD9FU02eU0Qt2t4A",
+     "domain": "",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "gst-audit__5",
+   "keyword_group": "gst-audit",
+   "city": "india",
+   "query": "GST audit consultant Delhi",
+   "own_url": "/gst-audit-assessment-dggi-health-check/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:23:32.338540Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnvgOfrIF2uYFZe_QrG0PZoQSNMI3GO3gSYWVGOAUlqCaxrCl21durf_HSTlev85HU4V2KYOi0DBgTFHgCtljJlAX4SCkag3MTG9LoaKesghm5U8d_nv5-e_RD1faU6Z57ILjPGFfIrCTuf3XvbkbzU1Va-vMFB60lyP1fgu_j9Qd4pTqENCnPQ1tRpnmwoDA",
+     "title": "GST Audit Services in Delhi | Expert GST Audit Consultant",
+     "snippet": "Legal-N-Tax is the best GST Audit Firm in Delhi. Our team of experienced GST consultants in Delhi provides reliable GST audit services.",
+     "url_normalized": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnvgOfrIF2uYFZe_QrG0PZoQSNMI3GO3gSYWVGOAUlqCaxrCl21durf_HSTlev85HU4V2KYOi0DBgTFHgCtljJlAX4SCkag3MTG9LoaKesghm5U8d_nv5-e_RD1faU6Z57ILjPGFfIrCTuf3XvbkbzU1Va-vMFB60lyP1fgu_j9Qd4pTqENCnPQ1tRpnmwoDA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnvgStIjytPQEN63dt3JgkEB3lzKjuF2aoCHid7GTz5yPhD-ily1jsPHYamR2ypC2GyXS2Kz94gTUF9XDXWDBhkU1VdAo09aJuFEpmFxiQG6DD9XGvmD45rC7O36vMHlF43Z1Jff_OdUsIL",
+     "title": "Best CA Firm in Delhi | GST Consultant & ITR Filing",
+     "snippet": "September 26, 2026 - Grover S & Company is a professional Chartered Accountant firm based in Delhi, helping businesses, startups, professionals, and\u2026",
+     "url_normalized": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnvgStIjytPQEN63dt3JgkEB3lzKjuF2aoCHid7GTz5yPhD-ily1jsPHYamR2ypC2GyXS2Kz94gTUF9XDXWDBhkU1VdAo09aJuFEpmFxiQG6DD9XGvmD45rC7O36vMHlF43Z1Jff_OdUsIL",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnvguKartmRbwpGj9OkN299GPOHAhq2rau0NML-9zZSShDi4ONL0BLnyvuOUtNg13o3X1sV1AlQXJbJCaKkD0GCsaKPdqGuuAaGNBNaa92lkKJLTqhtDKFJ0oA50BLXtJaxIxFTuZJw4n821L6rKbLaHUUkJPPV_uZrK_JRgjxj03TrGW_5jy0P",
+     "title": "GST Audit Services in Delhi",
+     "snippet": "May 15, 2026 - Kyna FinTax LLP provides professional GST audit services in Delhi with complete GST reconciliation and compliance support.",
+     "url_normalized": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnvguKartmRbwpGj9OkN299GPOHAhq2rau0NML-9zZSShDi4ONL0BLnyvuOUtNg13o3X1sV1AlQXJbJCaKkD0GCsaKPdqGuuAaGNBNaa92lkKJLTqhtDKFJ0oA50BLXtJaxIxFTuZJw4n821L6rKbLaHUUkJPPV_uZrK_JRgjxj03TrGW_5jy0P",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1Vvnvg0Mm-zBlD5D1hOS1ozTwpotLLBPfZNiZehp8Mj_9TKNkeHXpwi4iKddvh5_dEonpYV3N2J8VkYiLJDFJvpSuykjTYjKlZdLok3rGC3j71E238wVaPFDX4xT8Ah8F-HYl3AMPqAZd9PhQfLW-ZIqLqbDamXW2AOkdiA9-JJLn8Lot4Juv8OMG",
+     "title": "GST Registration Company in Delhi, GST Audit Consultants in India",
+     "snippet": "CAC is a leading GST registration company in Delhi providing GST audit services, compliance, and GST implementation support across India\u2026",
+     "url_normalized": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1Vvnvg0Mm-zBlD5D1hOS1ozTwpotLLBPfZNiZehp8Mj_9TKNkeHXpwi4iKddvh5_dEonpYV3N2J8VkYiLJDFJvpSuykjTYjKlZdLok3rGC3j71E238wVaPFDX4xT8Ah8F-HYl3AMPqAZd9PhQfLW-ZIqLqbDamXW2AOkdiA9-JJLn8Lot4Juv8OMG",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnvhAHwyOyHJXXq9czumApZeOKYJ31Gdbm7Ez2uZupUcCgghzoAROoC5hBI1DJOEV61Fjs1AvdPuzeKndT2oR0qHZQykJfPAFqKcX7BntuefO51nFSTwsRj1oVwIZ87cCs06Gp8VisE2mk8svI4qTWsQCyDHAA",
+     "title": "Tax Consultant in Delhi | GST, Income Tax, Audit & Financial Advisory",
+     "snippet": "Trusted Income Tax Consultant in Delhi offering GST filing, Income Tax Returns, Auditing, Business Compliance, and Financial Advisory\u2026",
+     "url_normalized": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnvhAHwyOyHJXXq9czumApZeOKYJ31Gdbm7Ez2uZupUcCgghzoAROoC5hBI1DJOEV61Fjs1AvdPuzeKndT2oR0qHZQykJfPAFqKcX7BntuefO51nFSTwsRj1oVwIZ87cCs06Gp8VisE2mk8svI4qTWsQCyDHAA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnvhVOii81wO1SWJ3oIyLuGageqg-YsKKaJEwbwYmmO3Iy1XOtfSC_X6zDWtz27SesBtapj-qEbCaZk2o6MSa1NmUUvrw5S8dRCMv3TCtWTN2cnBSSxMYWnnDwA0vL6jFVS2H6gwi3S_v5ftkC0c9x-NmG20lCF8jOpNCPk5-OPBQ",
+     "title": "GST Consultant in Delhi | GST Advisory & Compliance",
+     "snippet": "October 6, 2026 - Naveen Pandey & Associates handles GST registration, return filing, refunds, and GST audits for businesses across Delhi, from our office in Vikaspuri.",
+     "url_normalized": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnvhVOii81wO1SWJ3oIyLuGageqg-YsKKaJEwbwYmmO3Iy1XOtfSC_X6zDWtz27SesBtapj-qEbCaZk2o6MSa1NmUUvrw5S8dRCMv3TCtWTN2cnBSSxMYWnnDwA0vL6jFVS2H6gwi3S_v5ftkC0c9x-NmG20lCF8jOpNCPk5-OPBQ",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1Vvnvhl0J3AB5iROBo7pbxjURjxZ4_4vp7GbyL5-X8P_5DwhWCw7wc5pgP61N-XNd8UvzbpFVlx2J9QWI_zHPU4W7NxV1uMywszRFeO8RxtfApjVlOdrFlh6Qtne6NEZm35qpJhvWyfJIrVul_N-DNd4hr3LjEXr0MMRhHowun_mmiFTaCg",
+     "title": "GST Consultant in Delhi | Expert GST Services Delhi",
+     "snippet": "May 26, 2026 - Vinay Vihaan Associates offers professional GST audit and compliance help in Delhi to make sure businesses are ready for audits.",
+     "url_normalized": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1Vvnvhl0J3AB5iROBo7pbxjURjxZ4_4vp7GbyL5-X8P_5DwhWCw7wc5pgP61N-XNd8UvzbpFVlx2J9QWI_zHPU4W7NxV1uMywszRFeO8RxtfApjVlOdrFlh6Qtne6NEZm35qpJhvWyfJIrVul_N-DNd4hr3LjEXr0MMRhHowun_mmiFTaCg",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 8,
+     "url": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1Vvnvh9Fr0Vqt2Uwyg-JZpGKx5wBBdTDxDK6Nn2BZ9Kce_vR61wDRtNoqO9709w8f8si_lnQasAvcNBysJIVMw9Tjwobfvz2pShtb8YdoEpOOjAY_S84Nk1Xa1Ugz6_buKPHNwDYz3tFesDzQIrubOjDfNZGqYXDNAAe8YUp-mBhqLP5-hHsIAg",
+     "title": "GST Audit Services in Delhi | Departmental Audit Support",
+     "snippet": "July 23, 2025 - We provide GST audit preparation and compliance assistance to businesses in Janakpuri, Dwarka, Uttam Nagar, Vikaspuri, Tilak\u2026",
+     "url_normalized": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1Vvnvh9Fr0Vqt2Uwyg-JZpGKx5wBBdTDxDK6Nn2BZ9Kce_vR61wDRtNoqO9709w8f8si_lnQasAvcNBysJIVMw9Tjwobfvz2pShtb8YdoEpOOjAY_S84Nk1Xa1Ugz6_buKPHNwDYz3tFesDzQIrubOjDfNZGqYXDNAAe8YUp-mBhqLP5-hHsIAg",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 9,
+     "url": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnviA-PKnKLj5ICTqHWlVU_2qOR_McHo9ZIdPyiVqeEDfbl6weJ2oGafCRXYNL-yZezVhLFQkQnyftjsbirrU6AknGlGYEbyyt4zSFTUoZ61-zxY2e1W17gUxkQU-f44A3tUv3s_E7n55hrmSAGvDtHEN2N-3qJb9F4OmRenkJn_QY",
+     "title": "GST Consultancy Experts - Vera Causa Legal",
+     "snippet": "June 17, 2024 - Yes, we provide comprehensive support during GST audits to ensure compliance.",
+     "url_normalized": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnviA-PKnKLj5ICTqHWlVU_2qOR_McHo9ZIdPyiVqeEDfbl6weJ2oGafCRXYNL-yZezVhLFQkQnyftjsbirrU6AknGlGYEbyyt4zSFTUoZ61-zxY2e1W17gUxkQU-f44A3tUv3s_E7n55hrmSAGvDtHEN2N-3qJb9F4OmRenkJn_QY",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 10,
+     "url": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnviTf7iRlqcsMznmMaCIqEatt9ju7ZZlSQ9DexB0GwMvx60RCndddXBqVG6ds1R6cF63M2wJvsCLkz_7L539_2JKt_OAbYACRUnsHtl-ctO0fxky8deYUeh6YPtQdu_RS4pu_1YkMTQdRu6ElXg-cRUPATvsblszYjAhSCkCGhulIfypd45MgA",
+     "title": "GST Consultant In Delhi | Best GST Audit Firm In Delhi | GST Audit Firm In India",
+     "snippet": "April 21, 2023 - As a leading GST consultant in Delhi, Ransh Advisors takes pride in providing top-notch GST audit services to businesses\u2026",
+     "url_normalized": "/go/v1/ARUjUyoAuqDmazCuxAG2e4vGjsASa9qCvYl1VvnviTf7iRlqcsMznmMaCIqEatt9ju7ZZlSQ9DexB0GwMvx60RCndddXBqVG6ds1R6cF63M2wJvsCLkz_7L539_2JKt_OAbYACRUnsHtl-ctO0fxky8deYUeh6YPtQdu_RS4pu_1YkMTQdRu6ElXg-cRUPATvsblszYjAhSCkCGhulIfypd45MgA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "clu__noida",
+   "keyword_group": "clu",
+   "city": "noida",
+   "query": "land conversion CLU consultant Noida",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:23:52.147938Z",
+   "own_best_position": 3,
+   "own_url_found": "https://udyoggrowth.com/land-conversion-clu-consultant/",
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.justdial.com/Noida/Change-Land-Use-Certification-Consultants-in-Noida-Sector-9/nct-12161621",
+     "title": "Change Land Use Certification Consultants in Noida Sector 9 ...",
+     "snippet": "Change Land Use Certification Consultants in Noida Sector 9, Noida - Secure your property\u2019s potential! Expert guidance for seamless land use conversions, ensuring compliance and maximizing value.",
+     "url_normalized": "justdial.com/Noida/Change-Land-Use-Certification-Consultants-in-Noida-Sector-9/nct-12161621",
+     "domain": "justdial.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 2,
+     "url": "https://www.99acres.com/articles/change-of-land-use-in-noida.html",
+     "title": "Change of land use in Noida: Land conversion process in Noida",
+     "snippet": "Aug 18, 2023 \u00b7 How to apply for change of land use in Noida? Follow this procedure to get CLU Certificate in Noida and know complete land conversion procedure in Noida.",
+     "url_normalized": "99acres.com/articles/change-of-land-use-in-noida.html",
+     "domain": "99acres.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://udyoggrowth.com/land-conversion-clu-consultant/",
+     "title": "Land Conversion & CLU Consultant | Udyog Growth",
+     "snippet": "Even government development agencies pay conversion charges \u2014 private applicants should budget for them from day one. We assess zone permissibility before you commit to the land, then run the CLU file to grant.",
+     "url_normalized": "udyoggrowth.com/land-conversion-clu-consultant",
+     "domain": "udyoggrowth.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.justdial.com/Noida/Land-Use-Conversion-Services/nct-12123186",
+     "title": "Top Land Use Conversion Services in Noida, Noida near me ...",
+     "snippet": "Oct 4, 2025 \u00b7 This article delves into the significance of land use conversion services in Noida, highlighting their benefits, processes, and the factors influencing land use decisions.",
+     "url_normalized": "justdial.com/Noida/Land-Use-Conversion-Services/nct-12123186",
+     "domain": "justdial.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 5,
+     "url": "https://jsr-associate.com/clu.html",
+     "title": "CLU Consultant in Haryana | Change of Land Use \u2013 JSR ...",
+     "snippet": "JSR Associates specialises in Change of Land Use (CLU) approvals in Gurgaon, Sohna, Manesar and across Haryana. Expert DTCP CLU application, documentation and liaison services.",
+     "url_normalized": "jsr-associate.com/clu.html",
+     "domain": "jsr-associate.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.indiafilings.com/learn/rajasthan-land-conversion",
+     "title": "Rajasthan Land Conversion - Process, Fees & Documents Guide",
+     "snippet": "Aug 28, 2026 \u00b7 Converting agricultural land in Rajasthan? Land use conversion process, eligibility, required documents, fees & revenue department approval steps explained.",
+     "url_normalized": "indiafilings.com/learn/rajasthan-land-conversion",
+     "domain": "indiafilings.com",
+     "domain_type": "national_platform"
+    },
+    {
+     "position": 7,
+     "url": "https://panachearchitect.com/blog/clu-uttar-pradesh-guide",
+     "title": "Change of Land Use in UP: Section 80 and Master Plan ...",
+     "snippet": "Nov 19, 2026 \u00b7 Panache Architect handles land use and building approvals in Ghaziabad, Noida and western UP through our building approvals service. Book a free consultation to check your land before you buy or apply.",
+     "url_normalized": "panachearchitect.com/blog/clu-uttar-pradesh-guide",
+     "domain": "panachearchitect.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 8,
+     "url": "/go/v1/AZsKqW88ozxEazCuxAGOALSUcDEqrZlz58yZzXNTgK1UqHVJoPybXrNMYsgRon8mnPkTQ5CT6c8lvW9uv2_F6BKlC4OnNVvuVWn0YL7qkzlUzcHIUttWmZsga7Ds3mZTRKxyodvMKvDvpkSTUajkItODfOsxKwuVux7ysva1K_jSH9PYuElzIv0AZ_fDWn44wD6XKoX-bSyznres1mOsf-JLSKdxw8_dG9vr3hx23Ygun2wA",
+     "title": "Change of land use in Noida: Land conversion process in Noida",
+     "snippet": "August 18, 2023 - Follow this procedure to get CLU Certificate in Noida and know complete land conversion procedure in Noida.",
+     "url_normalized": "/go/v1/AZsKqW88ozxEazCuxAGOALSUcDEqrZlz58yZzXNTgK1UqHVJoPybXrNMYsgRon8mnPkTQ5CT6c8lvW9uv2_F6BKlC4OnNVvuVWn0YL7qkzlUzcHIUttWmZsga7Ds3mZTRKxyodvMKvDvpkSTUajkItODfOsxKwuVux7ysva1K_jSH9PYuElzIv0AZ_fDWn44wD6XKoX-bSyznres1mOsf-JLSKdxw8_dG9vr3hx23Ygun2wA",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 9,
+     "url": "/go/v1/AZsKqW88ozxEazCuxAGOALSUcDEqrZlz58yZzXNTgRVXwqgypzrJ0t-4huvAu5A9b5Ur1GQZ9OrkgdyDrYQhYeaCvwzHlqnx4OrKdXyRjhkyiK0zkkp0AAtW1skcjrJ_wZcSz0MakmGlFTjTzFkwtjEUSIBGL7TX7dHpz49pOiDkfW1VEUK5VYqQLDslF43d82g2kAuqQEQpR56oBOBWbxP0e-9EzJRHuzkBmCPnJjv23iLnYv_up0tijZqkYvLkt_cmKE-MMQ0",
+     "title": "How to Convert Agricultural Land for Farmhouse Use Legally - The Whitelisted Estates: Certified RERA Consultancy",
+     "snippet": "September 23, 2026 - Uttar Pradesh (Noida, Greater Noida) \u2013 The land must be converted to residential/recreational use through the revenue department.",
+     "url_normalized": "/go/v1/AZsKqW88ozxEazCuxAGOALSUcDEqrZlz58yZzXNTgRVXwqgypzrJ0t-4huvAu5A9b5Ur1GQZ9OrkgdyDrYQhYeaCvwzHlqnx4OrKdXyRjhkyiK0zkkp0AAtW1skcjrJ_wZcSz0MakmGlFTjTzFkwtjEUSIBGL7TX7dHpz49pOiDkfW1VEUK5VYqQLDslF43d82g2kAuqQEQpR56oBOBWbxP0e-9EzJRHuzkBmCPnJjv23iLnYv_up0tijZqkYvLkt_cmKE-MMQ0",
+     "domain": "",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 10,
+     "url": "/go/v1/AZsKqW88ozxEazCuxAGOALSUcDEqrZlz58yZzXNTgjYTGpvlUEYWBxWCZE_NYetIq7Wvx4XDrE83_4MhB3V9Fp95xNZlrrbzVggALS2u-uM5X_oddeFcwVRoq6krAx6NZ-J0nLN52W9131vTvy9ujNgOlPbCOfVDxGNhUuG8XoA5mlRhBhUFeYW59oz8I_x_qDIgLTNRmXsbm7z64Geq7k_eEPFmqwB4kFy2pV8bzVdI37H9UXc9CZkFsm4eZWZhb1sgx5XvbhV_-AKureAEVyF9E361M-C5IYdkRFFjmPzyBA2qfZzE4jmCZYgCILVd1LX-J6Yinv8yytYDRV4wIDDIek4kYxrdMaHU5QFVExAq8T703Qc",
+     "title": "Noida Authority: Noida Authority Engages Consultant for Efficient Land Acquisition Amid Infrastructure Boom | Noida News - Times of India",
+     "snippet": "October 9, 2024 - Noida: Noida Authority has planned to hire a consultant to assist in land assembly activities.",
+     "url_normalized": "/go/v1/AZsKqW88ozxEazCuxAGOALSUcDEqrZlz58yZzXNTgjYTGpvlUEYWBxWCZE_NYetIq7Wvx4XDrE83_4MhB3V9Fp95xNZlrrbzVggALS2u-uM5X_oddeFcwVRoq6krAx6NZ-J0nLN52W9131vTvy9ujNgOlPbCOfVDxGNhUuG8XoA5mlRhBhUFeYW59oz8I_x_qDIgLTNRmXsbm7z64Geq7k_eEPFmqwB4kFy2pV8bzVdI37H9UXc9CZkFsm4eZWZhb1sgx5XvbhV_-AKureAEVyF9E361M-C5IYdkRFFjmPzyBA2qfZzE4jmCZYgCILVd1LX-J6Yinv8yytYDRV4wIDDIek4kYxrdMaHU5QFVExAq8T703Qc",
+     "domain": "",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "fssai__gurugram",
+   "keyword_group": "fssai",
+   "city": "gurugram",
+   "query": "FSSAI licence consultant Gurugram",
+   "own_url": "/fssai-license-gurugram/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:24:16.709081Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.regovexconsulting.com/gurugram/state-fssai-license",
+     "title": "FSSAI State License in Gurugram | Regovex Consulting",
+     "snippet": "Get FSSAI State License in Gurugram, Haryana. Regovex Consulting handles complete documentation, portal filing, and fast-track approvals.",
+     "url_normalized": "regovexconsulting.com/gurugram/state-fssai-license",
+     "domain": "regovexconsulting.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://fssaiindia.in/fssai-food-safety-license-registration-consultants-in/haryana/gurugram/",
+     "title": "FSSAI Registration & Food Licence in Gurugram",
+     "snippet": "FSSAI registration guidance for Haryana / Gurugram. Check documents, licence categories, application steps and related locations.",
+     "url_normalized": "fssaiindia.in/fssai-food-safety-license-registration-consultants-in/haryana/gurugram",
+     "domain": "fssaiindia.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://pioneerfoods.in/locations/gurugram/",
+     "title": "FSSAI & Food Safety Consultant in Gurugram | PFS",
+     "snippet": "Pioneer Food Solutions helps food businesses in Gurugram with FSSAI licences, food testing, audits, training and food safety systems. Request a quote or WhatsApp us.",
+     "url_normalized": "pioneerfoods.in/locations/gurugram",
+     "domain": "pioneerfoods.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://dir.indiamart.com/gurgaon/fssai-registration-service.html",
+     "title": "FSSAI Registration Service, Fssai Consultants in Gurugram",
+     "snippet": "FSSAI Registration Service Providers in Gurugram, Haryana. Get contact details and address of FSSAI Registration Service, Fssai Consultants, Food License Registration firms and companies in Gurugram.",
+     "url_normalized": "dir.indiamart.com/gurgaon/fssai-registration-service.html",
+     "domain": "dir.indiamart.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 5,
+     "url": "https://fssaisolution.in/gurugram/",
+     "title": "Licensing Consultant in Gurugram \u2013 FSSAI, Drug License, NOC",
+     "snippet": "Gurugram (Gurgaon) \u092e\u0947\u0902 FSSAI Food License, Drug License, Fire NOC, Pollution NOC \u0914\u0930 Clinic Registration \u2013 Haryana \u0915\u0947 \u0928\u093f\u092f\u092e\u094b\u0902 \u0915\u0947 \u0905\u0928\u0941\u0938\u093e\u0930 Documentation \u0938\u0939\u093e\u092f\u0924\u093e\u0964",
+     "url_normalized": "fssaisolution.in/gurugram",
+     "domain": "fssaisolution.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://infigo.co.in/gurgaon-gurugram/services/fssai-consulting",
+     "title": "Gurgaon (Gurugram)'s FSSAI Licensing for Food-Tech, Gourmet ...",
+     "snippet": "Dec 12, 2026 \u00b7 Expert FSSAI licensing for Food-Tech, Gourmet Catering, and Health Supplements in Gurgaon (Gurugram). We handle Central & State licenses with 98% approval at the FSSAI Northern Region (Haryana).",
+     "url_normalized": "infigo.co.in/gurgaon-gurugram/services/fssai-consulting",
+     "domain": "infigo.co.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://www.hemantgarg.com/fssai-registration-gurugram",
+     "title": "FSSAI Registration in Gurugram | Food License Consultant",
+     "snippet": "FSSAI Registration in Gurugram by CA Hemant Garg. Professional Licenses services in Gurugram and Gurgaon with consultation, documentation, filing, and compliance support.",
+     "url_normalized": "hemantgarg.com/fssai-registration-gurugram",
+     "domain": "hemantgarg.com",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "page__bihar-startup-policy-seed-fund",
+   "keyword_group": "page",
+   "city": "",
+   "query": "Bihar Startup Policy",
+   "own_url": "/bihar-startup-policy-seed-fund/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:24:41.628274Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://startup.bihar.gov.in/",
+     "title": "Startup Bihar Portal",
+     "snippet": "Jun 1, 2026 \u00b7 Over 1500 startups have been funded under the Bihar Startup Policy, fostering innovation and entrepreneurship. Access state-of-the-art coworking spaces, expert financial advice, and legal services to scale your startup effectively.",
+     "url_normalized": "startup.bihar.gov.in/",
+     "domain": "startup.bihar.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 2,
+     "url": "https://startup.bihar.gov.in/about-us",
+     "title": "Startup Bihar Portal",
+     "snippet": "In order to further boost the ecosystem and to make it more holistic and beneficial for the youth and entrepreneurs of the state, the Government has approved the Bihar Start-up Policy, 2022. This policy also aims to broad base the coverage, with an effective and faster implementation process.",
+     "url_normalized": "startup.bihar.gov.in/about-us",
+     "domain": "startup.bihar.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 3,
+     "url": "https://www.startupindia.gov.in/manipuri/content/sih/en/startup-scheme/state-startup-policies/Bihar-state-policy.html",
+     "title": "\u09ac\u09bf\u09b9\u09be\u09b0 - Startup India",
+     "snippet": "Nov 19, 2026 \u00b7 Startups will be exempt from licensing/registration required for operations under various State Acts for a period of 5 years.",
+     "url_normalized": "startupindia.gov.in/manipuri/content/sih/en/startup-scheme/state-startup-policies/Bihar-state-policy.html",
+     "domain": "startupindia.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 4,
+     "url": "https://msmesetu.bihar.gov.in/schemes/startup-bihar",
+     "title": "Startup Bihar \u2013 Startup Bihar | Bihar MSME SETU",
+     "snippet": "A centralized, integrated digital platform for the MSMEs of Bihar \u2014 registration, schemes, dashboards, directories and market linkage. An initiative of the Department of Industries, Government of Bihar.",
+     "url_normalized": "msmesetu.bihar.gov.in/schemes/startup-bihar",
+     "domain": "msmesetu.bihar.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 5,
+     "url": "https://www.aisie.org/images/policy/state/bihar+startup+policy.pdf",
+     "title": "BIHAR START-UP POLICY-2022 - aisie.org",
+     "snippet": "Bihar Start-up Fund Trust (BSFT) chaired by Development Commissioner, Government of Bihar for deliberation on the policy matters, inter-departmental collaboration and bi-annual progress review on the policy implementation outcomes.",
+     "url_normalized": "aisie.org/images/policy/state/bihar+startup+policy.pdf",
+     "domain": "aisie.org",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.skillupbihar.in/schemes/bihar-startup-policy",
+     "title": "Bihar Startup Policy 2026: Rs 10 Lakh Seed Funding Apply ...",
+     "snippet": "Feb 22, 2026 \u00b7 Bihar Startup Policy 2026 - Rs 10L 0% seed fund (Rs 25L announced). Apply @startup.bihar.gov.in. Women +5%, SC/ST +15% extra. 1,522 startups registered.",
+     "url_normalized": "skillupbihar.in/schemes/bihar-startup-policy",
+     "domain": "skillupbihar.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://www.startupindia.gov.in/content/sih/en/state-startup-policies/Bihar-state-policy.html",
+     "title": "Bihar - Startup India",
+     "snippet": "Dec 15, 2026 \u00b7 Start-ups shall be exempted from inspections by Government Regulatory Agencies for a period of five years unless there is threat to life and safety. In case a unit has to be inspected for certain reasons, the permission of the District Magistrate shall be obtained.",
+     "url_normalized": "startupindia.gov.in/content/sih/en/state-startup-policies/Bihar-state-policy.html",
+     "domain": "startupindia.gov.in",
+     "domain_type": "government"
+    }
+   ]
+  },
+  {
+   "query_id": "gst-consultant__patna",
+   "keyword_group": "gst-consultant",
+   "city": "patna",
+   "query": "GST consultant Patna",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:25:03.998810Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://gst.bihar.in/",
+     "title": "GST Consultant & Lawyer Near Me | Patna & Bihar GST Services",
+     "snippet": "Expert GST Consultant & GST Lawyer in Patna and Bihar. GST registration, notice reply, bank account unfreeze, appeals, litigation, and High Court writ services.",
+     "url_normalized": "gst.bihar.in/",
+     "domain": "gst.bihar.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://www.genserve.in/",
+     "title": "Best GST & Tax Registration Consultant in Patna",
+     "snippet": "GST & Tax Registration Consultant in Patna Genserve is a team of young, enthusiastic, highly skilled, and motivated professionals offering a wide range of business, tax, and compliance services under one roof.",
+     "url_normalized": "genserve.in/",
+     "domain": "genserve.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://taxkagaz.com/",
+     "title": "Tax Consultant in Patna - GST, ITR & CA Services | TaxKagaz",
+     "snippet": "Tax Kagaz brings income tax filing, GST and MCA compliance support together in one place. Whether you are filing a personal return, running a business or looking for ongoing guidance, we help make the next step easier to understand.",
+     "url_normalized": "taxkagaz.com/",
+     "domain": "taxkagaz.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://bihartaxconsultant.com/",
+     "title": "Tax Consultant in Patna, Bihar | GST & Income Tax Services",
+     "snippet": "Find GST, income tax and business registration services in Patna, Bihar. Choose the right service for filing returns, responding to notices or preparing an appeal.",
+     "url_normalized": "bihartaxconsultant.com/",
+     "domain": "bihartaxconsultant.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://blinkdial.com/patna/gst-registration",
+     "title": "GST Registration in Patna | Blinkdial",
+     "snippet": "On this page, Blinkdial brings together some of the most trusted Chartered Accountants and GST consultants across Patna who handle everything from fresh GST registration and filing to amendments, cancellations, and ITC advisory.",
+     "url_normalized": "blinkdial.com/patna/gst-registration",
+     "domain": "blinkdial.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://apnataxconsultant.com/",
+     "title": "Tax Consultant in Patna | ITR, GST & Income Tax Services",
+     "snippet": "Apna Tax Consultant offers expert tax consulting, ITR filing, GST, accounting and income tax services for individuals and businesses in Patna.",
+     "url_normalized": "apnataxconsultant.com/",
+     "domain": "apnataxconsultant.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://accountumindia.com/gst-consultant-in-patna/",
+     "title": "GST Consultant in Patna - Accountum India",
+     "snippet": "Accountum India provides professional, reliable, and affordable GST services for businesses across India. We offer complete GST solutions including GST registration, GST return filing, GST consultancy, compliance management, audit support, advisory services, and notice handling.",
+     "url_normalized": "accountumindia.com/gst-consultant-in-patna",
+     "domain": "accountumindia.com",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "epf-esic__faridabad",
+   "keyword_group": "epf-esic",
+   "city": "faridabad",
+   "query": "EPF ESIC registration consultant Faridabad",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:25:27.244316Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://teamindiacompliance.com/locations/faridabad/",
+     "title": "EPF & ESIC Consultant in Faridabad - TeamIndia Compliance",
+     "snippet": "EPF and ESIC registration, monthly filing, payroll and notice handling for Faridabad businesses. Labour law consultants serving Haryana and Delhi NCR.",
+     "url_normalized": "teamindiacompliance.com/locations/faridabad",
+     "domain": "teamindiacompliance.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://www.jayaselection.com/esic-consultant.html",
+     "title": "ESIC Consultant - ESIC Registration Services Exporter ...",
+     "snippet": "JS Associates is a trusted EPF ESIC Consultant in Faridabad, providing professional Employees\u2019 Provident Fund (EPF) and Employees\u2019 State Insurance (ESIC) consultancy services to businesses, companies, startups, and employers.",
+     "url_normalized": "jayaselection.com/esic-consultant.html",
+     "domain": "jayaselection.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://ompfconsultant.com/",
+     "title": "Om Pf Consultant - ESI PF Compliance Payroll Consultancy",
+     "snippet": "Nov 30, 2024 \u00b7 Experience seamless ESI, PF, and payroll management with Om Pf Consultant. With over a decade of expertise, we help businesses across Faridabad, and Delhi NCR achieve compliance effortlessly. Trust us to handle the complexities so you can focus on success.",
+     "url_normalized": "ompfconsultant.com/",
+     "domain": "ompfconsultant.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.jayaselection.com/esic-epf.html",
+     "title": "ESIC & EPF - Epf Return Service Exporter & Service Provider ...",
+     "snippet": "ESIC & EPF Leading Consultants of epf return service, epf registration services, esic return service and epf withdrawal services from Faridabad.",
+     "url_normalized": "jayaselection.com/esic-epf.html",
+     "domain": "jayaselection.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://www.justdial.com/Faridabad/Online-ESIC-Consultants/nct-12505505",
+     "title": "Top Online Esic Consultants in Faridabad, Faridabad near me ...",
+     "snippet": "Online ESIC Consultants in Faridabad, Faridabad - Navigate the complexities of ESIC compliance with top-notch online consulting services. Get expert guidance to streamline your registrations, claims, and benefits.",
+     "url_normalized": "justdial.com/Faridabad/Online-ESIC-Consultants/nct-12505505",
+     "domain": "justdial.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 6,
+     "url": "https://www.justdial.com/Faridabad/EPF-Registration-Consultants/nct-10393272",
+     "title": "Ask EPF Registration Consultants in Faridabad, Faridabad ...",
+     "snippet": "Speak to EPF Registration Consultants in Faridabad, Faridabad about PF registration, compliance and claims. Read reviews and call the one that suits you.",
+     "url_normalized": "justdial.com/Faridabad/EPF-Registration-Consultants/nct-10393272",
+     "domain": "justdial.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 7,
+     "url": "https://www.indiamart.com/jayaselection/esic-epf.html",
+     "title": "ESIC & EPF - ESIC Registration Services Consultants from ...",
+     "snippet": "Leading Consultants of ESIC Registration Services, Esic Return Service, Epf Registration Services, Epf Return Service and Epf Withdrawal Services from Faridabad.",
+     "url_normalized": "indiamart.com/jayaselection/esic-epf.html",
+     "domain": "indiamart.com",
+     "domain_type": "listing"
+    }
+   ]
+  },
+  {
+   "query_id": "loans__6",
+   "keyword_group": "loans",
+   "city": "india",
+   "query": "Mudra loan consultant Delhi",
+   "own_url": "/business-loan-mudra-working-capital-cash-credit/",
+   "status": "failed:empty",
+   "fetched_at": "2026-12-27T06:26:04.250984Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": []
+  },
+  {
+   "query_id": "fssai__noida",
+   "keyword_group": "fssai",
+   "city": "noida",
+   "query": "FSSAI licence consultant Noida",
+   "own_url": "/fssai-license-noida/",
+   "status": "failed:empty",
+   "fetched_at": "2026-12-27T06:26:40.914540Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": []
+  },
+  {
+   "query_id": "page__school-affiliation-consultant",
+   "keyword_group": "page",
+   "city": "",
+   "query": "School Affiliation Consultant",
+   "own_url": "/school-affiliation-consultant/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:27:03.375328Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.schoolaffiliation.com/",
+     "title": "School Affiliation",
+     "snippet": "We are a consortium of experienced Educationist, Advocate, Chartered Accountants, Engineer and Management Consultants who can advise you in starting, operating, leading, and improving private schools and colleges throughout India.",
+     "url_normalized": "schoolaffiliation.com/",
+     "domain": "schoolaffiliation.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://www.cois.org/for-consultants-and-supporting-organizations/affiliated-consultants",
+     "title": "Affiliated Consultants - CIS Council of International Schools",
+     "snippet": "CIS affiliated consultants are individuals who are part of a global network of schools, higher education institutions, educators and organizations in 120 countries dedicated to quality international education.",
+     "url_normalized": "cois.org/for-consultants-and-supporting-organizations/affiliated-consultants",
+     "domain": "cois.org",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://alertindia.co.in/services/school-affiliation/",
+     "title": "School Affiliation Consultant - AKS EduSystems",
+     "snippet": "As a specialized consultant, Alert Knowledge Services focuses on assisting educational institutions in India to secure affiliations with prestigious boards like CBSE, ICSE, IGCSE, or IB. Our expert services are tailored to facilitate and guide schools through the intricate affiliation process.",
+     "url_normalized": "alertindia.co.in/services/school-affiliation",
+     "domain": "alertindia.co.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "http://professionalschoolconsultancy.com/",
+     "title": "School Management Consultancy | School Affiliation Process",
+     "snippet": "Oct 27, 2026 \u00b7 With a wealth of experience and a commitment to excellence, our team of school consultants is here to empower students, parents, and educational institutions alike.",
+     "url_normalized": "professionalschoolconsultancy.com/",
+     "domain": "professionalschoolconsultancy.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://jbconsultant.co.in/",
+     "title": "Best School Establishment, Affiliation And Management ...",
+     "snippet": "Who We Are? JB Consultant, a seasoned CBSE, ICSE School Affiliation and Management Consultancy, empowers school entrepreneurs in India with expert guidance since 25th Nov 2004.",
+     "url_normalized": "jbconsultant.co.in/",
+     "domain": "jbconsultant.co.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://rgfedu.com/",
+     "title": "School Consultancy for School Setup | Management Consultants ...",
+     "snippet": "RGF School Consultancy is India\u2019s leading No. 1 turnkey school education consultancy, providing comprehensive K\u201312 school establishment and management solutions.",
+     "url_normalized": "rgfedu.com/",
+     "domain": "rgfedu.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://www.nextschool.in/school-affiliation-consultant.html",
+     "title": "School Affiliation Consultant (2023) - CBSE, ICSE, IGCSE, IB ...",
+     "snippet": "Our expert team of ex-board inspection members and affiliation consultants will help your school get affiliated with CBSE, ICSE, IGCSE and IB boards. We also provide administrative support and academic guidance to help your school meet the board's requirements.",
+     "url_normalized": "nextschool.in/school-affiliation-consultant.html",
+     "domain": "nextschool.in",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "itr__7",
+   "keyword_group": "itr",
+   "city": "india",
+   "query": "ITR filing Noida",
+   "own_url": "/itr-filing-forms-itr-1-to-itr-4-documents/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:27:27.501656Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://vittmarg.com/itr-filing-noida/",
+     "title": "ITR Filing in Noida: 2026 Due Dates & Forms | Vitt-Marg",
+     "snippet": "For salaried employees, freelancers, traders and small businesses. We pick the right ITR form, reconcile your return with AIS and Form 26AS, compare the old and new tax regimes, and stay with you if a notice arrives.",
+     "url_normalized": "vittmarg.com/itr-filing-noida",
+     "domain": "vittmarg.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://www.indiafilings.com/itr-filing/noida",
+     "title": "Efficient ITR Filing in Noida: Maximize Your Tax Benefits",
+     "snippet": "Learn how businesses can efficiently apply for ITR filing in Noida, understanding each phase necessary, from registration to ITR submission. This comprehensive outline provides step-by-step guidance.",
+     "url_normalized": "indiafilings.com/itr-filing/noida",
+     "domain": "indiafilings.com",
+     "domain_type": "national_platform"
+    },
+    {
+     "position": 3,
+     "url": "https://www.industax.com/locations/uttar-pradesh/noida/income-tax/income-tax-filing/",
+     "title": "ITR Filing in Noida | Income Tax Return Filing CA",
+     "snippet": "Indus Tax provides Income Tax Filing services for clients in Noida, Uttar Pradesh \u2014 100% online, with CA-reviewed execution and end-to-end support. No office visit is required. You share documents digitally and our CA team handles everything from verification to final submission.",
+     "url_normalized": "industax.com/locations/uttar-pradesh/noida/income-tax/income-tax-filing",
+     "domain": "industax.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://taxpex.com/services/itr-filing/city/noida",
+     "title": "ITR Filing in Noida \u2014 Online CA Filing | Taxpex",
+     "snippet": "File your Income Tax Return in Noida online with CA-led accuracy. Old vs new regime compared, AIS reconciled, refund tracked. WhatsApp filing from \u20b9499.",
+     "url_normalized": "taxpex.com/services/itr-filing/city/noida",
+     "domain": "taxpex.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://www.taxgensolutions.com/itr-filing/noida",
+     "title": "ITR Filing in Noida \u2013 Income Tax Return Online with CA | TAXGEN",
+     "snippet": "Taxpayers in Noida can file their ITR fully online. TAXGEN's CAs pick the right ITR form, reconcile it with AIS and Form 26AS, and file it \u2014 no office visit needed.",
+     "url_normalized": "taxgensolutions.com/itr-filing/noida",
+     "domain": "taxgensolutions.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://charteredhelp.com/itr-filing-in-noida/",
+     "title": "ITR Filing In Noida For AY25-26 | Trusted Tax Consultants ...",
+     "snippet": "Apr 15, 2025 \u00b7 Get expert help for ITR filing in Noida from experienced tax consultants and CA professionals. Fast, accurate, and affordable income tax return filing services.",
+     "url_normalized": "charteredhelp.com/itr-filing-in-noida",
+     "domain": "charteredhelp.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://www.incometax.gov.in/iec/foportal/",
+     "title": "Home | Income Tax Department",
+     "snippet": "2 days ago \u00b7 Under the scheme, eligible taxpayers can furnish the prescribed declaration form online through the e-Filing Portal.",
+     "url_normalized": "incometax.gov.in/iec/foportal",
+     "domain": "incometax.gov.in",
+     "domain_type": "government"
+    }
+   ]
+  },
+  {
+   "query_id": "iec__ghaziabad",
+   "keyword_group": "iec",
+   "city": "ghaziabad",
+   "query": "import export code consultant Ghaziabad",
+   "own_url": null,
+   "status": "failed:empty",
+   "fetched_at": "2026-12-27T06:28:06.767655Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": []
+  },
+  {
+   "query_id": "page__asmt-10-reply",
+   "keyword_group": "page",
+   "city": "",
+   "query": "ASMT-10 Reply",
+   "own_url": "/asmt-10-reply/",
+   "status": "failed:empty",
+   "fetched_at": "2026-12-27T06:28:44.253456Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": []
+  },
+  {
+   "query_id": "ngo-12a-80g__ghaziabad",
+   "keyword_group": "ngo-12a-80g",
+   "city": "ghaziabad",
+   "query": "NGO 12A 80G registration consultant Ghaziabad",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:29:08.215048Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://ngoexperts.com/12a-and-80g-registration-in-ghaziabad",
+     "title": "12A and 80G Registration in Ghaziabad - NGOExperts",
+     "snippet": "Nov 19, 2026 \u00b7 NGOExperts provides end-to-end support for 12A and 80G, including eligibility checks, Form 10A/10G filings, and document preparation to secure tax benefits for NGOs and donors.",
+     "url_normalized": "ngoexperts.com/12a-and-80g-registration-in-ghaziabad",
+     "domain": "ngoexperts.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://scitw.in/ngo-consultancy-ghaziabad",
+     "title": "NGO Registration & 12A/80G Exemption Consultant in Ghaziabad",
+     "snippet": "Leading NGO consultancy and legal advisory in Ghaziabad by Samrat Consultancy & IT World. We provide end-to-end guidance for Trust, Society, and Section 8 Company registration, NGO Darpan portal enrollment, 12A & 80G tax exemptions, FCRA clearance, and CSR funding documentation across Ghaziabad.",
+     "url_normalized": "scitw.in/ngo-consultancy-ghaziabad",
+     "domain": "scitw.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://www.professionalutilities.com/12a-and-80g-registration/ghaziabad.php",
+     "title": "12A and 80G Registration in Ghaziabad: Step-by-Step Guide",
+     "snippet": "Mar 31, 2026 \u00b7 Apply online for 12A and 80G registration in Ghaziabad. Get tax exemptions and attract donations for your NGO or trust with a simple process.",
+     "url_normalized": "professionalutilities.com/12a-and-80g-registration/ghaziabad.php",
+     "domain": "professionalutilities.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://startright4u.com/service/80g-and-12a-registration-in-ghaziabad",
+     "title": "80G & 12A Registration in Ghaziabad | Tax Exemption for NGOs",
+     "snippet": "Get 80G & 12A Registration in Ghaziabad with StartRight4U. Expert assistance with documentation, application, and compliance.",
+     "url_normalized": "startright4u.com/service/80g-and-12a-registration-in-ghaziabad",
+     "domain": "startright4u.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://www.indiafilings.com/12a-80g-registration/ghaziabad",
+     "title": "12A 80G Registration in Ghaziabad | Achieve Tax Benefits",
+     "snippet": "Initiating your 12A 80G registration in Ghaziabad is a pivotal step towards achieving tax compliance and financial sustainability for your NGO. By leveraging these registrations, you can enhance your organization\u2019s tax efficiency and solidify public trust.",
+     "url_normalized": "indiafilings.com/12a-80g-registration/ghaziabad",
+     "domain": "indiafilings.com",
+     "domain_type": "national_platform"
+    },
+    {
+     "position": 6,
+     "url": "https://caashishrajput.com/services/trust-society-ngo-registration.html",
+     "title": "Trust, Society & NGO Registration in Ghaziabad | 12A, 80G",
+     "snippet": "Ashish Jayalata & Associates assists organizations in Ghaziabad, Sahibabad, and the NCR region with the registration of public charitable trusts, societies, and Section 8 companies, as well as applications for 12A and 80G tax-exempt status.",
+     "url_normalized": "caashishrajput.com/services/trust-society-ngo-registration.html",
+     "domain": "caashishrajput.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://ngoconsultancy.org/12a-80g-registration/",
+     "title": "12A and 80G Registration - NGO CONSULTANCY",
+     "snippet": "You need to hand over all the essential documents to us and as the consultancy we will fill up and proceed all the forms for your NGO and apply for 80G registration certification that is applied for five years.",
+     "url_normalized": "ngoconsultancy.org/12a-80g-registration",
+     "domain": "ngoconsultancy.org",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "page__pmfme-subsidy-consultant",
+   "keyword_group": "page",
+   "city": "",
+   "query": "PMFME Subsidy Consultant",
+   "own_url": "/pmfme-subsidy-consultant/",
+   "status": "failed:empty",
+   "fetched_at": "2026-12-27T06:29:44.888076Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": []
+  },
+  {
+   "query_id": "iec__noida",
+   "keyword_group": "iec",
+   "city": "noida",
+   "query": "import export code consultant Noida",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:30:08.759589Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.justdial.com/Noida/Import-Export-Code-Consultants/nct-11307101",
+     "title": "Experienced Import Export Code Consultants in Noida, Noida",
+     "snippet": "Oct 5, 2025 \u00b7 Expert consultancy for obtaining IEC Import Export Code, DGFT approvals, and legal compliance to expand your global business in Noida, Noida \u2013 Justdial",
+     "url_normalized": "justdial.com/Noida/Import-Export-Code-Consultants/nct-11307101",
+     "domain": "justdial.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 2,
+     "url": "https://www.justdial.com/Noida/Import-Export-Code-Number-Consultants/nct-12154746",
+     "title": "Popular Import Export Code Number Consultants in Noida",
+     "snippet": "What services do Import Export Code Number Consultants provide?Import Export Code Number Consultants offer comprehensive support, including IEC code application help, import export license assistance, and import export documentation services.",
+     "url_normalized": "justdial.com/Noida/Import-Export-Code-Number-Consultants/nct-12154746",
+     "domain": "justdial.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 3,
+     "url": "https://registerease.in/services/import-export-code/noida",
+     "title": "Import Export Code in Noida | RegisterEase",
+     "snippet": "Import Export Code in Noida, Uttar Pradesh, 100% online with verified CAs & CSs. Free consultation and document checklist.",
+     "url_normalized": "registerease.in/services/import-export-code/noida",
+     "domain": "registerease.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.napmeridian.com/import-export-consultant/noida",
+     "title": "Import Export Consultant in Noida, Uttar Pradesh",
+     "snippet": "Looking for a reliable import export consultant in Noida? NapMeridian provides end-to-end EXIM consultancy \u2014 IEC registration, DGFT compliance, documentation, certificates of origin, incentives and customs advisory.",
+     "url_normalized": "napmeridian.com/import-export-consultant/noida",
+     "domain": "napmeridian.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://www.tradeindia.com/noida/export-import-consultants-city-209017.html",
+     "title": "Export Import Consultants In Noida - TradeIndia",
+     "snippet": "Get export import consultants in Noida Uttar Pradesh at best price. View Noida based export import consultants manufacturers suppliers and dealers.",
+     "url_normalized": "tradeindia.com/noida/export-import-consultants-city-209017.html",
+     "domain": "tradeindia.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 6,
+     "url": "https://www.indiafilings.com/import-export-code/noida",
+     "title": "Import Export Code in Noida \u2013 Apply for IEC with Ease",
+     "snippet": "Get your Import Export Code in Noida through IndiaFilings. Understand the process, benefits, and compliance requirements involved in IEC registration.",
+     "url_normalized": "indiafilings.com/import-export-code/noida",
+     "domain": "indiafilings.com",
+     "domain_type": "national_platform"
+    },
+    {
+     "position": 7,
+     "url": "https://exportconsultant.in/top-import-export-consultant-in-noida/",
+     "title": "Top Import Export Consultant In Noida",
+     "snippet": "Dec 9, 2026 \u00b7 Top Import Export Consultant In Noida is covered here with practical support for export setup, registrations, customs coordination, documentation, compliance, market research and international business development.",
+     "url_normalized": "exportconsultant.in/top-import-export-consultant-in-noida",
+     "domain": "exportconsultant.in",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "patent-design__1",
+   "keyword_group": "patent-design",
+   "city": "india",
+   "query": "patent filing process India",
+   "own_url": "/patent-design-registration-ip-infringement/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:30:31.092967Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://ipindia.gov.in/pages/patents/learn/filing-process-step-by-step",
+     "title": "Filing Process Step by Step | Patents | IP India",
+     "snippet": "Office of the Controller General of Patents, Designs and Trade Marks (IP India): the Indian law for Patents, Designs, Trade Marks and Geographical Indications.",
+     "url_normalized": "ipindia.gov.in/pages/patents/learn/filing-process-step-by-step",
+     "domain": "ipindia.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 2,
+     "url": "https://ipindia.gov.in/page-content/filing-process-1",
+     "title": "Filing Process | Before You Apply | Patents | IP India",
+     "snippet": "Generally, in order to file an application, an applicant is required to file Form 1 which is a request for filing an application and Form 2 which is either a provisional or complete specification with drawings, if any. In addition to these, an abstract of the invention is also required.",
+     "url_normalized": "ipindia.gov.in/page-content/filing-process-1",
+     "domain": "ipindia.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 3,
+     "url": "https://www.intepat.com/blog/patent-filing-procedure-process-india",
+     "title": "How to File a Patent Application in India: 7 Steps - Intepat IP",
+     "snippet": "Jun 25, 2026 \u00b7 The patent filing procedure in India is the process of securing a patent for an invention under the Patents Act 1970. It runs through roughly seven stages: drafting and filing the application, publication, requesting examination, the examiner\u2019s report, your reply, and grant.",
+     "url_normalized": "intepat.com/blog/patent-filing-procedure-process-india",
+     "domain": "intepat.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.legal500.com/intelligence/india/intellectual-property/step-by-step-guide-to-patent-application-in-india",
+     "title": "Step-By-Step Guide To Patent Application In India | Legal 500",
+     "snippet": "Apr 10, 2026 \u00b7 How to apply for a patent in India? Navigating the patent application in India can be complex, but understanding the steps involved can simplify the journey\u2026",
+     "url_normalized": "legal500.com/intelligence/india/intellectual-property/step-by-step-guide-to-patent-application-in-india",
+     "domain": "legal500.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://www.ahlawatassociates.com/blog/how-to-file-a-patent-in-india-2026",
+     "title": "How to File a Patent in India: Step-by-Step Guide 2026",
+     "snippet": "Aug 6, 2026 \u00b7 Learn how to file a patent in India with our complete 2026 step-by-step guide. Protect your invention, avoid mistakes, and start your patent application today.",
+     "url_normalized": "ahlawatassociates.com/blog/how-to-file-a-patent-in-india-2026",
+     "domain": "ahlawatassociates.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.legalserviceindia.com/Legal-Articles/patent-registration-process-in-india/",
+     "title": "Patent Registration Process in India: A Comprehensive Guide",
+     "snippet": "Sep 14, 2026 \u00b7 Learn about the patent registration process in India, including steps, costs, online filing, and common patent drafting mistakes to avoid.",
+     "url_normalized": "legalserviceindia.com/Legal-Articles/patent-registration-process-in-india",
+     "domain": "legalserviceindia.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://www.intepat.com/ip-services/patents/filing-india",
+     "title": "Patent Filing in India | Intepat IP",
+     "snippet": "This page covers what the filing involves: identity and proof-of-right checks, foreign filing licence screening for Indian residents, formality compliance, and Indian Patent Office submission.",
+     "url_normalized": "intepat.com/ip-services/patents/filing-india",
+     "domain": "intepat.com",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "agreements__1",
+   "keyword_group": "agreements",
+   "city": "india",
+   "query": "founders agreement India",
+   "own_url": "/legal-agreements-nda-founders-shareholders-rent-lease/",
+   "status": "failed:empty",
+   "fetched_at": "2026-12-27T06:31:10.631335Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": []
+  },
+  {
+   "query_id": "gst-notice__delhi",
+   "keyword_group": "gst-notice",
+   "city": "delhi",
+   "query": "GST notice reply consultant Delhi",
+   "own_url": "/gst-notice-reply/",
+   "status": "failed:empty",
+   "fetched_at": "2026-12-27T06:31:47.710640Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": []
+  },
+  {
+   "query_id": "page__pmfme-2-0-update",
+   "keyword_group": "page",
+   "city": "",
+   "query": "PMFME 2026 Update & PMFME 2 0 News",
+   "own_url": "/pmfme-2-0-update/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:32:51.465695Z",
+   "own_best_position": 1,
+   "own_url_found": "https://udyoggrowth.com/pmfme-2-0-update/",
+   "results": [
+    {
+     "position": 1,
+     "url": "https://udyoggrowth.com/pmfme-2-0-update/",
+     "title": "PMFME 2026 Update & PMFME 2.0 News | Udyog Growth",
+     "snippet": "Oct 4, 2026 \u00b7 Two things every food processing entrepreneur should know this year: the PMFME scheme's window has been extended to September 2026, and MoFPI has moved a proposal \u2014 informally called PMFME 2.0 \u2014 to continue it for five more years with revised, more generous guidelines.",
+     "url_normalized": "udyoggrowth.com/pmfme-2-0-update",
+     "domain": "udyoggrowth.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://pmfme.mofpi.gov.in/",
+     "title": "Welcome to PMFME-MOFPI",
+     "snippet": "The Capacity Building component under PMFME Scheme envisages to provide training on Food Processing Entrepreneurship Development Programme to the PMFME beneficiaries.",
+     "url_normalized": "pmfme.mofpi.gov.in/",
+     "domain": "pmfme.mofpi.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 3,
+     "url": "https://www.pmfmeap.org/sites/default/files/2026-10/PMFME+Extension_upto+31st+March+2027_0.pdf",
+     "title": "OFFICE MEMORANDUM - pmfmeap.org",
+     "snippet": "Subject: Interim Extension of tenure of Prime Minister Formalisation of Micro Food Enterprises (PMFME) Scheme pending appraisal/ approval of the scheme for its continuation in the 16th FC period-reg.",
+     "url_normalized": "pmfmeap.org/sites/default/files/2026-10/PMFME+Extension_upto+31st+March+2027_0.pdf",
+     "domain": "pmfmeap.org",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://pmfme.org/news/",
+     "title": "News - Pmfme Scheme",
+     "snippet": "Jul 17, 2026 \u00b7 News & Updates Stay informed with the latest announcements, notifications and updates related to the PM FME Scheme and its implementation across states and districts.",
+     "url_normalized": "pmfme.org/news",
+     "domain": "pmfme.org",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://www.onmanorama.com/upsc/current-affairs/2026/07/16/explained-pmfme-scheme.html",
+     "title": "Explained | PMFME scheme - Onmanorama",
+     "snippet": "Jul 16, 2026 \u00b7 \u2022 The PMFME Scheme has been extended till September 2026. \u2022 The expenditure under the scheme would be shared in 60:40 ratio between central and state governments, in 90:10 ratio with northeastern and Himalayan states, 60:40 ratio with UTs with legislature and 100 per cent by the Centre for other UTs.",
+     "url_normalized": "onmanorama.com/upsc/current-affairs/2026/07/16/explained-pmfme-scheme.html",
+     "domain": "onmanorama.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://subsidysetu.com/blog/pmfme-scheme",
+     "title": "PMFME 2026 Status: Is 35% Subsidy Still Open? | Subsidy Setu",
+     "snippet": "Sep 28, 2026 \u00b7 PMFME, the central scheme that paid micro food-processing units a 35% credit-linked subsidy of up to \u20b910 lakh, ended its extended term on 30 September 2026, and no continuation had been announced when we last checked, on 6 December 2026.",
+     "url_normalized": "subsidysetu.com/blog/pmfme-scheme",
+     "domain": "subsidysetu.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://www.startupadvisory.in/blog-pmfme-scheme-food-processing-subsidy.htm",
+     "title": "PMFME Scheme Last Date and Status (Dec 2026): 35% Subsidy",
+     "snippet": "Sep 30, 2026 \u00b7 PMFME last date: the extended window ran to 30 September 2026 and a 2026-31 continuation is proposed. Status as of December 2026, the 35% subsidy, eligibility and the DPR.",
+     "url_normalized": "startupadvisory.in/blog-pmfme-scheme-food-processing-subsidy.htm",
+     "domain": "startupadvisory.in",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "itr__4",
+   "keyword_group": "itr",
+   "city": "india",
+   "query": "income tax refund not received",
+   "own_url": "/itr-filing-forms-itr-1-to-itr-4-documents/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:33:13.994479Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.irs.gov/faqs/irs-procedures/refund-inquiries/refund-inquiries-0",
+     "title": "Refund Inquiries | Internal Revenue Service",
+     "snippet": "Oct 21, 2026 \u00b7 If you lost your refund check, you should initiate a refund trace: Use Where's My Refund, call us at 800-829-1954 and use the automated system, or speak with a representative by calling 800-829-1040 (see telephone assistance for hours of operation).",
+     "url_normalized": "irs.gov/faqs/irs-procedures/refund-inquiries/refund-inquiries-0",
+     "domain": "irs.gov",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://www.irs.gov/refunds",
+     "title": "Refunds - Internal Revenue ServiceIRS Where's My RefundI Don\u2019t Have My Refund - Taxpayer Advocate Service (TAS)Tax refund delay in 2026: Why your tax refund takes so longUndelivered and unclaimed tax refund checks - USAGovLost or Stolen Refund - Taxpayer Advocate Service",
+     "snippet": "If you paid more through the year than you owe in tax, you may get money back. Even if you didn't pay tax, you may still get a refund if you qualify for a refundable credit. To get your refund, you must file a return. You have 3 years to claim a tax refund. Refund: Claim it or lose it (video, 2:05). See full list on irs.gov If you e-file your return, you can usually see your refund status after about 48 hours with Where's My Refund? You can get your refund information for the current year and past 2 years. Check your refund See full list on irs.gov Amended returns take up to 3 weeks to show up in our system and up to 16 weeks to process. To check on an amended return, visit Where's My Amended Return? See full list on irs.gov To process your refund, it usually takes: 1. Up to 21 days for an e-filed return 2. 4 weeks or more for amended returns and returns sent by mail 3. Longer if your return needs corrections or extra review The timing of your refund may change if you: 1. Claim the Earned Income Tax Credit or Child Tax Credit 2. File a paper return 3. File an amended r... See full list on irs.gov Please enter your Social Security Number, Tax Year, your Filing Status, and the Refund Amount as shown on your tax return. All fields marked with an asterisk (*) are required. May 11, 2022 \u00b7 Has the IRS released your refund, but you haven\u2019t received it, or did you request the IRS mail you a refund check? It\u2019s possible that it was lost in the mail or stolen. May 7, 2026 \u00b7 Still waiting on your tax refund? Learn why delays happen, how to check your refund status, and what to do if your refund is frozen or under review. Get expert tips on resolving IRS Code 810 issues and tracking state tax refunds for faster processing. Dec 22, 2025 \u00b7 Every year, millions of federal and state tax refunds go undelivered or unclaimed. Learn how to claim your refund if you did not file a return or if your check never got to you. May 16, 2022 \u00b7 \u201cWhere\u2019s My Refund?\u201d is updated no more than once every 24 hours, usually overnight. If one of these apps indicates the IRS issued your refund, but you haven\u2019t received it, your refund may have been lost, stolen, or misplaced. If this is the case, you can ask the IRS to do a refund trace.",
+     "url_normalized": "irs.gov/refunds",
+     "domain": "irs.gov",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://sa.www4.irs.gov/irfof/lang/en/irfofgetstatus.jsp",
+     "title": "IRS Where's My Refund",
+     "snippet": "Please enter your Social Security Number, Tax Year, your Filing Status, and the Refund Amount as shown on your tax return. All fields marked with an asterisk (*) are required.",
+     "url_normalized": "sa.www4.irs.gov/irfof/lang/en/irfofgetstatus.jsp",
+     "domain": "sa.www4.irs.gov",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.taxpayeradvocate.irs.gov/get-help/refunds/i-dont-have-my-refund/",
+     "title": "I Don\u2019t Have My Refund - Taxpayer Advocate Service (TAS)",
+     "snippet": "May 11, 2022 \u00b7 Has the IRS released your refund, but you haven\u2019t received it, or did you request the IRS mail you a refund check? It\u2019s possible that it was lost in the mail or stolen.",
+     "url_normalized": "taxpayeradvocate.irs.gov/get-help/refunds/i-dont-have-my-refund",
+     "domain": "taxpayeradvocate.irs.gov",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://www.taxesforexpats.com/articles/tax-saving-strategies/tax-refund-delay.html",
+     "title": "Tax refund delay in 2026: Why your tax refund takes so long",
+     "snippet": "May 7, 2026 \u00b7 Still waiting on your tax refund? Learn why delays happen, how to check your refund status, and what to do if your refund is frozen or under review. Get expert tips on resolving IRS Code 810 issues and tracking state tax refunds for faster processing.",
+     "url_normalized": "taxesforexpats.com/articles/tax-saving-strategies/tax-refund-delay.html",
+     "domain": "taxesforexpats.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.usa.gov/unclaimed-tax-refunds",
+     "title": "Undelivered and unclaimed tax refund checks - USAGov",
+     "snippet": "Dec 22, 2025 \u00b7 Every year, millions of federal and state tax refunds go undelivered or unclaimed. Learn how to claim your refund if you did not file a return or if your check never got to you.",
+     "url_normalized": "usa.gov/unclaimed-tax-refunds",
+     "domain": "usa.gov",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://www.taxpayeradvocate.irs.gov/get-help/refunds/lost-or-stolen-refund/",
+     "title": "Lost or Stolen Refund - Taxpayer Advocate Service",
+     "snippet": "May 16, 2022 \u00b7 \u201cWhere\u2019s My Refund?\u201d is updated no more than once every 24 hours, usually overnight. If one of these apps indicates the IRS issued your refund, but you haven\u2019t received it, your refund may have been lost, stolen, or misplaced. If this is the case, you can ask the IRS to do a refund trace.",
+     "url_normalized": "taxpayeradvocate.irs.gov/get-help/refunds/lost-or-stolen-refund",
+     "domain": "taxpayeradvocate.irs.gov",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "patent-design__3",
+   "keyword_group": "patent-design",
+   "city": "india",
+   "query": "design registration India",
+   "own_url": "/patent-design-registration-ip-infringement/",
+   "status": "failed:empty",
+   "fetched_at": "2026-12-27T06:33:51.909471Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": []
+  },
+  {
+   "query_id": "epf-esic__delhi",
+   "keyword_group": "epf-esic",
+   "city": "delhi",
+   "query": "EPF ESIC registration consultant Delhi",
+   "own_url": null,
+   "status": "failed:empty",
+   "fetched_at": "2026-12-27T06:34:32.021644Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": []
+  },
+  {
+   "query_id": "annual-roc__1",
+   "keyword_group": "annual-roc",
+   "city": "india",
+   "query": "AOC-4 due date",
+   "own_url": "/company-annual-filing-aoc-4-mgt-7-adt-1/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:34:56.552388Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://taxguru.in/company-law/mca-extends-aoc-4-filing-31-december-2026-mgt-7-31-january-2027-without-additional-fees.html",
+     "title": "MCA Extends AOC-4 Filing to 31 December 2026 and MGT-7 to 31 ...",
+     "snippet": "Oct 24, 2026 \u00b7 Under the circular, companies may file their financial statements in e-Forms AOC-4, AOC-4 (CFS), AOC-4 (XBRL), AOC-4 NBFC (Ind AS) and AOC-4 CFS NBFC (Ind AS) up to 31 December 2026 without payment of additional fees.",
+     "url_normalized": "taxguru.in/company-law/mca-extends-aoc-4-filing-31-december-2026-mgt-7-31-january-2027-without-additional-fees.html",
+     "domain": "taxguru.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://taxguru.in/company-law/mca-extends-aoc-4-mgt-7-filing-deadlines-fy-2025-26.html",
+     "title": "MCA Extends AOC-4 and MGT-7 Filing Deadlines for FY 2025\u201326",
+     "snippet": "Dec 7, 2026 \u00b7 The extended deadline of 31st December 2026 for AOC-4 and 31st January 2027 for MGT-7 and MGT-7A offers an opportunity for companies to complete their pending annual filings without additional fees within the permitted period.",
+     "url_normalized": "taxguru.in/company-law/mca-extends-aoc-4-mgt-7-filing-deadlines-fy-2025-26.html",
+     "domain": "taxguru.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://blog.saginfotech.com/due-dates-filing-roc-annual-return",
+     "title": "All Due Dates of ROC Annual Return Filing for FY 2025-26",
+     "snippet": "Oct 28, 2026 \u00b7 The MCA department has extended the due date for filing AOC-4 forms from 29th October to 31st December 2026 and MGT-7/MGT-7A forms from 28th November to 31st January 2027.",
+     "url_normalized": "blog.saginfotech.com/due-dates-filing-roc-annual-return",
+     "domain": "blog.saginfotech.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.incorpx.io/roc-annual-filing",
+     "title": "AOC-4 and MGT-7 Due Date FY 2025-26: ROC Filing | IncorpX",
+     "snippet": "Dec 12, 2026 \u00b7 AOC-4 is due 30 days after your AGM and MGT-7 60 days after: 29 October and 29 November for a 30 September AGM. FY 2025-26 fee waiver till 31 Dec and 31 Jan.",
+     "url_normalized": "incorpx.io/roc-annual-filing",
+     "domain": "incorpx.io",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://sankarandmoorthy.com/insights/aoc-4-mgt-7-filing-fy-2025-26-extended-dates.html",
+     "title": "AOC-4 & MGT-7 for FY 2025-26: Fee-Free Filing Dates",
+     "snippet": "Dec 7, 2026 \u00b7 The circular names only the AOC-4 forms and MGT-7/MGT-7A. Annual filings of limited liability partnerships (Form 8 and Form 11) and other company forms keep their own due dates and fees. Cost audit reports in CRA-4 are the subject of a separate circular, General Circular No. 06/2026 dated 27 October 2026. Penalties are separate.",
+     "url_normalized": "sankarandmoorthy.com/insights/aoc-4-mgt-7-filing-fy-2025-26-extended-dates.html",
+     "domain": "sankarandmoorthy.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.complykart.com/blog/aoc-4-due-date-fy-2025-26",
+     "title": "AOC-4 FY 2025-26: File Fee-Free by 31 Dec 2026 | ComplyKart",
+     "snippet": "Oct 20, 2026 \u00b7 The statutory date has passed for most companies \u2014 for a 30 September AGM, AOC-4 fell due on 30 October 2026. But the filing is not late in the way that costs you yet: under MCA General Circular 05/2026, AOC-4 for FY 2025-26 can be filed without additional fees till 31 December 2026.",
+     "url_normalized": "complykart.com/blog/aoc-4-due-date-fy-2025-26",
+     "domain": "complykart.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://www.corpseed.com/knowledge-centre/form-aoc-4-filing",
+     "title": "AOC-4 Filing: Due Date, Documents and Penalty (FY 2025-26)",
+     "snippet": "Aug 7, 2021 \u00b7 MCA has given FY 2025-26 filers until 31 December 2026 to file AOC-4 without additional fees. This guide covers who files AOC-4, the due dates, the documents to attach and what a late filing costs.",
+     "url_normalized": "corpseed.com/knowledge-centre/form-aoc-4-filing",
+     "domain": "corpseed.com",
+     "domain_type": "national_platform"
+    }
+   ]
+  },
+  {
+   "query_id": "biada",
+   "keyword_group": "biada",
+   "city": "",
+   "query": "BIADA land allotment consultant",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:35:18.310341Z",
+   "own_best_position": 3,
+   "own_url_found": "https://udyoggrowth.com/biada-land-allotment-bihar-industrial-policy/",
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.freejobalert.com/articles/biada-recruitment-2026-manager-area-officer-3088972",
+     "title": "BIADA Recruitment 2026: 92 Draftsman & Other Posts",
+     "snippet": "Dec 9, 2026 \u00b7 BIADA Recruitment 2026 Overview The BIADA Recruitment 2026 notice, titled \"Advertisement for Appointment / Engagement\", invites applications for contract appointment to 14 posts, covering accounts, legal, HR, land allotment, industrial development, technical, planning, IT, design, survey, GIS, drafting and area-level work.",
+     "url_normalized": "freejobalert.com/articles/biada-recruitment-2026-manager-area-officer-3088972",
+     "domain": "freejobalert.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://patnapress.com/biada-approves-land-13-industrial-units-bihar-rs-134-crore-investment/",
+     "title": "BIADA Approves 11.27 Acres Of Land For 13 Industrial Units In ...",
+     "snippet": "3 days ago \u00b7 BIADA has approved the allotment of 11.27 acres of industrial land and Plug & Play sheds to 13 industrial units, with a proposed investment of Rs 134.45 crore in Bihar.",
+     "url_normalized": "patnapress.com/biada-approves-land-13-industrial-units-bihar-rs-134-crore-investment",
+     "domain": "patnapress.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://udyoggrowth.com/biada-land-allotment-bihar-industrial-policy/",
+     "title": "BIADA Land Allotment & Bihar Incentives | Udyog Growth",
+     "snippet": "Oct 4, 2026 \u00b7 BIADA plot and shed allotment under the 2026 policy, Stage-1 SWC clearance and Bihar industrial incentives \u2014 sequenced with consents, licences and the claim.",
+     "url_normalized": "udyoggrowth.com/biada-land-allotment-bihar-industrial-policy",
+     "domain": "udyoggrowth.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://biada1.bihar.gov.in/",
+     "title": "Bihar Industrial Area Development Authority",
+     "snippet": "Click Here for Online Apply ' 'Notice Regarding Cancellation of Recruitment Advertisement No. 012875 (B&C)-2025-26 & 002808 (B&C)-2026-27 for Various Posts' 'Production Linked Incentive (PLI) Scheme for Textiles' ' Land Allotment & Management Policy (Revised), 2026-Amendment II' 'The next PCC meeting is likely to be scheduled on 24/12/ 2026.",
+     "url_normalized": "biada1.bihar.gov.in/",
+     "domain": "biada1.bihar.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 5,
+     "url": "http://www.biharchamber.org/images/helpdesk/BIADA.pdf",
+     "title": "BIHAR INDUSTRIAL AREA DEVELOPMENT AUTHORITY ( A GOVT. OF ...",
+     "snippet": "Applications for land allotment are scrutinised and approved by the Project Clearance Committee (PCC) of BIADA headed by Managing Director in its meeting held at regular intervals.",
+     "url_normalized": "biharchamber.org/images/helpdesk/BIADA.pdf",
+     "domain": "biharchamber.org",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://biada1.bihar.gov.in/ActRule.aspx",
+     "title": "Bihar Industrial Area Development Authority",
+     "snippet": "1st Floor, Udyog Bhawan, East Gandhi Maidan, Patna \u2013 800 004. \u00a9 2023 Bihar Industrial Area Development Authority.",
+     "url_normalized": "biada1.bihar.gov.in/ActRule.aspx",
+     "domain": "biada1.bihar.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 7,
+     "url": "https://biadacollect.com/",
+     "title": "Bihar Industrial Area Development Authority",
+     "snippet": "NOTE : Please fillup the fields in Form carefully.",
+     "url_normalized": "biadacollect.com/",
+     "domain": "biadacollect.com",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "gst-returns__7",
+   "keyword_group": "gst-returns",
+   "city": "india",
+   "query": "GST return filing Noida",
+   "own_url": "/gst-return-filing-gstr-1-gstr-3b-qrmp/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:35:42.052955Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://taxpex.com/services/gst-return-filing/noida",
+     "title": "GST Return Filing in Noida \u2014 CA-led | Taxpex",
+     "snippet": "GSTR-1, GSTR-3B and annual returns filed by CAs in Noida. Full GSTR-2B reconciliation, zero late-fee track record, free notice defence.",
+     "url_normalized": "taxpex.com/services/gst-return-filing/noida",
+     "domain": "taxpex.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://corporatewalla.com/services/gst-return-filing/noida",
+     "title": "GST Return Filing in Noida | From \u20b91,299/month | CorporateWalla\u00ae",
+     "snippet": "A CA-led team can review your records, identify reconciliation issues and help prepare and file the applicable GST returns. GST compliance is fact-specific and subject to amendments, notifications, taxpayer category, filing scheme and the relevant tax period.",
+     "url_normalized": "corporatewalla.com/services/gst-return-filing/noida",
+     "domain": "corporatewalla.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://www.indiafilings.com/gst-return-filing/noida",
+     "title": "GST Return Filing in Noida | Fast Online Submission",
+     "snippet": "Learn how to file GST Return online for SMEs in Noida with ease and precision. Various types of GST returns cater to different business needs. Each type serves a specific purpose and requires distinct documentation. Understanding these types can help businesses choose the right filing method.",
+     "url_normalized": "indiafilings.com/gst-return-filing/noida",
+     "domain": "indiafilings.com",
+     "domain_type": "national_platform"
+    },
+    {
+     "position": 4,
+     "url": "https://ntaxsolution.com/locations/noida/gst-filing/",
+     "title": "GST Return Filing Services in Noida | GSTR-1, 3B & 9 ...",
+     "snippet": "Businesses in Noida rely on NTaxSolution for error-free GSTR-1 (11th), GSTR-3B (20th), IMS/GSTR-2B ITC reconciliation, and GSTR-9 annual filings tailored to Uttar Pradesh GST compliance.",
+     "url_normalized": "ntaxsolution.com/locations/noida/gst-filing",
+     "domain": "ntaxsolution.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://www.indiafilings.com/gst-and-itr-filing/noida",
+     "title": "GST and ITR Filing in Noida: Simple Compliance for Businesses",
+     "snippet": "Streamline GST and ITR Filing in Noida with expert guidance. Ensure timely submissions, avoid penalties, and enhance business credibility.",
+     "url_normalized": "indiafilings.com/gst-and-itr-filing/noida",
+     "domain": "indiafilings.com",
+     "domain_type": "national_platform"
+    },
+    {
+     "position": 6,
+     "url": "https://ntaxsolution.com/locations/greater-noida/gst-filing/",
+     "title": "GST Return Filing Services in Greater Noida | GSTR-1, 3B & 9 ...",
+     "snippet": "Accurate GSTR-1, GSTR-3B, GSTR-2B ITC reconciliation, QRMP & GSTR-9/9C filing in Greater Noida, Uttar Pradesh. Avoid Rule 88D & DRC-01C notices.",
+     "url_normalized": "ntaxsolution.com/locations/greater-noida/gst-filing",
+     "domain": "ntaxsolution.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://www.kanoon.online/services/tax-compliance/gst-return-filing/noida",
+     "title": "GST Return Filing in Noida | KanoonPe - kanoon.online",
+     "snippet": "Online gst return filing for Noida businesses Monthly/quarterly GSTR-1 and GSTR-3B filing handled by experts, with reconciliation and reminders so you avoid late fees and notices.",
+     "url_normalized": "kanoon.online/services/tax-compliance/gst-return-filing/noida",
+     "domain": "kanoon.online",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "page__gem-seller-suspension-dispute-resolution",
+   "keyword_group": "page",
+   "city": "",
+   "query": "GeM Suspended Bid Rejection & Dispute Help",
+   "own_url": "/gem-seller-suspension-dispute-resolution/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:36:06.400297Z",
+   "own_best_position": 1,
+   "own_url_found": "https://udyoggrowth.com/gem-seller-suspension-dispute-resolution/",
+   "results": [
+    {
+     "position": 1,
+     "url": "https://udyoggrowth.com/gem-seller-suspension-dispute-resolution/",
+     "title": "GeM Suspended? Bid Rejection & Dispute Help",
+     "snippet": "Quick answer: GeM gives a disqualified bidder exactly one 48-hour representation window, and a suspended seller exactly one appeal per incident \u2014 both final once missed. We identify your exact window, build the documented response, and file it before the deadline closes.",
+     "url_normalized": "udyoggrowth.com/gem-seller-suspension-dispute-resolution",
+     "domain": "udyoggrowth.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://gem.gov.in/incidentmanagement/sellers/Suspended",
+     "title": "GeM | Incident Management - Sellers",
+     "snippet": "Jun 9, 2021 \u00b7 The Seller/Service Provider suspended from participating in procurement activities on GeM as per the Incident Management (IM) Policy. The scope and impact of suspension shall be governed by the applicable provisions of the IM Policy.",
+     "url_normalized": "gem.gov.in/incidentmanagement/sellers/Suspended",
+     "domain": "gem.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 3,
+     "url": "https://www.prodigylegal.com/corporate-counsel/guides/gem-seller-account-suspension-blacklisting",
+     "title": "GeM Seller Account Suspended? Show Cause Reply and Remedies",
+     "snippet": "Dec 6, 2026 \u00b7 GeM seller account suspended or blacklisted? How the Incident Management Policy works, how to reply to a show-cause notice, and when to file a writ petition.",
+     "url_normalized": "prodigylegal.com/corporate-counsel/guides/gem-seller-account-suspension-blacklisting",
+     "domain": "prodigylegal.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://www.prodigylegal.com/corporate-counsel/gem-tender-disputes",
+     "title": "GeM Tender Dispute Lawyers: Writ Petitions in High Court",
+     "snippet": "GeM tender dispute lawyers for bid rejection, seller account suspension, blacklisting and unpaid bills. Representations and writ petitions in the High Court.",
+     "url_normalized": "prodigylegal.com/corporate-counsel/gem-tender-disputes",
+     "domain": "prodigylegal.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://legaltax.in/blogs/dispute-resolution-on-gem/",
+     "title": "GeM Portal Complaint & Dispute: CRAC, PRC, Rejection Guide",
+     "snippet": "Nov 10, 2026 \u00b7 How to raise a complaint on GeM portal: incident management, CRAC and PRC timelines, rejected items after CRAC, grievance status and delayed payments explained.",
+     "url_normalized": "legaltax.in/blogs/dispute-resolution-on-gem",
+     "domain": "legaltax.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://sterlingpartners.law/gem-suspension-temporary-moratorium-solution/",
+     "title": "GeM Account Suspended or Placed Under Temporary Moratorium ...",
+     "snippet": "Aug 29, 2026 \u00b7 GeM suspension or Temporary Moratorium can disrupt your business. Know your legal rights, solutions, remedies, appeal options and judicial recourse.",
+     "url_normalized": "sterlingpartners.law/gem-suspension-temporary-moratorium-solution",
+     "domain": "sterlingpartners.law",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://growthoraadvisory.com/blog/gem-bid-rejection-technical-documents",
+     "title": "GeM Bid Rejection: Technical Documents & Checklist \u00b7 Growthora",
+     "snippet": "5 days ago \u00b7 A practical document-matching checklist for registered GeM sellers, with a sample steel cabinet tender, specification evidence, OEM authorisation checks and permitted post-rejection responses.",
+     "url_normalized": "growthoraadvisory.com/blog/gem-bid-rejection-technical-documents",
+     "domain": "growthoraadvisory.com",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "gst-notice__patna",
+   "keyword_group": "gst-notice",
+   "city": "patna",
+   "query": "GST notice reply consultant Patna",
+   "own_url": "/gst-consultant-patna/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:36:16.194059Z",
+   "own_best_position": 3,
+   "own_url_found": "https://udyoggrowth.com/gst-consultant-patna/",
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.accountssolution.co.in/patna/gst-notice-reply-consultant.html",
+     "title": "GST Notice Reply Consultant in Patna | GST Notice Support",
+     "snippet": "Expert GST Notice Reply Consultant in Patna helping businesses respond to GST notices, cancellation notices, compliance queries, revocation matters, and GST dispute resolution with proper documentation and guidance.",
+     "url_normalized": "accountssolution.co.in/patna/gst-notice-reply-consultant.html",
+     "domain": "accountssolution.co.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://gst.bihar.in/gst-consultant-in-patna/",
+     "title": "GST Consultant in Patna | Expert Registration & Notice Reply",
+     "snippet": "Get expert GST Consultant in Patna from Advocate Tabish Ahmad. Specialized in 100% accurate GST registration, monthly return filing, & DRC-01 notice defense.",
+     "url_normalized": "gst.bihar.in/gst-consultant-in-patna",
+     "domain": "gst.bihar.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://udyoggrowth.com/gst-consultant-patna/",
+     "title": "GST Consultant in Patna \u2014 Notices to Appeals | Udyog Growth",
+     "snippet": "How much does a GST consultant charge in Patna? For routine work like registration or monthly filing, Patna market rates are modest; for notice replies, audits and appeals, fees depend on the demand amount and complexity.",
+     "url_normalized": "udyoggrowth.com/gst-consultant-patna",
+     "domain": "udyoggrowth.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://virtualauditor.in/gst-drc-01-notice-reply-in-patna",
+     "title": "GST Notice Reply in Patna - Virtual Auditor",
+     "snippet": "Nov 16, 2026 \u00b7 Quick answer: Virtual Auditor provides GST DRC-01 notice reply & appeal for businesses in Patna, Bihar \u2014 remotely, with meetings by video or at our Mumbai office, about 1,741 km away.",
+     "url_normalized": "virtualauditor.in/gst-drc-01-notice-reply-in-patna",
+     "domain": "virtualauditor.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://gst.bihar.in/",
+     "title": "GST Consultant & Lawyer Near Me | Patna & Bihar GST Services",
+     "snippet": "Expert GST Consultant & GST Lawyer in Patna and Bihar. GST registration, notice reply, bank account unfreeze, appeals, litigation, and High Court writ services.",
+     "url_normalized": "gst.bihar.in/",
+     "domain": "gst.bihar.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.incorpx.io/gst-notice-reply-in-patna",
+     "title": "GST Notice Reply in Patna | From \u20b94,999 - incorpx.io",
+     "snippet": "Jun 20, 2026 \u00b7 Our team of experienced GST consultants and tax professionals analyse the notice, identify the legal issues, draft a detailed point-by-point reply, file it on the GST portal within the due date, and represent you before the proper officer during personal hearings.",
+     "url_normalized": "incorpx.io/gst-notice-reply-in-patna",
+     "domain": "incorpx.io",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://bihartaxconsultant.com/",
+     "title": "Tax Consultant in Patna, Bihar | GST & Income Tax Services",
+     "snippet": "Find GST, income tax and business registration services in Patna, Bihar. Choose the right service for filing returns, responding to notices or preparing an appeal.",
+     "url_normalized": "bihartaxconsultant.com/",
+     "domain": "bihartaxconsultant.com",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "pollution-noc__gurugram",
+   "keyword_group": "pollution-noc",
+   "city": "gurugram",
+   "query": "pollution NOC consultant Gurugram",
+   "own_url": "/pollution-noc-gurugram-faridabad/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:36:25.346050Z",
+   "own_best_position": 1,
+   "own_url_found": "https://udyoggrowth.com/pollution-noc-gurugram-faridabad/",
+   "results": [
+    {
+     "position": 1,
+     "url": "https://udyoggrowth.com/pollution-noc-gurugram-faridabad/",
+     "title": "Pollution NOC Gurugram & Faridabad \u2014 CTE/CTO Consultant",
+     "snippet": "We serve units across Udyog Vihar Phases I\u2013V, IMT Manesar, Sector 37 and Sector 18 in Gurugram, and Faridabad's Sectors 24, 25, 58 and 59, IMT Faridabad, the Faridabad\u2013Ballabgarh Industrial Complex and DLF Industrial Area.",
+     "url_normalized": "udyoggrowth.com/pollution-noc-gurugram-faridabad",
+     "domain": "udyoggrowth.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://www.indiamart.com/global-enviro-consulting/certification-services.html",
+     "title": "Certification Services - Industrial Pollution NOC Certificate ...",
+     "snippet": "Offering you a complete choice of services which include Industrial Pollution NOC Certificate Service, E Waste Management Certificate Service and Environmental Clearance Service.",
+     "url_normalized": "indiamart.com/global-enviro-consulting/certification-services.html",
+     "domain": "indiamart.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 3,
+     "url": "https://www.psrcompliance.com/blog/pollution-noc-in-gurugram-2026",
+     "title": "Pollution NOC Gurugram - psrcompliance.com",
+     "snippet": "May 14, 2026 \u00b7 Get Pollution NOC in Gurugram with support for HSPCB CTE, CTO, documents, fees, industry categories and approval requirements.",
+     "url_normalized": "psrcompliance.com/blog/pollution-noc-in-gurugram-2026",
+     "domain": "psrcompliance.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://filinglab.com/gurgaon/pollution-noc",
+     "title": "Pollution NOC (CTE / CTO) in Gurugram \u20b99,999 \u2014 Online & Fast ...",
+     "snippet": "Pollution NOC (CTE / CTO) in Gurugram with expert CA support. Pollution NOC \u2014 Consent to Establish (CTE) + Consent to Operate (CTO) from SPCB under the Water + Air Acts. Starting \u20b99,999. Serving Gurugram businesses since 2020.",
+     "url_normalized": "filinglab.com/gurgaon/pollution-noc",
+     "domain": "filinglab.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://www.indiamart.com/proddetail/pollution-noc-services-2851575456012.html",
+     "title": "Pollution Noc Services in Gurugram | ID: 2851575456012Environmental Consultant in Gurgaon (Gurugram) - P & M SolutionNOC & Compliance Consultant in Haryana | JSR Associates",
+     "snippet": "Jan 7, 2017 \u00b7 Sutredhar Associates offering Pollution Noc Services in Gurugram, Haryana. Get best quote and find contact details | ID: 2851575456012 Environmental consultant in Gurgaon and Gurugram for HSPCB consent, environmental clearance, EIA/EMP, pollution control, monitoring and Manesar projects. NOC and compliance consultant in Haryana. JSR Associates obtains fire, pollution, aviation, irrigation, forest and health NOCs for CLU, building plan and licence approvals across Gurgaon and Haryana.",
+     "url_normalized": "indiamart.com/proddetail/pollution-noc-services-2851575456012.html",
+     "domain": "indiamart.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 6,
+     "url": "https://pmsolution.in/environmental-consultant-gurgaon/",
+     "title": "Environmental Consultant in Gurgaon (Gurugram) - P & M Solution",
+     "snippet": "Environmental consultant in Gurgaon and Gurugram for HSPCB consent, environmental clearance, EIA/EMP, pollution control, monitoring and Manesar projects.",
+     "url_normalized": "pmsolution.in/environmental-consultant-gurgaon",
+     "domain": "pmsolution.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://jsr-associate.com/noc-compliance.html",
+     "title": "NOC & Compliance Consultant in Haryana | JSR Associates",
+     "snippet": "NOC and compliance consultant in Haryana. JSR Associates obtains fire, pollution, aviation, irrigation, forest and health NOCs for CLU, building plan and licence approvals across Gurgaon and Haryana.",
+     "url_normalized": "jsr-associate.com/noc-compliance.html",
+     "domain": "jsr-associate.com",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "page__gst-notice-reply",
+   "keyword_group": "page",
+   "city": "",
+   "query": "GST Notice Reply",
+   "own_url": "/gst-notice-reply/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:36:47.751925Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://taxgarden.in/blog/gst-notice-reply-format",
+     "title": "GST Notice Reply Format: Templates and Step-by-Step Guide",
+     "snippet": "Jul 24, 2026 \u00b7 GST notice reply format for ASMT-10, DRC-01A, DRC-01 and REG-17: the right reply form, time limits, a 4-part draft structure and portal filing steps.",
+     "url_normalized": "taxgarden.in/blog/gst-notice-reply-format",
+     "domain": "taxgarden.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 2,
+     "url": "https://myhq.in/blog/virtual-office/gst-notice-reply-format",
+     "title": "GST Notice Reply Format & Letter Templates \u2014 Free Download (2025)",
+     "snippet": "Mar 5, 2026 \u00b7 This guide covers the general reply format, the step-by-step portal process, type-specific response strategies, and the consequences of missing the deadline \u2014 everything you need to handle any GST notice in 2026.",
+     "url_normalized": "myhq.in/blog/virtual-office/gst-notice-reply-format",
+     "domain": "myhq.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://charteredhelp.com/gst-notice-reply/",
+     "title": "GST Notice Reply Format & Template - charteredhelp.com",
+     "snippet": "Jan 6, 2026 \u00b7 GST Notice Reply format and template explained. Learn how to reply to GST notice online with steps, sample reply and documents.",
+     "url_normalized": "charteredhelp.com/gst-notice-reply",
+     "domain": "charteredhelp.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://ltcglobaltax.com/how-to-reply-gst-notice.html",
+     "title": "How to Reply to a GST Notice (2026): All Types, Time Limits ...",
+     "snippet": "Got a GST notice and not sure what it means or how long you have? This single page covers every notice type, the reason behind it, your reply deadline, the exact process, a ready-to-use template, and what happens if you ignore it.",
+     "url_normalized": "ltcglobaltax.com/how-to-reply-gst-notice.html",
+     "domain": "ltcglobaltax.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://taxguru.in/goods-and-service-tax/respond-gst-notices-practical-guide-taxpayers.html",
+     "title": "How to Respond to GST Notices: A Practical Guide for Taxpayers",
+     "snippet": "Aug 5, 2026 \u00b7 Learn the essential steps to respond to GST notices under the CGST Act, including record verification, legal provisions, documentation, and timely filing.",
+     "url_normalized": "taxguru.in/goods-and-service-tax/respond-gst-notices-practical-guide-taxpayers.html",
+     "domain": "taxguru.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.club4ca.com/formats/gst-format/reply-letter-format-to-gst-department/",
+     "title": "Reply Letter Format to GST Department in Word - CA CLUB",
+     "snippet": "Jan 27, 2025 \u00b7 Customize the GST notice reply letter format to create a template answering the questions posed in the notice.",
+     "url_normalized": "club4ca.com/formats/gst-format/reply-letter-format-to-gst-department",
+     "domain": "club4ca.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://gstreplyai.com/",
+     "title": "GST Reply AI \u2014 Reply to Any GST Notice in 30 Seconds | Indian ...",
+     "snippet": "Generate professional GST notice replies in 30 seconds. AI-powered legal replies with real CGST Act 2017 citations. Used by Indian small businesses and CA firms. From \u20b9299 per reply.",
+     "url_normalized": "gstreplyai.com/",
+     "domain": "gstreplyai.com",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "company-registration__patna",
+   "keyword_group": "company-registration",
+   "city": "patna",
+   "query": "company registration consultant Patna",
+   "own_url": "/company-registration-patna/",
+   "status": "failed:empty",
+   "fetched_at": "2026-12-27T06:37:27.189270Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": []
+  },
+  {
+   "query_id": "fssai__ghaziabad",
+   "keyword_group": "fssai",
+   "city": "ghaziabad",
+   "query": "FSSAI licence consultant Ghaziabad",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:37:50.327295Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.justdial.com/Ghaziabad/Food-Safety-License-Consultants/nct-11019835",
+     "title": "Food Safety License Consultants in Ghaziabad, Ghaziabad ...",
+     "snippet": "Get expert assistance with food safety licensing in Ghaziabad, Ghaziabad. Connect with reliable consultants for hassle-free FSSAI registration, renewals, and compliance solutions tailored to your business needs.",
+     "url_normalized": "justdial.com/Ghaziabad/Food-Safety-License-Consultants/nct-11019835",
+     "domain": "justdial.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 2,
+     "url": "https://fssaiindia.in/fssai-food-safety-license-registration-consultants-in/uttar-pradesh/ghaziabad/",
+     "title": "FSSAI Registration & Food Licence in Ghaziabad",
+     "snippet": "FSSAI registration guidance for Uttar Pradesh / Ghaziabad. Check documents, licence categories, application steps and related locations.",
+     "url_normalized": "fssaiindia.in/fssai-food-safety-license-registration-consultants-in/uttar-pradesh/ghaziabad",
+     "domain": "fssaiindia.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://mrdxregulatory.com/fssai-license-ghaziabad",
+     "title": "FSSAI License Consultant in Ghaziabad | FSSAI Registration ...",
+     "snippet": "MRDX Regulatory gives them a single, accountable partner for fssai license, from the first assessment to final approval. We support clients right across Ghaziabad, including the industrial belts of Sahibabad Industrial Area, Loni and Meerut Road Industrial Area.",
+     "url_normalized": "mrdxregulatory.com/fssai-license-ghaziabad",
+     "domain": "mrdxregulatory.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 4,
+     "url": "https://infigo.co.in/ghaziabad/services/fssai-consulting",
+     "title": "Ghaziabad's FSSAI Licensing for Dairy, Confectionery, and ...",
+     "snippet": "Dec 19, 2026 \u00b7 Expert FSSAI licensing for Dairy, Confectionery, and Cereal-based Snacks in Ghaziabad. We handle Central & State licenses with 98% approval at the FSSAI Northern Region (UP).",
+     "url_normalized": "infigo.co.in/ghaziabad/services/fssai-consulting",
+     "domain": "infigo.co.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://fssaisolution.in/",
+     "title": "Food & Drug License Consultant in Ghaziabad | FSSAI Solution",
+     "snippet": "Ghaziabad, Noida, Delhi NCR \u0914\u0930 All India \u092e\u0947\u0902 Food, Drug, Hospital, Fire Safety \u0914\u0930 \u0905\u0928\u094d\u092f Licensing Services \u0915\u0947 \u0932\u093f\u090f Complete Documentation, Online Application, Legal Processing \u090f\u0935\u0902 Departmental Follow-up Support\u0964",
+     "url_normalized": "fssaisolution.in/",
+     "domain": "fssaisolution.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://www.justdial.com/Ghaziabad/Fssai-Consultants-in-Ghaziabad-Sector-22/nct-11240404",
+     "title": "FSSAI Consultants in Ghaziabad Sector 22, Ghaziabad for ...",
+     "snippet": "Nov 3, 2026 \u00b7 Connect with reliable FSSAI consultants in Ghaziabad Sector 22, Ghaziabad for food licensing and registration. Expert assistance for hassle-free approvals and compliance for your business.",
+     "url_normalized": "justdial.com/Ghaziabad/Fssai-Consultants-in-Ghaziabad-Sector-22/nct-11240404",
+     "domain": "justdial.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 7,
+     "url": "https://complilabadvisory.in/fssai-licensing-registration",
+     "title": "FSSAI License Consultant in Ghaziabad | CompliLab Advisory",
+     "snippet": "Independent FSSAI licence and registration support in Ghaziabad and across India: eligibility review, FoSCoS documentation, application preparation and query-response support.",
+     "url_normalized": "complilabadvisory.in/fssai-licensing-registration",
+     "domain": "complilabadvisory.in",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "trademark__delhi",
+   "keyword_group": "trademark",
+   "city": "delhi",
+   "query": "trademark registration consultant Delhi",
+   "own_url": null,
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:38:14.374654Z",
+   "own_best_position": null,
+   "own_url_found": null,
+   "results": [
+    {
+     "position": 1,
+     "url": "https://www.justdial.com/Delhi/Trademark-Registration-Consultants/nct-10491142",
+     "title": "Top Trademark Registration Consultants in Delhi - Best Patent ...",
+     "snippet": "Searching for trademark registration consultants on Justdial in Delhi lists verified intellectual property attorneys, corporate compliance firms, and brand registration specialists in one directory.",
+     "url_normalized": "justdial.com/Delhi/Trademark-Registration-Consultants/nct-10491142",
+     "domain": "justdial.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 2,
+     "url": "https://delhitrademark.com/",
+     "title": "Trademark Registration in Delhi | Trademark Lawyer in Delhi",
+     "snippet": "DTM Advisors is a dedicated team of legal experts offering professional services for trademark registration in Delhi, business registration, copyright, and other intellectual property rights.",
+     "url_normalized": "delhitrademark.com/",
+     "domain": "delhitrademark.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 3,
+     "url": "https://dir.indiamart.com/delhi/trade-mark-consultant.html",
+     "title": "Trademark Registration And Filing Consultant in Delhi",
+     "snippet": "2 days ago \u00b7 \"Trademark Consultancy Services provide expert guidance on trademark registration, protection, and enforcement, helping businesses secure their brand identity.\"",
+     "url_normalized": "dir.indiamart.com/delhi/trade-mark-consultant.html",
+     "domain": "dir.indiamart.com",
+     "domain_type": "listing"
+    },
+    {
+     "position": 4,
+     "url": "https://www.professionalutilities.com/trademark-registration-in-delhi.php",
+     "title": "Trademark Registration in Delhi Online- Fees, Process & DocsTrademark Registration Consultants Delhi - 9911887155Trademark Registration Consultant in Delhi: A GuideTrademark Consultant in Delhi: A Complete Guide",
+     "snippet": "Dec 11, 2026 \u00b7 Trademark registration in Delhi online with expert TM consultants. Check fees, documents and process, plus TM search, IP India filing and objection support With our in-depth knowledge of the trademark registration process and years of experience serving clients in Delhi and its towns, you can trust Akshayaguna Consulting India Pvt. Ltd. (ACIPL) to deliver results that exceed your expectations. Aug 7, 2026 \u00b7 Trademark registration consultant in Delhi: who is authorised under the Trade Marks Act, how to verify credentials, and what the filing process involves. Aug 5, 2026 \u00b7 This guide covers the process, classes, fees, common objections, and how Marcken Consulting LLP \u2014 as your trademark consultant in Delhi \u2014 handles search, filing, prosecution and post-registration management alongside your broader compliance and valuation needs.",
+     "url_normalized": "professionalutilities.com/trademark-registration-in-delhi.php",
+     "domain": "professionalutilities.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://registrationconsultant.com/pages/trademark-registration-consultants-delhi",
+     "title": "Trademark Registration Consultants Delhi - 9911887155",
+     "snippet": "With our in-depth knowledge of the trademark registration process and years of experience serving clients in Delhi and its towns, you can trust Akshayaguna Consulting India Pvt. Ltd. (ACIPL) to deliver results that exceed your expectations.",
+     "url_normalized": "registrationconsultant.com/pages/trademark-registration-consultants-delhi",
+     "domain": "registrationconsultant.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 6,
+     "url": "https://legismith.com/trademark-registration-consultant-in-delhi/",
+     "title": "Trademark Registration Consultant in Delhi: A Guide",
+     "snippet": "Aug 7, 2026 \u00b7 Trademark registration consultant in Delhi: who is authorised under the Trade Marks Act, how to verify credentials, and what the filing process involves.",
+     "url_normalized": "legismith.com/trademark-registration-consultant-in-delhi",
+     "domain": "legismith.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "https://marckenconsulting.com/trademark-consultant-delhi/",
+     "title": "Trademark Consultant in Delhi: A Complete Guide",
+     "snippet": "Aug 5, 2026 \u00b7 This guide covers the process, classes, fees, common objections, and how Marcken Consulting LLP \u2014 as your trademark consultant in Delhi \u2014 handles search, filing, prosecution and post-registration management alongside your broader compliance and valuation needs.",
+     "url_normalized": "marckenconsulting.com/trademark-consultant-delhi",
+     "domain": "marckenconsulting.com",
+     "domain_type": "local_or_other"
+    }
+   ]
+  },
+  {
+   "query_id": "page__pollution-noc-patna-bihar",
+   "keyword_group": "page",
+   "city": "",
+   "query": "Pollution NOC Patna & Bihar",
+   "own_url": "/pollution-noc-patna-bihar/",
+   "status": "ok",
+   "fetched_at": "2026-12-27T06:38:38.804912Z",
+   "own_best_position": 4,
+   "own_url_found": "https://udyoggrowth.com/pollution-noc-patna-bihar/",
+   "results": [
+    {
+     "position": 1,
+     "url": "https://bspcb.bihar.gov.in/",
+     "title": "BIHAR STATE POLLUTIONS CONTROL BOARD | PATNA | BIHAR",
+     "snippet": "Bihar State Pollution Control Board was constituted in the year 1974 under the provisions of the Water (prevention and Control of pollution) Act, 1974. Enactment of the said Act and subsequently constitution of this Board was in pursuance of Clause -I of Article 252 of the Constitution of India.",
+     "url_normalized": "bspcb.bihar.gov.in/",
+     "domain": "bspcb.bihar.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 2,
+     "url": "https://bspcb.bihar.gov.in/Guideline-1.pdf",
+     "title": "BIHAR STATE POLLUTION CONTROL BOARD NOTIFICATION",
+     "snippet": "Issued by Bihar State Pollution Control Board, Patna towards the compliance of the provisions of sections 17 and 25/26 of the Water (Prevention and Control of Pollution) Act, 1974 and sections 17 and 21 of the Air (Prevention and Control of Pollution) Act, 1981.",
+     "url_normalized": "bspcb.bihar.gov.in/Guideline-1.pdf",
+     "domain": "bspcb.bihar.gov.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 3,
+     "url": "https://forestsclearance.nic.in/DownloadPdfFile.aspx?FileName=0_0_8112122512121PollutionNOC.pdf&FilePath=../writereaddata/Addinfo/",
+     "title": "BIHAR STATE POLLUTION CONTROL BOARD Parivesh Bhaiaran ...",
+     "snippet": "The present NOC should not be construed as an assurance for the grant of `Consent-to- Operate' the proposed plant but shaH be subject to compliance of aH the conditions indicated above; iii. The NOC, for the Petrol Pump granted shaH be valid for a period of twelve months from the date of issue.",
+     "url_normalized": "forestsclearance.nic.in/DownloadPdfFile.aspx?FileName=0_0_8112122512121PollutionNOC.pdf&FilePath=../writereaddata/Addinfo/",
+     "domain": "forestsclearance.nic.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 4,
+     "url": "https://udyoggrowth.com/pollution-noc-patna-bihar/",
+     "title": "Pollution NOC Patna & Bihar \u2014 CTE/CTO Consultant",
+     "snippet": "We serve units across the BIADA estates at Patliputra, Fatuha and Bihta, Hajipur across the river, Didarganj logistics clusters, and the rice, makhana, flour and food-processing units that make up most of Bihar's new consent applications.",
+     "url_normalized": "udyoggrowth.com/pollution-noc-patna-bihar",
+     "domain": "udyoggrowth.com",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 5,
+     "url": "https://patna.nic.in/notice/pucc-patna/",
+     "title": "Pollution Under Control Center List \u2013 Patna",
+     "snippet": "Sep 15, 2019 \u00b7 Content Owned by District Administration Patna \u00a9 Patna , Developed and hosted by National Informatics Centre, Ministry of Electronics & Information Technology, Government of India",
+     "url_normalized": "patna.nic.in/notice/pucc-patna",
+     "domain": "patna.nic.in",
+     "domain_type": "government"
+    },
+    {
+     "position": 6,
+     "url": "https://www.aqi.in/in/dashboard/india/bihar/patna",
+     "title": "Patna Air Quality Index (AQI) : Real-Time Air Pollution",
+     "snippet": "6 hours ago \u00b7 Check the air quality index regularly to make decisions. Use a humidifier to add moisture to the air and help clear sinuses. Stay indoors and avoid outdoor air pollution exposure. Smoke or expose yourself to outdoor smoke. Skip your prescribed medicines for symptoms.",
+     "url_normalized": "aqi.in/in/dashboard/india/bihar/patna",
+     "domain": "aqi.in",
+     "domain_type": "local_or_other"
+    },
+    {
+     "position": 7,
+     "url": "http://bhocmms.nic.in/",
+     "title": "Online Consent Management & Monitoring System",
+     "snippet": "And, as per section 21 of the Air (Prevention and Control of Pollution) Act, 1981, no person shall without previous consent of the State Board, establish or operate any industrial plant in an air pollution control area (entire Bihar state is declared as Air Pollution Control Area).",
+     "url_normalized": "bhocmms.nic.in/",
+     "domain": "bhocmms.nic.in",
+     "domain_type": "government"
+    }
+   ]
+  }
+ ]
+}

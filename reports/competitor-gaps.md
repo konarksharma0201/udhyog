@@ -1,4 +1,4 @@
-# Competitor content gaps — 2026-12-26
+# Competitor content gaps — 2026-12-27
 
 Groups: 76 · competitor pages audited: 180 · blocked/unreachable: 40
 
@@ -8,21 +8,21 @@ Groups: 76 · competitor pages audited: 180 · blocked/unreachable: 40
 | gst-notice | /gst-consultant-noida/ | 8 | 1514 | 3 | 1 | 0 | 19 |
 | fssai | /fssai-license-gurugram/ | 6 | 4169 | 4 | 2 | 1 | 10 |
 | itr | /itr-filing-forms-itr-1-to-itr-4-documents/ | 6 | 2369 | 2 | 1 | 1 | 10 |
-| rule14a | /gst-registration-rule-14a/ | 5 | 2155 | 2 | 4 | 1 | 9 |
-| dir3kyc | - | 6 | 1836 | 2 | 3 | 1 | 8 |
-| page__asmt-10-reply | /asmt-10-reply/ | 6 | 2180 | 4 | 4 | 2 | 7 |
-| annual-roc | /company-annual-filing-aoc-4-mgt-7-adt-1/ | 6 | 1669 | 2 | 3 | 3 | 6 |
-| clu | /land-conversion-clu-consultant/ | 5 | 462 | 1 | 0 | 0 | 3 |
+| dir3kyc | - | 6 | 1838 | 2 | 3 | 1 | 8 |
+| annual-roc | /company-annual-filing-aoc-4-mgt-7-adt-1/ | 6 | 1668 | 2 | 1 | 3 | 7 |
+| rule14a | /gst-registration-rule-14a/ | 5 | 2149 | 2 | 4 | 1 | 6 |
+| strike-off | /company-strike-off-llp-closure-winding-up/ | 5 | 1481 | 3 | 1 | 1 | 6 |
+| clu | /land-conversion-clu-consultant/ | 5 | 787 | 2 | 0 | 0 | 3 |
 | trademark | /trademark-registration-patna/ | 6 | 1656 | 6 | 2 | 1 | 3 |
-| loans | /business-loan-mudra-working-capital-cash-credit/ | 6 | 2997 | 3 | 0 | 2 | 2 |
+| loans | /business-loan-mudra-working-capital-cash-credit/ | 6 | 2998 | 3 | 0 | 2 | 2 |
+| page__asmt-10-reply | /asmt-10-reply/ | 6 | 2183 | 4 | 4 | 2 | 1 |
 | page__biada-land-allotment-bihar-industrial-policy | /biada-land-allotment-bihar-industrial-policy/ | 3 | 695 | 0 | 0 | 3 | 1 |
 | patent-design | /patent-design-registration-ip-infringement/ | 6 | 1525 | 3 | 3 | 2 | 1 |
 | sole-prop | /sole-proprietorship-registration-udyam-gst/ | 5 | 2164 | 5 | 1 | 2 | 1 |
-| strike-off | /company-strike-off-llp-closure-winding-up/ | 5 | 1478 | 3 | 1 | 1 | 1 |
 | agreements | /legal-agreements-nda-founders-shareholders-rent-lease/ | 6 | 1627 | 5 | 2 | 3 | 0 |
 | biada | /biada-land-allotment-bihar-industrial-policy/ | 2 | 25 | 0 | 0 | 0 | 0 |
 | company-registration | /company-registration-gurugram/ | 5 | 211 | 0 | 0 | 0 | 0 |
-| dpdp | /dpdp-act-compliance-privacy-policy/ | 6 | 1124 | 3 | 0 | 1 | 0 |
+| dpdp | /dpdp-act-compliance-privacy-policy/ | 6 | 1125 | 3 | 0 | 1 | 0 |
 | epf-esic | /labour-code-compliance-epf-esic/ | 5 | 916 | 1 | 0 | 1 | 0 |
 | gem | /gem-registration-tender-bidding/ | 1 | 3 | 0 | 0 | 0 | 0 |
 | gst-audit | /gst-audit-assessment-dggi-health-check/ | 6 | 1657 | 2 | 0 | 0 | 0 |
@@ -30,7 +30,7 @@ Groups: 76 · competitor pages audited: 180 · blocked/unreachable: 40
 | gst-returns | /gst-return-filing-gstr-1-gstr-3b-qrmp/ | 5 | 2368 | 3 | 2 | 3 | 0 |
 | iec | /import-export-iec-dgft-consultant/ | 6 | 595 | 4 | 0 | 1 | 0 |
 | itr-tds | /income-tax-tds-patna/ | 6 | 504 | 2 | 1 | 1 | 0 |
-| l17 | /liquor-excise-license-delhi/ | 4 | 2447 | 4 | 4 | 2 | 0 |
+| l17 | /liquor-excise-license-delhi/ | 4 | 2449 | 4 | 4 | 2 | 0 |
 | ngo-12a-80g | /ngo-trust-12a-80g-fcra-registration/ | 6 | 1560 | 2 | 2 | 2 | 0 |
 | page__advance-authorisation-epcg-consultant | /advance-authorisation-epcg-consultant/ | 4 | 1212 | 1 | 1 | 2 | 0 |
 | page__bihar-government-tenders | /bihar-government-tenders/ | 2 | 11 | 0 | 0 | 0 | 0 |
@@ -39,13 +39,13 @@ Groups: 76 · competitor pages audited: 180 · blocked/unreachable: 40
 | page__bis-certification-isi-crs | /bis-certification-isi-crs/ | 4 | 1116 | 1 | 0 | 0 | 0 |
 | page__business-loan-subsidy-consultant | /business-loan-subsidy-consultant/ | 2 | 7 | 0 | 0 | 0 | 0 |
 | page__cma-data-bankable-dpr-consultant | /cma-data-bankable-dpr-consultant/ | 2 | 2074 | 0 | 0 | 1 | 0 |
-| page__gst-registration-rule-14a | /gst-registration-rule-14a/ | 1 | 2153 | 0 | 1 | 0 | 0 |
+| page__gst-registration-rule-14a | /gst-registration-rule-14a/ | 1 | 2140 | 0 | 1 | 0 | 0 |
 | page__land-conversion-clu-consultant | /land-conversion-clu-consultant/ | 2 | 787 | 1 | 0 | 0 | 0 |
 | page__pmfme-subsidy-consultant | /pmfme-subsidy-consultant/ | 1 | 7 | 0 | 0 | 0 | 0 |
 | page__pollution-noc-environmental-clearance | /pollution-noc-environmental-clearance/ | 1 | 18 | 0 | 0 | 0 | 0 |
 | pmfme | /pmfme-subsidy-consultant/ | 5 | 619 | 3 | 1 | 0 | 0 |
 | pollution-noc | /pollution-noc-noida-ghaziabad/ | 6 | 753 | 2 | 1 | 0 | 0 |
-| public-ltd | /public-limited-company-registration/ | 5 | 1410 | 2 | 2 | 2 | 0 |
+| public-ltd | /public-limited-company-registration/ | 5 | 1410 | 2 | 1 | 2 | 0 |
 | udyam | /msme-schemes/ | 5 | 1346 | 2 | 2 | 1 | 0 |
 
 ## agreements
@@ -62,23 +62,24 @@ Our page: `/legal-agreements-nda-founders-shareholders-rent-lease/` · competito
 **No multi-competitor topic gaps detected against our page.**
 
 ## annual-roc
-Our page: `/company-annual-filing-aoc-4-mgt-7-adt-1/` · competitors audited: 6 · avg words 1669 · with FAQPage 2/6 · fee table 3/6 · dated 3/6 · WhatsApp 4/6 · avg FAQs 5.3
+Our page: `/company-annual-filing-aoc-4-mgt-7-adt-1/` · competitors audited: 6 · avg words 1668 · with FAQPage 2/6 · fee table 1/6 · dated 3/6 · WhatsApp 4/6 · avg FAQs 5.3
 
 **Competitor pages (by frequency in top-10):**
-- https://taxguru.in/company-law/mca-extends-aoc-4-filing-31-december-2026-mgt-7-31-january-2027-without-additional-fees.html — 893w, 1 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://blog.saginfotech.com/due-dates-filing-roc-annual-return — 1612w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, ListItem, Organization
+- https://taxguru.in/company-law/mca-extends-aoc-4-filing-31-december-2026-mgt-7-31-january-2027-without-additional-fees.html — 894w, 1 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://blog.saginfotech.com/due-dates-filing-roc-annual-return — 1608w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, ListItem, Organization
 - https://www.legalwiz.in/blog/form-adt-1-due-date-late-fees — 1872w, 10 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, ContactPoint, Country
-- https://taxguru.in/company-law/mca-form-adt-1-september-2026-agm-15-day-filing-rule-auditor-consent-auditor-debate.html — 2808w, 9 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/company-law/mca-form-adt-1-september-2026-agm-15-day-filing-rule-auditor-consent-auditor-debate.html — 2806w, 9 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 - https://legalsuvidha.com/blog/adt-1-auditor-appointment-filing — 2823w, 12 FAQs, FAQPage, schema: AggregateRating, Answer, BlogPosting, Brand, BreadcrumbList
 - https://calcguru.in/adt-1-auditor-appointment/ — 10w, 0 FAQs, schema: BreadcrumbList, ImageObject, ListItem, Organization, WebPage
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (2) related party transactions registered valuation mandatory tax values
-- (2) section company rnpo merger section 354a rule 189a
-- (2) cheque dishonour complaint without board authorisation has curable
-- (2) liquidation extension automatically entitle liquidator fee exclusion nclat
-- (2) nclt orders ₹206 crore disgorgement dsk developers fraud
+- (2) unregistered charge under ibc lender still secured creditor
+- (2) section 144 stricter restrictions auditor non-audit under amendment
+- (2) lower penalty under section 446b small companies opcs
+- (2) mca form mistake under amendment bill 2026 new
+- (2) settlement penalty under amendment bill 2026 new section
 - (2) get taxguru app
+- (2) Q: unregistered charge under ibc lender still secured creditor
 
 ## biada
 Our page: `/biada-land-allotment-bihar-industrial-policy/` · competitors audited: 2 · avg words 25 · with FAQPage 0/2 · fee table 0/2 · dated 0/2 · WhatsApp 1/2 · avg FAQs 0.0
@@ -90,14 +91,14 @@ Our page: `/biada-land-allotment-bihar-industrial-policy/` · competitors audite
 **No multi-competitor topic gaps detected against our page.**
 
 ## clu
-Our page: `/land-conversion-clu-consultant/` · competitors audited: 5 · avg words 462 · with FAQPage 1/5 · fee table 0/5 · dated 0/5 · WhatsApp 4/5 · avg FAQs 2.4
+Our page: `/land-conversion-clu-consultant/` · competitors audited: 5 · avg words 787 · with FAQPage 2/5 · fee table 0/5 · dated 0/5 · WhatsApp 5/5 · avg FAQs 2.8
 
 **Competitor pages (by frequency in top-10):**
 - https://jsr-associate.com/clu.html — 939w, 8 FAQs, FAQPage, schema: Answer, FAQPage, LegalService, Question, Service
 - https://lanso.in/ — 97w, 0 FAQs, schema: -
 - http://jsr-associate.com/ — 636w, 2 FAQs, schema: LegalService, PostalAddress
 - https://jsr-associate.com/ — 636w, 2 FAQs, schema: LegalService, PostalAddress
-- https://www.99acres.com/articles/change-of-land-use-in-noida.html — 5w, 0 FAQs, schema: -
+- https://www.99acres.com/articles/change-of-land-use-in-noida.html — 1629w, 2 FAQs, FAQPage, schema: Answer, Article, BreadcrumbList, CommentAction, EntryPoint
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
 - (2) layout approval
@@ -117,28 +118,28 @@ Our page: `/company-registration-gurugram/` · competitors audited: 5 · avg wor
 **No multi-competitor topic gaps detected against our page.**
 
 ## dir3kyc
-Our page: `-` · competitors audited: 6 · avg words 1836 · with FAQPage 2/6 · fee table 3/6 · dated 1/6 · WhatsApp 5/6 · avg FAQs 4.5
+Our page: `-` · competitors audited: 6 · avg words 1838 · with FAQPage 2/6 · fee table 3/6 · dated 1/6 · WhatsApp 5/6 · avg FAQs 4.5
 
 **Competitor pages (by frequency in top-10):**
-- https://taxguru.in/company-law/dir-3-kyc-amended-rules-fy-2026-27-era-director-compliance.html — 1332w, 1 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://taxguru.in/company-law/dir-3-kyc-changed-31-march-2026-files-trap-avoid.html — 1245w, 1 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/company-law/dir-3-kyc-amended-rules-fy-2026-27-era-director-compliance.html — 1339w, 1 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/company-law/dir-3-kyc-changed-31-march-2026-files-trap-avoid.html — 1251w, 1 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 - https://taxque.in/guide/dir-3-kyc-three-year-rule — 1597w, 7 FAQs, FAQPage, fee table, schema: Answer, FAQPage, Question
 - https://www.corplawupdates.in/updates/dir-3-kyc-web-2026-complete-guide — 3562w, 5 FAQs, fee table, schema: BreadcrumbList, CreativeWork, ImageObject, ItemList, ListItem
 - https://calcguru.in/dir-3-kyc/ — 12w, 0 FAQs, schema: BreadcrumbList, ImageObject, ListItem, Organization, WebPage
 - https://www.patronaccounting.com/blog/dir3-kyc-2026-triennial-rules-deadline — 3270w, 13 FAQs, FAQPage, schema: Answer, BlogPosting, BreadcrumbList, CommunicateAction, ContactPoint
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (2) director disqualification act group company defaults
-- (2) related party transactions registered valuation mandatory tax values
-- (2) section company rnpo merger section 354a rule 189a
-- (2) cheque dishonour complaint without board authorisation has curable
-- (2) liquidation extension automatically entitle liquidator fee exclusion nclat
-- (2) nclt orders ₹206 crore disgorgement dsk developers fraud
+- (2) unregistered charge under ibc lender still secured creditor
+- (2) trust llp conversion under amendment bill 2026 new
+- (2) section 144 stricter restrictions auditor non-audit under amendment
+- (2) lower penalty under section 446b small companies opcs
+- (2) mca form mistake under amendment bill 2026 new
+- (2) settlement penalty under amendment bill 2026 new section
 - (2) get taxguru app
-- (2) Q: director disqualification act group company defaults
+- (2) Q: unregistered charge under ibc lender still secured creditor
 
 ## dpdp
-Our page: `/dpdp-act-compliance-privacy-policy/` · competitors audited: 6 · avg words 1124 · with FAQPage 3/6 · fee table 0/6 · dated 1/6 · WhatsApp 4/6 · avg FAQs 3.7
+Our page: `/dpdp-act-compliance-privacy-policy/` · competitors audited: 6 · avg words 1125 · with FAQPage 3/6 · fee table 0/6 · dated 1/6 · WhatsApp 4/6 · avg FAQs 3.7
 
 **Competitor pages (by frequency in top-10):**
 - https://www.ey.com/en_in/insights/cybersecurity/decoding-the-digital-personal-data-protection-act-2023 — 1599w, 0 FAQs, schema: Article, Organization, Person, WebPage
@@ -146,7 +147,7 @@ Our page: `/dpdp-act-compliance-privacy-policy/` · competitors audited: 6 · av
 - https://www.kpregtech.com/blogs/terms-and-conditions-for-websites-in-india-why-they-matter-and-what-to-include-2026-guide-india/ — 1207w, 0 FAQs, schema: BlogPosting, BreadcrumbList, ContactPoint, ImageObject, ListItem
 - https://legallands.com/legal-guide-to-website-terms-and-conditions-for-startups-and-online-platforms-in-india/ — 17w, 0 FAQs, schema: Article, BreadcrumbList, EntryPoint, ImageObject, ListItem
 - https://www.indiafilings.com/learn/website-terms-conditions-template — 1274w, 10 FAQs, FAQPage, schema: Answer, Article, BreadcrumbList, FAQPage, ImageObject
-- https://conciergepresswire.com/website-terms-and-conditions-india/ — 2640w, 6 FAQs, FAQPage, schema: Answer, FAQPage, ImageObject, NewsArticle, Organization
+- https://conciergepresswire.com/website-terms-and-conditions-india/ — 2644w, 6 FAQs, FAQPage, schema: Answer, FAQPage, ImageObject, NewsArticle, Organization
 
 **No multi-competitor topic gaps detected against our page.**
 
@@ -259,8 +260,8 @@ Our page: `/gst-return-filing-gstr-1-gstr-3b-qrmp/` · competitors audited: 5 ·
 - https://taxgarden.in/blog/gst-return-due-dates-calendar-gstr-1-3b-9-fy-2025-26-india — 3142w, 10 FAQs, FAQPage, schema: AccountingService, AdministrativeArea, Answer, Article, BreadcrumbList
 - https://sschandak.com/insights/gstr-1-gstr-1a-iff-gstr-3b-monthly-gst-return-guide-due-dates-late-fee-interest-2026/ — 3785w, 9 FAQs, FAQPage, schema: Answer, BlogPosting, BreadcrumbList, FAQPage, ListItem
 - https://www.taxsolver.in/blog/gstr-3b-due-date-for-qrmp-quarterly-filers-complete-2026 — 1958w, 23 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, FAQPage, ImageObject
-- https://blog.saginfotech.com/gst-due-dates-qrmp-non-qrmp-schemes — 1012w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, ListItem, Organization
-- https://taxgst.in/qrmp-scheme-quarterly-return-guide/ — 1943w, 6 FAQs, fee table, schema: Article, BreadcrumbList, City, Country, ImageObject
+- https://blog.saginfotech.com/gst-due-dates-qrmp-non-qrmp-schemes — 1008w, 0 FAQs, schema: Article, BreadcrumbList, ImageObject, ListItem, Organization
+- https://taxgst.in/qrmp-scheme-quarterly-return-guide/ — 1951w, 6 FAQs, fee table, schema: Article, BreadcrumbList, City, Country, ImageObject
 
 **No multi-competitor topic gaps detected against our page.**
 
@@ -314,18 +315,18 @@ Our page: `/income-tax-tds-patna/` · competitors audited: 6 · avg words 504 ·
 **No multi-competitor topic gaps detected against our page.**
 
 ## l17
-Our page: `/liquor-excise-license-delhi/` · competitors audited: 4 · avg words 2447 · with FAQPage 4/4 · fee table 4/4 · dated 2/4 · WhatsApp 4/4 · avg FAQs 12.2
+Our page: `/liquor-excise-license-delhi/` · competitors audited: 4 · avg words 2449 · with FAQPage 4/4 · fee table 4/4 · dated 2/4 · WhatsApp 4/4 · avg FAQs 12.2
 
 **Competitor pages (by frequency in top-10):**
 - https://remindlegal.com/blog/l-17-licence-for-independent-restaurants-bars-in-delhi — 1347w, 13 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, ContactPoint, FAQPage
 - https://dineomai.com/blog/liquor-license-delhi — 2061w, 5 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, FAQPage, ImageObject
 - https://www.tableandfork.com/blog/liquor-licence-cost-in-delhi — 3131w, 15 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, City, ContactPoint
-- https://restronaut.in/restronomics/articles/restaurant-licences-delhi-ncr — 3252w, 16 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, ContactPoint, CreativeWork
+- https://restronaut.in/restronomics/articles/restaurant-licences-delhi-ncr — 3258w, 16 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, ContactPoint, CreativeWork
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## loans
-Our page: `/business-loan-mudra-working-capital-cash-credit/` · competitors audited: 6 · avg words 2997 · with FAQPage 3/6 · fee table 0/6 · dated 2/6 · WhatsApp 2/6 · avg FAQs 8.7
+Our page: `/business-loan-mudra-working-capital-cash-credit/` · competitors audited: 6 · avg words 2998 · with FAQPage 3/6 · fee table 0/6 · dated 2/6 · WhatsApp 2/6 · avg FAQs 8.7
 
 **Competitor pages (by frequency in top-10):**
 - https://www.academybank.com/article/business-loan-denial-reasons-what-to-do-next — 1658w, 5 FAQs, schema: -
@@ -333,7 +334,7 @@ Our page: `/business-loan-mudra-working-capital-cash-credit/` · competitors aud
 - https://www.crestmontcapital.com/blog/why-banks-reject-business-loan-applicationsand-how-to-overcome-this — 5782w, 16 FAQs, schema: Blog, BlogPosting, BreadcrumbList, ImageObject, ListItem
 - https://www.crestmontcapital.com/blog/10-reasons-small-business-loans-get-denied — 7310w, 17 FAQs, FAQPage, schema: Answer, Blog, BlogPosting, BreadcrumbList, FAQPage
 - https://businessfundingnow.com/blogs/why-banks-reject-business-loans — 9w, 0 FAQs, schema: FinancialService, WebSite
-- https://getapril.in/blog/business-loan-rejected-reasons — 2202w, 11 FAQs, FAQPage, schema: Answer, BlogPosting, BreadcrumbList, EducationalOccupationalCredential, FAQPage
+- https://getapril.in/blog/business-loan-rejected-reasons — 2206w, 11 FAQs, FAQPage, schema: Answer, BlogPosting, BreadcrumbList, EducationalOccupationalCredential, FAQPage
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
 - (2) insufficient time business
@@ -364,24 +365,18 @@ Our page: `/advance-authorisation-epcg-consultant/` · competitors audited: 4 ·
 **No multi-competitor topic gaps detected against our page.**
 
 ## page__asmt-10-reply
-Our page: `/asmt-10-reply/` · competitors audited: 6 · avg words 2180 · with FAQPage 4/6 · fee table 4/6 · dated 2/6 · WhatsApp 5/6 · avg FAQs 6.3
+Our page: `/asmt-10-reply/` · competitors audited: 6 · avg words 2183 · with FAQPage 4/6 · fee table 4/6 · dated 2/6 · WhatsApp 4/6 · avg FAQs 5.7
 
 **Competitor pages (by frequency in top-10):**
 - https://customsai.in/gstnotice/asmt-10-reply — 2472w, 14 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, Country, FAQPage
-- https://taxguru.in/goods-and-service-tax/form-gst-asmt-10-meaning-procedure-reply-section-61-of-cgst-act.html — 1751w, 2 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://taxguru.in/goods-and-service-tax/submit-reply-gst-asmt-10-notice-sample-gst-notice-reply-case-study.html — 1811w, 2 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/goods-and-service-tax/form-gst-asmt-10-meaning-procedure-reply-section-61-of-cgst-act.html — 1743w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/goods-and-service-tax/submit-reply-gst-asmt-10-notice-sample-gst-notice-reply-case-study.html — 1805w, 0 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 - https://gstmunshi.com/blog/how-to-reply-gst-asmt-10-scrutiny-notice-itc-mismatch — 3132w, 9 FAQs, FAQPage, fee table, schema: AdministrativeArea, Answer, Article, BlogPosting, BreadcrumbList
 - https://gstreplyai.com/asmt-10-reply — 1723w, 5 FAQs, FAQPage, fee table, schema: Answer, Article, FAQPage, HowTo, HowToStep
-- https://clawlaw.in/blog/gst-asmt-10-scrutiny-notice-how-to-respond-2026 — 2194w, 6 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, ContactPoint, DefinedTerm
+- https://clawlaw.in/blog/gst-asmt-10-scrutiny-notice-how-to-respond-2026 — 2227w, 6 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, ContactPoint, DefinedTerm
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (2) cost-to-cost reimbursement taxable under gst unless pure agent
-- (2) gst recovery during search inspection taxpayers claim refund
-- (2) gst officers upload taxpayer tally data chatgpt claude
-- (2) rajasthan directs consideration gstr-1 rectification request within days
 - (2) get taxguru app
-- (2) Q: gst recovery during search inspection taxpayers claim refund
-- (2) Q: gst officers upload taxpayer tally data chatgpt claude
 
 ## page__biada-land-allotment-bihar-industrial-policy
 Our page: `/biada-land-allotment-bihar-industrial-policy/` · competitors audited: 3 · avg words 695 · with FAQPage 0/3 · fee table 0/3 · dated 3/3 · WhatsApp 3/3 · avg FAQs 0.0
@@ -453,10 +448,10 @@ Our page: `/cma-data-bankable-dpr-consultant/` · competitors audited: 2 · avg 
 **No multi-competitor topic gaps detected against our page.**
 
 ## page__gst-registration-rule-14a
-Our page: `/gst-registration-rule-14a/` · competitors audited: 1 · avg words 2153 · with FAQPage 0/1 · fee table 1/1 · dated 0/1 · WhatsApp 1/1 · avg FAQs 2.0
+Our page: `/gst-registration-rule-14a/` · competitors audited: 1 · avg words 2140 · with FAQPage 0/1 · fee table 1/1 · dated 0/1 · WhatsApp 1/1 · avg FAQs 0.0
 
 **Competitor pages (by frequency in top-10):**
-- https://taxguru.in/goods-and-service-tax/gst-registration-rule-14a-3-day-auto-approval.html — 2153w, 2 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/goods-and-service-tax/gst-registration-rule-14a-3-day-auto-approval.html — 2140w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 
 **No multi-competitor topic gaps detected against our page.**
 
@@ -525,37 +520,34 @@ Our page: `/pollution-noc-noida-ghaziabad/` · competitors audited: 6 · avg wor
 **No multi-competitor topic gaps detected against our page.**
 
 ## public-ltd
-Our page: `/public-limited-company-registration/` · competitors audited: 5 · avg words 1410 · with FAQPage 2/5 · fee table 2/5 · dated 2/5 · WhatsApp 2/5 · avg FAQs 3.6
+Our page: `/public-limited-company-registration/` · competitors audited: 5 · avg words 1410 · with FAQPage 2/5 · fee table 1/5 · dated 2/5 · WhatsApp 2/5 · avg FAQs 3.6
 
 **Competitor pages (by frequency in top-10):**
 - https://learn.cspratik.com/docs/mca-forms/companies-forms/change-services/inc-27-conversion-company-type/ — 1028w, 0 FAQs, fee table, schema: -
 - https://expertvuw.com/change-structure/pvt-ltd-to-public/ — 8w, 0 FAQs, schema: BreadcrumbList, Country, ImageObject, ListItem, Organization
 - https://veefiling.com/guides/private-to-public-company/ — 2262w, 13 FAQs, FAQPage, schema: Answer, Article, BreadcrumbList, FAQPage, ListItem
 - https://www.refogo.com/forms/inc-27/ — 1051w, 4 FAQs, FAQPage, schema: Answer, BreadcrumbList, ContactPoint, Country, FAQPage
-- https://taxguru.in/company-law/filing-eform-inc-27.html — 2704w, 1 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/company-law/filing-eform-inc-27.html — 2705w, 1 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 
 **No multi-competitor topic gaps detected against our page.**
 
 ## rule14a
-Our page: `/gst-registration-rule-14a/` · competitors audited: 5 · avg words 2155 · with FAQPage 2/5 · fee table 4/5 · dated 1/5 · WhatsApp 4/5 · avg FAQs 4.2
+Our page: `/gst-registration-rule-14a/` · competitors audited: 5 · avg words 2149 · with FAQPage 2/5 · fee table 4/5 · dated 1/5 · WhatsApp 4/5 · avg FAQs 3.4
 
 **Competitor pages (by frequency in top-10):**
-- https://taxguru.in/goods-and-service-tax/gst-registration-rule-14a-3-day-auto-approval.html — 2153w, 2 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
-- https://taxguru.in/goods-and-service-tax/gst-rule-14a-fast-track-gst-registration-practical-issues-solutions.html — 1610w, 2 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/goods-and-service-tax/gst-registration-rule-14a-3-day-auto-approval.html — 2140w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/goods-and-service-tax/gst-rule-14a-fast-track-gst-registration-practical-issues-solutions.html — 1597w, 0 FAQs, fee table, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 - https://www.taxplead.com/blog/gst-registration-rule-14a-simplified-scheme-guide — 2703w, 8 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, FAQPage, ImageObject
 - https://taxfetchindia.com/blog/taxation-time/gst-registration-3-days-rule-14a-guide — 3281w, 7 FAQs, FAQPage, fee table, schema: Answer, BlogPosting, BreadcrumbList, FAQPage, ImageObject
 - https://tallysolutions.com/gst/gst-rule-9a-14a-three-day-registration/ — 1028w, 2 FAQs, schema: Article, BreadcrumbList, EntryPoint, ImageObject, ListItem
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
-- (2) cost-to-cost reimbursement taxable under gst unless pure agent
-- (2) gst recovery during search inspection taxpayers claim refund
-- (2) gst officers upload taxpayer tally data chatgpt claude
-- (2) procedural error reclaiming excess itc cannot justify gst
-- (2) gst rule 37a after november reconcile supplier defaults
-- (2) rajasthan directs consideration gstr-1 rectification request within days
+- (2) supreme court dismisses gst writ petitions following safari
+- (2) same-day gst confiscation order violates principles natural justice
+- (2) gst penalty missing e-way bill during february march
+- (2) mining leases granted before gst automatically exempt
+- (2) tax delayed payment penalty under section 66e cestat
 - (2) get taxguru app
-- (2) Q: gst recovery during search inspection taxpayers claim refund
-- (2) Q: gst officers upload taxpayer tally data chatgpt claude
 
 ## sole-prop
 Our page: `/sole-proprietorship-registration-udyam-gst/` · competitors audited: 5 · avg words 2164 · with FAQPage 5/5 · fee table 1/5 · dated 2/5 · WhatsApp 3/5 · avg FAQs 15.4
@@ -571,17 +563,22 @@ Our page: `/sole-proprietorship-registration-udyam-gst/` · competitors audited:
 - (2) Q: long sole proprietorship take
 
 ## strike-off
-Our page: `/company-strike-off-llp-closure-winding-up/` · competitors audited: 5 · avg words 1478 · with FAQPage 3/5 · fee table 1/5 · dated 1/5 · WhatsApp 3/5 · avg FAQs 4.0
+Our page: `/company-strike-off-llp-closure-winding-up/` · competitors audited: 5 · avg words 1481 · with FAQPage 3/5 · fee table 1/5 · dated 1/5 · WhatsApp 3/5 · avg FAQs 4.0
 
 **Competitor pages (by frequency in top-10):**
 - https://shunya.so/company-closure/documents-required-company-strike-off-india — 2412w, 5 FAQs, FAQPage, schema: Answer, Article, BreadcrumbList, FAQPage, ImageObject
-- https://taxguru.in/company-law/close-company-form-stk-2-key-steps-faqs.html — 1287w, 1 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/company-law/close-company-form-stk-2-key-steps-faqs.html — 1288w, 1 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 - https://www.aaptaxlaw.com/Legal-Formats/company-strike-off-documents-format-stk-2.html — 886w, 4 FAQs, FAQPage, schema: Answer, Article, BreadcrumbList, FAQPage, ImageObject
-- https://taxguru.in/company-law/company-closure-section-2482-voluntary-strike-company.html — 1439w, 1 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
+- https://taxguru.in/company-law/company-closure-section-2482-voluntary-strike-company.html — 1452w, 1 FAQs, schema: BreadcrumbList, EntryPoint, ImageObject, ListItem, NewsArticle
 - https://www.capeasy.in/compliance/stk-2/ — 1369w, 9 FAQs, FAQPage, fee table, schema: Answer, Article, BreadcrumbList, Country, CreativeWork
 
 **Topics on 2+ competitor pages that our page does not cover (add or answer):**
+- (2) unregistered charge under ibc lender still secured creditor
+- (2) section 144 stricter restrictions auditor non-audit under amendment
+- (2) lower penalty under section 446b small companies opcs
+- (2) settlement penalty under amendment bill 2026 new section
 - (2) get taxguru app
+- (2) Q: unregistered charge under ibc lender still secured creditor
 
 ## trademark
 Our page: `/trademark-registration-patna/` · competitors audited: 6 · avg words 1656 · with FAQPage 6/6 · fee table 2/6 · dated 1/6 · WhatsApp 5/6 · avg FAQs 9.7
@@ -603,7 +600,7 @@ Our page: `/trademark-registration-patna/` · competitors audited: 6 · avg word
 Our page: `/msme-schemes/` · competitors audited: 5 · avg words 1346 · with FAQPage 2/5 · fee table 2/5 · dated 1/5 · WhatsApp 3/5 · avg FAQs 13.0
 
 **Competitor pages (by frequency in top-10):**
-- https://udyamconsultant.com/ — 1020w, 20 FAQs, schema: Action, AdministrativeArea, AggregateRating, Audience, BreadcrumbList
+- https://udyamconsultant.com/ — 1019w, 20 FAQs, schema: Action, AdministrativeArea, AggregateRating, Audience, BreadcrumbList
 - https://varahii.com/udyam-msme-registration-consultant-in-ghaziabad — 1515w, 8 FAQs, FAQPage, fee table, schema: AggregateRating, Answer, Brand, BreadcrumbList, DefinedRegion
 - https://taxpex.com/services/msme-registration/ghaziabad — 1020w, 10 FAQs, fee table, schema: AccountingService, BreadcrumbList, ContactPoint, Country, ImageObject
 - https://e-startup.in/udyam-registration/uttar-pradesh/ghaziabad — 1400w, 7 FAQs, schema: Brand, BreadcrumbList, City, ContactPoint, Country
