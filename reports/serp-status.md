@@ -1,96 +1,92 @@
-# SERP status — 2026-12-31
+# SERP status — 2027-01-01
 
-Engine: Bing (via ddgs, region in-en; DDG fallback) · queries: 102 · ok: 82 · skipped (budget): 0 · own-domain in top10: 22 · runtime 23 min
+Engine: Bing (via ddgs, region in-en; DDG fallback) · queries: 103 · ok: 83 · skipped (budget): 0 · own-domain in top10: 18 · runtime 23 min
 
 ## Where udyoggrowth.com appears (Bing top-10)
 | Query | Position |
 |---|---|
-| GST notice reply consultant Patna | 1 |
-| Pollution NOC Gurugram & Faridabad | 1 |
-| GeM Suspended Bid Rejection & Dispute Help | 1 |
 | CMA Data & Bankable DPR Consultant | 1 |
-| Pollution NOC Noida & Ghaziabad | 2 |
+| Shop Act EPF ESIC & Professional Tax | 2 |
 | pollution NOC consultant Faridabad | 2 |
-| Advance Authorisation & EPCG Consultant | 2 |
-| GST DGGI notice consultant Patna | 3 |
-| BIADA Land Allotment & Bihar Incentives | 3 |
-| GST notice reply consultant Gurugram | 3 |
+| land conversion CLU consultant Noida | 3 |
 | PMFME Subsidy Consultant Bihar | 3 |
-| PMFME Subsidy Consultant | 4 |
-| PMFME subsidy consultant Faridabad | 4 |
-| PMFME subsidy consultant Delhi | 4 |
-| land conversion CLU consultant Delhi | 4 |
-| BIADA land allotment consultant | 4 |
-| pollution NOC consultant Noida | 4 |
-| GST notice reply consultant Ghaziabad | 4 |
-| Bihar GST Consultant | 5 |
-| PMFME subsidy consultant Ghaziabad | 6 |
-| PESO License Consultant | 7 |
-| NGO 12A 80G registration consultant Patna | 8 |
+| GST DGGI notice consultant Patna | 3 |
+| land conversion CLU consultant Delhi | 3 |
+| PMFME Subsidy Consultant | 3 |
+| PMFME subsidy consultant Gurugram | 4 |
+| land conversion CLU consultant Ghaziabad | 4 |
+| IEC & DGFT Consultant | 4 |
+| PMFME subsidy consultant Patna | 4 |
+| FSSAI licence consultant Delhi | 5 |
+| Land Conversion & CLU Consultant | 6 |
+| PMFME subsidy consultant Faridabad | 6 |
+| FSSAI licence consultant Faridabad | 7 |
+| land conversion CLU consultant Patna | 8 |
+| FSSAI licence consultant Patna | 8 |
 
 ## Most frequent competing domains (top-5 slots)
 | Domain | Appearances |
 |---|---|
-| justdial.com | 26 |
-| taxguru.in | 13 |
-| kyragst.com | 7 |
-| ipindia.gov.in | 6 |
-| pmfme.mofpi.gov.in | 6 |
+| justdial.com | 38 |
+| taxguru.in | 11 |
+| dir.indiamart.com | 9 |
+| taxclue.in | 7 |
+| kyragst.com | 6 |
+| indiafilings.com | 6 |
+| jsr-associate.com | 6 |
 | registerease.in | 5 |
-| patronaccounting.com | 5 |
-| taxclue.in | 5 |
-| e-startup.in | 4 |
-| dir.indiamart.com | 4 |
-| psrcompliance.com | 4 |
-| indiafilings.com | 4 |
-| indiamart.com | 4 |
-| jayaselection.com | 3 |
-| gemtenderservice.com | 3 |
-| calcguru.in | 3 |
-| gst.bihar.in | 3 |
-| finraja.com | 3 |
-| taxgarden.in | 3 |
+| pmfme.mofpi.gov.in | 4 |
+| industax.com | 4 |
+| ipindia.gov.in | 4 |
+| registerkaro.in | 4 |
+| sulekha.com | 4 |
+| fssaiindia.in | 4 |
+| irs.gov | 4 |
 | infigo.co.in | 3 |
+| e-startup.in | 3 |
+| ssrana.in | 3 |
+| justsetu.com | 3 |
+| marckenconsulting.com | 3 |
 
 ## Changes vs previous run
 
-- `udyam__gurugram`: +2 new / -5 dropped
-- `company-registration__faridabad`: +3 new / -6 dropped
-- `page__bihar-startup-policy-seed-fund`: +3 new / -3 dropped
-- `gem__noida`: +4 new / -1 dropped
-- `annual-roc__5`: +1 new / -1 dropped
-- `agreements__4`: +4 new / -1 dropped
-- `patent-design__3`: +1 new / -1 dropped
-- `agreements__2`: +2 new / -5 dropped
-- `company-registration__gurugram`: +3 new / -0 dropped
-- `gst-notice__faridabad`: +3 new / -3 dropped
-- `epf-esic__ghaziabad`: +1 new / -4 dropped
-- `page__ngo-trust-12a-80g-fcra-registration`: +4 new / -1 dropped
-- `loans__7`: +0 new / -7 dropped
-- `page__trademark-objection-reply`: +1 new / -1 dropped
-- `udyam__delhi`: +3 new / -3 dropped
-- `ngo-12a-80g__patna`: own 6 → 8
-- `ngo-12a-80g__patna`: +2 new / -2 dropped
-- `iec__faridabad`: +1 new / -1 dropped
-- `udyam__noida`: +1 new / -4 dropped
-- `page__income-tax-notice-reply`: +0 new / -10 dropped
-- `page__gstat-appeal`: +7 new / -1 dropped
-- `gst-audit__6`: own 7 → 3
-- `gst-audit__6`: +1 new / -4 dropped
-- `fssai__ghaziabad`: +0 new / -10 dropped
-- `public-ltd__3`: +2 new / -2 dropped
-- `page__biada-land-allotment-bihar-industrial-policy`: own 1 → 3
-- `page__biada-land-allotment-bihar-industrial-policy`: +6 new / -3 dropped
-- `page__iso-certification-consultant`: +2 new / -2 dropped
-- `pmfme-2`: +10 new / -10 dropped
-- `gst-notice__patna`: own 3 → 1
-- `page__pmfme-subsidy-consultant`: +1 new / -1 dropped
-- `gst-audit__2`: +3 new / -3 dropped
-- `page__gst-refund-lut-exporters`: +2 new / -2 dropped
-- `loans__4`: +3 new / -0 dropped
-- `dpdp__4`: +0 new / -7 dropped
-- `patent-design__1`: +0 new / -3 dropped
-- `patent-design__5`: +5 new / -2 dropped
-- `gst-returns__7`: +3 new / -0 dropped
-- `pmfme__faridabad`: own 3 → 4
-- `pmfme__faridabad`: +2 new / -2 dropped
+- `clu__noida`: +1 new / -1 dropped
+- `itr-tds__gurugram`: +4 new / -7 dropped
+- `page__shop-act-epf-esic-patna`: own 1 → 2
+- `page__shop-act-epf-esic-patna`: +4 new / -4 dropped
+- `gst-notice__delhi`: +1 new / -1 dropped
+- `l17`: +3 new / -0 dropped
+- `pmfme__gurugram`: own 3 → 4
+- `pmfme__gurugram`: +1 new / -1 dropped
+- `page__peso-license-consultant`: own 7 → None
+- `page__peso-license-consultant`: +0 new / -10 dropped
+- `udyam__faridabad`: +1 new / -1 dropped
+- `dpdp__2`: +1 new / -1 dropped
+- `gst-returns__1`: +4 new / -1 dropped
+- `trademark__patna`: +1 new / -1 dropped
+- `annual-roc__7`: +3 new / -3 dropped
+- `page__labour-code-compliance-epf-esic`: +4 new / -1 dropped
+- `annual-roc__6`: +1 new / -1 dropped
+- `iec__ghaziabad`: +0 new / -1 dropped
+- `epf-esic__delhi`: +2 new / -2 dropped
+- `strike-off__3`: +0 new / -7 dropped
+- `annual-roc__8`: +3 new / -3 dropped
+- `iec__patna`: +3 new / -3 dropped
+- `strike-off__1`: +4 new / -1 dropped
+- `gst-consultant__delhi`: +3 new / -0 dropped
+- `page__fssai-license-by-business-type`: +3 new / -3 dropped
+- `fssai__gurugram`: own 7 → None
+- `fssai__gurugram`: +0 new / -7 dropped
+- `gst-returns__4`: +1 new / -4 dropped
+- `patent-design__3`: +4 new / -1 dropped
+- `sole-prop__5`: +4 new / -1 dropped
+- `page__pmfme-subsidy-bihar`: +1 new / -1 dropped
+- `gst-returns__6`: +1 new / -1 dropped
+- `trademark__gurugram`: +1 new / -1 dropped
+- `gst-audit__1`: +2 new / -5 dropped
+- `sole-prop__3`: +0 new / -7 dropped
+- `page__company-registration-delhi`: +1 new / -1 dropped
+- `trademark__delhi`: +0 new / -3 dropped
+- `page__land-conversion-clu-consultant`: own 4 → 6
+- `page__land-conversion-clu-consultant`: +3 new / -0 dropped
+- `company-registration__patna`: +0 new / -7 dropped
